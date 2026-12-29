@@ -477,6 +477,71 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
 .switch-seg button.on{background:#0a0a0a;color:#fff}
 .sport .view-syl{display:block;margin-top:9px;color:var(--red-dark);font-weight:900;font-size:12px}
 @media (max-width:420px){.syl-body{padding-left:16px}.promise{grid-template-columns:1fr 1fr 1fr;gap:7px}.promise b{font-size:13px}}
+/* ===== Offline centres: where you'll train ===== */
+.loc-strip{display:flex;align-items:center;gap:12px;background:#0a0a0a;color:#fff;border-radius:18px;padding:13px 15px;margin-top:16px;box-shadow:0 14px 30px rgba(10,10,10,.22)}
+.loc-strip .pin{width:42px;height:42px;flex:none;border-radius:13px;background:var(--volt);display:grid;place-items:center}
+.loc-strip .pin svg{width:23px;height:23px}
+.loc-strip b{display:block;font-family:Archivo;font-size:15px;line-height:1.2}
+.loc-strip span{color:#d4d4d8;font-size:12.5px;line-height:1.4;display:block;margin-top:2px}
+.loc-strip .count{margin-left:auto;flex:none;text-align:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:13px;padding:8px 11px}
+.loc-strip .count b{font-size:19px;font-style:italic}
+.loc-strip .count span{font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin:0}
+.sport .where{display:flex;align-items:center;gap:6px;margin-top:10px;font-size:12px;font-weight:800;color:#27272a}
+.sport .where svg{width:14px;height:14px;flex:none;color:var(--red-dark)}
+.sport .where span{color:var(--muted);font-weight:700}
+.centres-head{background:linear-gradient(120deg,#0a0a0a,#26262a 78%);color:#fff;border-radius:22px;padding:19px;position:relative;overflow:hidden}
+.centres-head::after{content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;border-radius:50%;border:22px solid rgba(232,17,45,.32)}
+.centres-head::before{content:"";position:absolute;right:6px;top:6px;width:46px;height:46px;border-radius:50%;border:12px solid rgba(255,255,255,.14)}
+.centres-head .tag{background:var(--volt);color:#fff}
+.centres-head h3{margin:11px 0 5px;font-size:23px;font-weight:900;font-style:italic;text-transform:uppercase;line-height:1.05;max-width:13ch;position:relative;z-index:1}
+.centres-head h3 em{color:#ff4757}
+.centres-head p{margin:0;color:#d4d4d8;font-size:13.5px;line-height:1.55;max-width:34ch;position:relative;z-index:1}
+.city-pills{display:flex;gap:8px;margin:14px 0 12px}
+.city-pills button{flex:1;border:1.5px solid #0a0a0a;background:#fff;color:#0a0a0a;border-radius:999px;padding:10px 4px;font-weight:900;font-size:13px;min-height:44px}
+.city-pills button.on{background:var(--volt);border-color:var(--volt);color:#fff;box-shadow:0 9px 20px rgba(232,17,45,.3)}
+.centre{width:100%;text-align:left;display:flex;gap:13px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:19px;padding:15px;margin-bottom:10px;color:var(--ink);position:relative;transition:border-color .15s,background .15s}
+.centre .dist{flex:none;width:58px;text-align:center;background:var(--panel2);border-radius:14px;padding:10px 2px}
+.centre .dist b{display:block;font-family:Archivo;font-weight:900;font-style:italic;font-size:17px;line-height:1}
+.centre .dist span{font-size:10px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.centre h4{margin:1px 0 3px;font-family:Archivo;font-size:16px;font-weight:900;padding-right:86px}
+.centre .area{color:var(--muted);font-size:12.5px;font-weight:700;line-height:1.45}
+.centre .facts{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.centre .facts span{font-size:11px;font-weight:800;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 9px}
+.centre .spots{margin-top:9px;font-size:12px;font-weight:900;color:var(--red-dark)}
+.centre .badge-near{position:absolute;top:14px;right:14px;background:var(--red-tint);color:var(--red-dark);font-size:10px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;border-radius:999px;padding:5px 9px}
+.centre.sel{background:#0a0a0a;border-color:#0a0a0a;color:#fff;box-shadow:0 16px 34px rgba(10,10,10,.28)}
+.centre.sel .area{color:#d4d4d8}
+.centre.sel .dist{background:var(--volt);color:#fff}
+.centre.sel .dist span{color:#ffd7db}
+.centre.sel .facts span{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.24);color:#fff}
+.centre.sel .spots{color:#ff8a94}
+.centre.sel .badge-near{background:var(--volt);color:#fff}
+.centre .yours{display:none;align-items:center;gap:6px;margin-top:10px;font-size:12px;font-weight:900}
+.centre.sel .yours{display:flex}
+.centre .yours i{width:19px;height:19px;border-radius:50%;background:var(--volt);color:#fff;display:grid;place-items:center;font-style:normal;font-size:11px}
+.centres-foot{display:flex;align-items:center;gap:12px;background:var(--red-tint);border-radius:16px;padding:13px 15px;margin-top:4px}
+.centres-foot p{margin:0;font-size:12.5px;line-height:1.5;color:#3f3f46}
+.centres-foot p b{color:#0a0a0a}
+.week-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 0 10px}
+.week-head b{font-family:Archivo;font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.week-head b i{color:var(--red-dark);font-style:normal}
+.week-head span{color:var(--muted);font-size:11.5px;font-weight:800;text-align:right}
+.dayrow{align-items:flex-start}
+.dayrow>span:nth-child(2){flex:1;min-width:0}
+.dayrow .d{padding-top:2px}
+.dayrow .mode{white-space:nowrap}
+.week-head b{white-space:nowrap}
+.dayrow2{background:var(--panel2);border-radius:14px;padding:12px 14px}
+.dayrow2 .day-top{display:flex;align-items:flex-start;gap:10px}
+.dayrow2 .d{width:40px;flex:none;font-family:Archivo;font-weight:900;font-style:italic;font-size:13px;padding-top:2px}
+.dayrow2 b{flex:1;min-width:0;font-size:14px;line-height:1.35}
+.dayrow2 .mode{flex:none;font-size:10px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 8px;color:#0a0a0a;white-space:nowrap}
+.dayrow2 p{margin:7px 0 0 50px;color:var(--muted);font-size:12.5px;line-height:1.5}
+.dayrow2.ground{background:#0a0a0a;color:#fff}
+.dayrow2.ground p{color:#d4d4d8}
+.dayrow2.ground .mode{background:var(--volt);border-color:var(--volt);color:#fff}
+.dayrow2.match{background:var(--red-tint)}
+.centres-foot button{flex:none;border:0;background:#0a0a0a;color:#fff;border-radius:999px;padding:10px 14px;font-weight:900;font-size:12.5px;min-height:42px}
 </style>
 </head>
 <body>
@@ -493,7 +558,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <ol class="steps">
       <li><button data-jump="splash"><span class="n">01</span><span><b>Download &amp; open</b><span>Play Store / App Store → splash screen</span></span></button></li>
       <li><button data-jump="auth"><span class="n">02</span><span><b>Sign up / log in</b><span>Athlete, parent &amp; coach — each gets their own dashboard</span></span></button></li>
-      <li><button data-jump="sports"><span class="n">03</span><span><b>Choose your sport</b><span>Full syllabus, hybrid week &amp; scouting pathway inside</span></span></button></li>
+      <li><button data-jump="sports"><span class="n">03</span><span><b>Choose your sport</b><span>Syllabus, hybrid week, centres near you &amp; scouting pathway</span></span></button></li>
       <li><button data-jump="plans"><span class="n">04</span><span><b>Subscribe to a plan</b><span>Starter ₹499 · Champion ₹1,499 · Family ₹2,499</span></span></button></li>
       <li><button data-jump="home"><span class="n">05</span><span><b>Train, compete, get scouted</b><span>Points, tournaments, trials &amp; academy pathway</span></span></button></li>
     </ol>
@@ -593,6 +658,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
           <button class="chip" data-filter="Combat">Combat</button>
           <button class="chip" data-filter="Fitness">Fitness</button>
         </div>
+        <div class="loc-strip"><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg></span><span><b>Weekend practice, near your home</b><span>Offline centres in Kochi, Bengaluru &amp; Thiruvananthapuram — tap any sport to see its centres.</span></span><span class="count"><b>72</b><span>centres</span></span></div>
         <div class="sport-grid" id="sportGrid"></div>
         <p class="muted small" id="noSport" style="display:none;text-align:center;padding:26px 0">No sport matches that search yet.</p>
         <div class="card" style="margin-top:16px">
@@ -617,7 +683,8 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <section class="screen" data-screen="plans">
       <div class="scroll">
         <div class="appbar"><button class="iconbtn" data-go="detail" aria-label="Back">←</button><h2>Choose your plan</h2></div>
-        <p class="muted" style="margin:-6px 0 18px" id="planFor">For Football · cancel anytime</p>
+        <p class="muted" style="margin:-6px 0 8px" id="planFor">For Football · cancel anytime</p>
+        <p class="small" id="planCentre" style="margin:0 0 18px;font-weight:800"></p>
         <div class="seg" id="billingSeg">
           <button class="on" data-billing="monthly">Monthly</button>
           <button data-billing="quarterly">Quarterly · save 15%</button>
@@ -646,6 +713,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
         <div class="card" style="margin-bottom:18px">
           <div class="sumrow"><span id="coPlan">Champion plan</span><b id="coPlanAmt">₹1,499</b></div>
           <div class="sumrow"><span id="coSport">Football subscription</span><span class="muted" id="coCycle">Monthly</span></div>
+          <div class="sumrow"><span>Home centre</span><b id="coCentre">Hotsport Kakkanad · Kochi</b></div>
           <div class="sumrow"><span>7-day free trial</span><b class="volt">− ₹0 today</b></div>
           <div class="sumrow total"><span>Due after trial</span><span id="coTotal">₹1,499</span></div>
         </div>
@@ -671,7 +739,8 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
         <div class="card" style="text-align:left;margin-bottom:22px">
           <div class="sumrow"><span>Sport</span><b id="suSport">Football</b></div>
           <div class="sumrow"><span>Plan</span><b id="suPlan">Champion · Monthly</b></div>
-          <div class="sumrow" style="border:0"><span>First ground session</span><b class="orange">Saturday · 7:00 AM</b></div>
+          <div class="sumrow"><span>Home centre</span><b id="suCentre">Hotsport Kakkanad · Kochi</b></div>
+          <div class="sumrow" style="border:0"><span>First ground session</span><b class="orange" id="suFirst">Saturday · 7:00 AM</b></div>
         </div>
         <button class="btn" data-go="home">Enter Hotsport</button>
       </div>
@@ -718,7 +787,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
         <div class="appbar"><h2>Train</h2><div class="spacer"></div><span class="tag" id="trainTag">Football</span></div>
         <div class="card">
           <b class="disp">Your hybrid week</b>
-          <p class="muted small" style="margin:5px 0 0">Online theory Mon–Fri · ground practice Sat–Sun</p>
+          <p class="muted small" style="margin:5px 0 0">Mon–Fri self-paced at home (10–30 min/day) · Sat–Sun offline at your centre</p>
           <div class="week">
             <div class="on">MON<b>▶</b></div><div class="on">TUE<b>▶</b></div><div class="on">WED<b>✓</b></div>
             <div>THU<b>▶</b></div><div>FRI<b>?</b></div><div class="off">SAT<b>⚽</b></div><div class="off">SUN<b>🏆</b></div>
@@ -867,6 +936,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
         <div class="detail-row"><span class="k">Athlete ID</span><span class="v">HS-DEMO-001 · Verified</span></div>
         <div class="detail-row"><span class="k">Age group</span><span class="v">U-14</span></div>
         <div class="detail-row"><span class="k">Sport</span><span class="v" id="sheetDetailSport">Football</span></div>
+        <div class="detail-row"><span class="k">Home centre</span><span class="v" id="sheetDetailCentre">Hotsport Kakkanad · Kochi</span></div>
         <div class="detail-row"><span class="k">Subscription</span><span class="v" id="sheetDetailPlan">Not subscribed yet</span></div>
       </div>
       <h3 class="sec">Switch demo view</h3>
@@ -892,7 +962,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
 </div>
 
 <script>
-var state={name:'Aarav Menon',email:'aarav@example.com',role:'Athlete',sport:'football',plan:'champion',billing:'monthly',points:1240,quizDone:false,slot:'7:00 AM',scoreA:2,scoreB:1,minute:68,notify:false,subscribed:false};
+var state={name:'Aarav Menon',email:'aarav@example.com',role:'Athlete',sport:'football',plan:'champion',billing:'monthly',points:1240,quizDone:false,slot:'7:00 AM',scoreA:2,scoreB:1,minute:68,notify:false,subscribed:false,city:'Kochi',centreIdx:0};
 var SPORTS=[
  {id:'football',name:'Football',cat:'Ball',color:'#ff1626',dark:'#0a0a0a',ink:'#ffffff',ages:'Age 6–18',blurb:'Dribbling, passing, tactics & match play',desc:'Master the beautiful game — ball mastery online, real match practice on the turf every weekend.',coach:'Coach Rohan · AFC C Licence',focus:['Ball mastery & first touch','Passing, movement & team tactics','Finishing & 1v1 attacking','Match fitness & recovery']},
  {id:'cricket',name:'Cricket',cat:'Ball',color:'#0a0a0a',dark:'#ff1626',ink:'#ffffff',ages:'Age 7–18',blurb:'Batting, bowling, fielding & match sense',desc:'From grip and stance to death-over thinking — structured cricket coaching with weekend nets and matches.',coach:'Coach Imran · BCCI Level 2',focus:['Batting technique & shot selection','Bowling action & variations','Fielding, catching & throwing','Match awareness & temperament']},
@@ -914,8 +984,8 @@ var GLYPHS={
  yoga:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2.4"/><path d="M12 9v5M4 13c3 2 13 2 16 0M6 20c2-3 4-4 6-4s4 1 6 4"/></svg>'
 };
 var PLANS=[
- {id:'starter',name:'Starter',monthly:499,blurb:'Learn at home, play on weekends',feats:['Online lessons · 3 per week','1 weekend ground session','Champion Plan points & badges','Monthly progress report']},
- {id:'champion',name:'Champion',monthly:1499,pop:true,blurb:'The full Hotsport experience',feats:['Online lessons · daily, coach-led','2 weekend ground sessions','Tournaments & leaderboard','Personal coach feedback','AI form-check (coming soon)']},
+ {id:'starter',name:'Starter',monthly:499,blurb:'Learn at home, play on weekends',feats:['Self-paced lessons · 3 days/week','1 weekend ground session','Champion Plan points & badges','Monthly progress report']},
+ {id:'champion',name:'Champion',monthly:1499,pop:true,blurb:'The full Hotsport experience',feats:['Self-paced Mon–Fri + Wed live class','2 weekend ground sessions','Tournaments & leaderboard','Personal coach feedback','AI form-check (coming soon)']},
  {id:'family',name:'Family',monthly:2499,blurb:'Up to 3 kids, any sports',feats:['Everything in Champion','Up to 3 children included','Mix sports across kids','Family fitness sessions','Priority tournament entry']}
 ];
 var LESSONS={
@@ -959,6 +1029,73 @@ var EXTRA={
   modules:[['Mobility & flexibility','Hips, spine and shoulder opening sequences'],['Core strength & balance','Planks, single-leg stability and inversions prep'],['Breathwork & focus','Pranayama for calm, focus and recovery'],['Posture & injury prevention','Alignment for young athletes in every sport']],
   pathway:['Hotsport wellness milestones','School yoga & fitness events','Certified instructor foundation course','Wellness & sports-science pathway']}
 };
+
+/* ===== Offline centres per sport & city (sample demo network) ===== */
+var CENTRE_CITIES=[
+ {city:'Kochi',short:'Kochi',areas:[['Kakkanad','Infopark side'],['Edappally','near Lulu Mall'],['Kadavanthra','GCDA side']]},
+ {city:'Bengaluru',short:'Bengaluru',areas:[['Whitefield','ITPL side'],['HSR Layout','near Agara Lake'],['Hebbal','Manyata side']]},
+ {city:'Thiruvananthapuram',short:'Trivandrum',areas:[['Kazhakuttom','Technopark side'],['Kowdiar','Palace side'],['Pettah','Railway Station side']]}
+];
+var CENTRE_FACILITY={
+ football:['Turf Arena','Floodlit 7-a-side turf'],
+ cricket:['Cricket Ground & Nets','Turf wicket + 4 nets'],
+ basketball:['Indoor Court','Wooden court + scoreboard'],
+ badminton:['Shuttle Hall','6 synthetic courts'],
+ tennis:['Tennis Courts','4 hard courts'],
+ athletics:['Athletics Track','400m track + timing gates'],
+ boxing:['Boxing Studio','Ring + bag zone'],
+ yoga:['Wellness Studio','Sunlit studio · mats provided']
+};
+function centresFor(sid,city){
+  var c=CENTRE_CITIES.filter(function(x){return x.city===city})[0]||CENTRE_CITIES[0];
+  var si=SPORTS.map(function(x){return x.id}).indexOf(sid);
+  var dist=[2.4,4.9,7.8],times=['7:00 AM','8:30 AM','4:30 PM'],spots=[4,9,2];
+  return c.areas.map(function(a,i){
+    return {name:'Hotsport '+a[0],area:a[0],landmark:a[1],city:c.city,
+      facility:CENTRE_FACILITY[sid][0],fact:CENTRE_FACILITY[sid][1],
+      dist:(dist[i]+((si+i)%3)*0.3).toFixed(1),
+      batch:times[(si+i)%3],spots:spots[(si+i)%3]};
+  });
+}
+function centre(){return centresFor(state.sport,state.city)[state.centreIdx]||centresFor(state.sport,state.city)[0]}
+function centreLabel(){return centre().name+' · '+state.city}
+function centresHTML(){
+  var s=sport(),list=centresFor(s.id,state.city);
+  var pills=CENTRE_CITIES.map(function(c){
+    return '<button type="button" data-city="'+c.city+'" aria-pressed="'+(c.city===state.city)+'" class="'+(c.city===state.city?'on':'')+'">'+c.short+'</button>';
+  }).join('');
+  var cards=list.map(function(c,i){
+    var sel=i===state.centreIdx;
+    return '<button type="button" class="centre'+(sel?' sel':'')+'" data-centre="'+i+'" aria-pressed="'+sel+'">'
+      +'<span class="dist"><b>'+c.dist+'</b><span>km away</span></span>'
+      +'<span style="flex:1;min-width:0"><h4>'+c.name+'</h4>'
+      +'<span class="area">'+c.facility+' · '+c.area+', '+c.landmark+' · '+c.city+'</span>'
+      +'<span class="facts"><span>Sat '+c.batch+' practice</span><span>Sun match day</span><span>'+c.fact+'</span></span>'
+      +'<span class="spots">'+(c.spots<=2?'Only '+c.spots+' spots left in this batch':c.spots+' spots left in this batch')+'</span>'
+      +'<span class="yours"><i>✓</i>Your home centre — weekend practice happens here</span></span>'
+      +(sel?'<span class="badge-near">Your centre</span>':(i===0?'<span class="badge-near">Nearest</span>':''))
+      +'</button>';
+  }).join('');
+  return '<div class="centres-head"><span class="tag">Where you’ll train · Offline</span>'
+    +'<h3>Your ground is <em>closer</em> than you think.</h3>'
+    +'<p>'+s.name+' weekend practice happens at Hotsport centres in 3 cities. We’ve pre-picked the nearest centre in '+state.city+' — tap another only if it suits you better.</p></div>'
+    +'<div class="city-pills" role="group" aria-label="Choose your city">'+pills+'</div>'
+    +cards
+    +'<div class="centres-foot"><p><b>Your area not listed?</b><br>New centres open where families ask first.</p>'
+    +'<button type="button" data-role-action="Area request noted — new centres open based on family demand (demo)">Request my area</button></div>'
+    +'<p class="muted small" style="margin:10px 2px 0;line-height:1.5">Sample centre list for this demo — the live app shows real centres near your PIN code, with directions.</p>';
+}
+function refreshCentres(){
+  var box=document.getElementById('d-centres'); if(box)box.innerHTML=centresHTML();
+  var sat=document.getElementById('satCentreText');
+  if(sat)sat.textContent='Coached 90-minute session at '+centreLabel()+' · bring '+EXTRA[state.sport].kit.toLowerCase();
+  var wl=document.getElementById('weekCentreLabel'); if(wl)wl.textContent=centreLabel();
+  var satMode=document.getElementById('satMode'); if(satMode)satMode.textContent='Sat '+centre().batch;
+  var satT=document.getElementById('satCentreTitle'); if(satT)satT.textContent='Ground practice · '+centre().name;
+  var sunT=document.getElementById('sunCentreTitle'); if(sunT)sunT.textContent='Match day · '+centre().area;
+  renderSports(); renderPlans(); syncApp();
+}
+
 var LEVELS=[
  {n:'Level 1 · Foundation',when:'Months 1–3',goal:'Love the sport, master the basics',assess:'Foundation badge + coach skill check at week 12'},
  {n:'Level 2 · Skill Builder',when:'Months 4–6',goal:'Real technique under pressure',assess:'Skill Builder certificate + first tournament entry'},
@@ -966,9 +1103,9 @@ var LEVELS=[
  {n:'Level 4 · Elite Pathway',when:'Months 10–12+',goal:'Trials, scouting & selection prep',assess:'Scout-ready profile + trial nominations'}
 ];
 var TIER_DETAIL={
- starter:{best:'Best for trying the sport & building the habit',rows:[['Online lessons','3 / week · recorded + live doubt session'],['Ground practice','1 session / week (Saturday)'],['Coach feedback','Group feedback + monthly note'],['Matches','In-house practice matches'],['Progress report','Monthly parent report'],['Pathway','Basic athlete profile']]},
- champion:{best:'Best for serious progress & tournament play',rows:[['Online lessons','Daily · coach-led live classes'],['Ground practice','2 sessions / week (Sat + Sun)'],['Coach feedback','Personal weekly video feedback'],['Matches','City tournaments + leaderboard'],['Progress report','Detailed report + skill graphs'],['Pathway','Scout-ready profile & trial nominations']]},
- family:{best:'Best for siblings — up to 3 kids, mix sports',rows:[['Online lessons','Daily · coach-led, per child'],['Ground practice','2 sessions / week, per child'],['Coach feedback','Personal weekly, per child'],['Matches','Priority tournament entry'],['Progress report','One family report, all kids'],['Pathway','Scout-ready profile for every child']]}
+ starter:{best:'Best for trying the sport & building the habit',rows:[['At-home learning','Any 3 days/week · self-paced videos & drills'],['Ground practice','1 session / week (Saturday)'],['Coach feedback','Group feedback + monthly note'],['Matches','In-house practice matches'],['Progress report','Monthly parent report'],['Pathway','Basic athlete profile']]},
+ champion:{best:'Best for serious progress & tournament play',rows:[['At-home learning','Mon–Fri self-paced + Wed live coach class'],['Ground practice','2 sessions / week (Sat + Sun)'],['Coach feedback','Personal weekly video feedback'],['Matches','City tournaments + leaderboard'],['Progress report','Detailed report + skill graphs'],['Pathway','Scout-ready profile & trial nominations']]},
+ family:{best:'Best for siblings — up to 3 kids, mix sports',rows:[['At-home learning','Mon–Fri self-paced + Wed live, per child'],['Ground practice','2 sessions / week, per child'],['Coach feedback','Personal weekly, per child'],['Matches','Priority tournament entry'],['Progress report','One family report, all kids'],['Pathway','Scout-ready profile for every child']]}
 };
 var ROLE_HINTS={
  Athlete:'<b>Athlete view:</b> your training, points, streak, matches and leaderboard — built to keep you hungry.',
@@ -997,6 +1134,8 @@ document.addEventListener('click',function(e){
   var syl=e.target.closest('[data-syl]'); if(syl){syl.parentElement.classList.toggle('open')}
   var pick=e.target.closest('[data-plan-pick]'); if(pick){state.plan=pick.dataset.planPick;renderPlans();show('plans');toast(plan().name+' selected for '+sport().name)}
   var sc=e.target.closest('[data-scroll-to]'); if(sc){var t=document.getElementById(sc.dataset.scrollTo),box=$('#detailScroll');if(t&&box)box.scrollTo({top:box.scrollTop+t.getBoundingClientRect().top-box.getBoundingClientRect().top-14,behavior:'smooth'})}
+  var cityBtn=e.target.closest('[data-city]'); if(cityBtn){state.city=cityBtn.dataset.city;state.centreIdx=0;refreshCentres();toast(sport().name+' centres in '+state.city+' — nearest pre-selected for you')}
+  var centreBtn=e.target.closest('[data-centre]'); if(centreBtn){state.centreIdx=+centreBtn.dataset.centre;refreshCentres();toast('Home centre set: '+centreLabel()+' · Sat '+centre().batch)}
   var att=e.target.closest('[data-att]'); if(att){var absent=att.classList.toggle('absent');att.textContent=absent?'Absent':'Present'}
   var ra=e.target.closest('[data-role-action]'); if(ra){toast(ra.dataset.roleAction)}
   var sw=e.target.closest('[data-switch-role]'); if(sw){closeProfile();switchRole(sw.dataset.switchRole)}
@@ -1041,7 +1180,8 @@ function renderSports(){
   var q=($('#sportSearch').value||'').toLowerCase();
   var list=SPORTS.filter(function(s){return (f==='All'||s.cat===f)&&(s.name.toLowerCase().indexOf(q)>-1||s.blurb.toLowerCase().indexOf(q)>-1)});
   $('#sportGrid').innerHTML=list.map(function(s){
-    return '<button class="sport" data-sport="'+s.id+'" style="--c:'+s.color+'"><span class="glyph" style="color:'+s.ink+'">'+GLYPHS[s.id]+'</span><h3>'+s.name+'</h3><p>'+s.blurb+'</p><span class="meta"><span class="muted">'+s.ages+'</span><span class="price">₹499+</span></span><span class="view-syl">View syllabus, hybrid week &amp; pathway →</span></button>';
+    var near=centresFor(s.id,state.city)[0];
+    return '<button class="sport" data-sport="'+s.id+'" style="--c:'+s.color+'"><span class="glyph" style="color:'+s.ink+'">'+GLYPHS[s.id]+'</span><h3>'+s.name+'</h3><p>'+s.blurb+'</p><span class="meta"><span class="muted">'+s.ages+'</span><span class="price">₹499+</span></span><span class="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg>'+state.city+' · 3 centres <span>nearest '+near.dist+' km</span></span><span class="view-syl">Syllabus · centres · pathway →</span></button>';
   }).join('');
   $('#noSport').style.display=list.length?'none':'';
   $$('#sportGrid .sport').forEach(function(b){b.addEventListener('click',function(){selectSport(b.dataset.sport);show('detail')})});
@@ -1068,15 +1208,23 @@ function selectSport(id){
       +'<table>'+t.rows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'}).join('')+'</table>'
       +'<button type="button" class="btn'+(p.pop?'':' ghost')+'" data-plan-pick="'+p.id+'">Choose '+p.name+'</button></div>';
   }).join('');
-  var days=[
-    ['MON','Learn the concept','Video lesson + coach breakdown of this week’s skill','Online',''],
-    ['TUE','Drill it at home','Guided practice drills — upload a clip for coach feedback','Online',''],
-    ['WED','Live coach class','Interactive session: doubts, demos & corrections','Live',''],
-    ['THU','Challenge day','Skill challenge + quiz — earn Champion Plan points','Online',''],
-    ['FRI','Match prep','Tactics, mindset & weekend game plan','Online',''],
-    ['SAT','Ground practice','Coached session at '+x.venue+' · bring '+x.kit.toLowerCase(),'Ground','ground'],
-    ['SUN','Match day','League matches & tournaments — prove it under pressure','Match','match']
-  ].map(function(d){return '<div class="dayrow '+d[4]+'"><span class="d">'+d[0]+'</span><span><b>'+d[1]+'</b><span class="muted">'+d[2]+'</span></span><span class="mode">'+d[3]+'</span></div>'}).join('');
+var ls=LESSONS[s.id];
+  var coachFirst=s.coach.split('·')[0].trim();
+  function dur(l){return l[1].split('·')[0].trim()}
+  var homeDays=[
+    ['MON','Watch · '+ls[0][0],'Self-paced video lesson at home — pause, replay and note one key point to try on Saturday.',dur(ls[0])+' · +'+ls[0][2]+' pts'],
+    ['TUE','Drill at home · '+x.modules[0][0],'Guided practice in a small space, no ground needed. Upload a short clip and your coach replies with feedback.','15 min · +30 pts'],
+    ['WED','Live coach class · '+x.modules[1][0],'The one live session of the week with '+coachFirst+' — doubts, demos and corrections, from home.','30 min · Live'],
+    ['THU','Challenge + quiz · '+s.focus[1],'A skill challenge plus a 5-question quiz on this week’s topic. Points go straight to your Champion Plan.','10 min · +20 pts'],
+    ['FRI','Match prep · '+ls[2][0],'Self-paced video plus a weekend checklist — pack your kit and set one goal for match day.',dur(ls[2])+' · +20 pts']
+  ].map(function(d){return '<div class="dayrow2"><div class="day-top"><span class="d">'+d[0]+'</span><b>'+d[1]+'</b><span class="mode">'+d[3]+'</span></div><p>'+d[2]+'</p></div>'}).join('');
+  var weekHTML='<div class="week-head"><b>Mon–Fri <i>· At home</i></b><span>10–30 min/day</span></div>'
+    +'<div class="daylist">'+homeDays+'</div>'
+    +'<div class="week-head"><b>Sat–Sun <i>· Offline</i></b><span id="weekCentreLabel">'+centreLabel()+'</span></div>'
+    +'<div class="daylist">'
+    +'<div class="dayrow2 ground"><div class="day-top"><span class="d">SAT</span><b id="satCentreTitle">Ground practice · '+centre().name+'</b><span class="mode" id="satMode">Sat '+centre().batch+'</span></div><p id="satCentreText">Coached 90-minute session at '+centreLabel()+' · bring '+x.kit.toLowerCase()+'</p></div>'
+    +'<div class="dayrow2 match"><div class="day-top"><span class="d">SUN</span><b id="sunCentreTitle">Match day · '+centre().area+'</b><span class="mode">Sun 9 AM</span></div><p>League matches &amp; tournaments at your centre — prove the week’s learning under pressure.</p></div>'
+    +'</div>';
   var path=x.pathway.map(function(p,i){
     return '<div class="path-step'+(i===x.pathway.length-1?' final':'')+'"><span class="dot">'+(i+1)+'</span><span><b>'+p+'</b><p>'+[
       'Regular competitive matches build match temperament and a verified performance record from day one.',
@@ -1089,18 +1237,16 @@ function selectSport(id){
    '<div class="appbar"><button class="iconbtn" data-go="sports" aria-label="Back">←</button><h2>'+s.name+'</h2><div class="spacer"></div><span class="tag">'+s.ages+'</span></div>'
   +'<div class="detail-hero"><span class="glyph" style="width:52px;height:52px;border-radius:15px;background:'+s.color+';color:'+s.ink+';border:1px solid rgba(255,255,255,.35);display:grid;place-items:center">'+GLYPHS[s.id]+'</span>'
   +'<span class="hero-tag">'+x.tag+'</span><h2>'+s.name+'</h2><p>'+s.desc+'</p>'
-  +'<div class="hero-meta"><span>★ 4.8 parent rating</span><span>'+s.coach+'</span><span>'+x.venue+'</span></div></div>'
-  +'<nav class="detail-nav" aria-label="Sport sections"><button type="button" data-scroll-to="d-hybrid">Hybrid week</button><button type="button" data-scroll-to="d-syllabus">Syllabus</button><button type="button" data-scroll-to="d-plans">Plans by tier</button><button type="button" data-scroll-to="d-pathway">Scouting pathway</button></nav>'
-  +'<div class="promise"><div><b>Learn it</b><span>Coach-led online lessons, Mon–Fri</span></div><div><b>Drill it</b><span>Weekend ground practice with your squad</span></div><div><b>Prove it</b><span>Matches, points, trials &amp; scouting</span></div></div>'
-  +'<div class="statrow"><div class="stat"><b>5×</b><span>Online / week</span></div><div class="stat"><b>2×</b><span>Ground / week</span></div><div class="stat"><b>12 mo</b><span>Full syllabus</span></div></div>'
+  +'<div class="hero-meta"><span>★ 4.8 parent rating</span><span>'+s.coach+'</span><span>⌖ 9 centres · 3 cities</span></div></div>'
+  +'<nav class="detail-nav" aria-label="Sport sections"><button type="button" data-scroll-to="d-centres">Centres</button><button type="button" data-scroll-to="d-hybrid">Hybrid week</button><button type="button" data-scroll-to="d-syllabus">Syllabus</button><button type="button" data-scroll-to="d-plans">Plans</button><button type="button" data-scroll-to="d-pathway">Pathway</button></nav>'
+  +'<div id="d-centres" style="margin-bottom:16px">'+centresHTML()+'</div>'
+  +'<div class="promise"><div><b>Learn it</b><span>Self-paced at home Mon–Fri + 1 live class</span></div><div><b>Drill it</b><span>Weekend practice at your centre, with your squad</span></div><div><b>Prove it</b><span>Matches, points, trials &amp; scouting</span></div></div>'
+  +'<div class="statrow"><div class="stat"><b>10–30 min</b><span>At home / day</span></div><div class="stat"><b>2×</b><span>Ground / week</span></div><div class="stat"><b>9</b><span>Centres · 3 cities</span></div></div>'
   +'<div class="card" id="d-hybrid"><span class="tag">The Hotsport hybrid formula</span><h3 class="disp" style="margin:11px 0 4px;font-size:19px">Online brains. Ground muscle.</h3>'
-  +'<p class="muted small" style="margin:0;line-height:1.55">Weekdays build understanding and technique at home — no travel, no missed school. Weekends convert it into real match skill on the ground with a verified coach.</p>'
-  +'<div class="hybrid-flow" style="margin-top:16px">'
-  +'<div class="hybrid-step"><span class="no">1</span><span><b>Learn online (Mon–Fri)</b><p>Short video lessons, live coach classes, home drills and quizzes. Parents see completion and points in the app.</p></span></div>'
-  +'<div class="hybrid-step"><span class="no">2</span><span><b>Train on ground (Sat)</b><p>Small squads, structured session plans from the same syllabus — what was learned online is drilled for real.</p></span></div>'
-  +'<div class="hybrid-step"><span class="no">3</span><span><b>Compete &amp; get seen (Sun)</b><p>League matches and tournaments feed your verified stats, leaderboard rank and scouting profile.</p></span></div></div>'
-  +'<h3 class="sec">Your week, day by day</h3><div class="daylist">'+days+'</div>'
-  +'<p class="muted small" style="margin:13px 0 0;line-height:1.55"><b style="color:var(--ink)">Starter</b> picks any 3 online days + Saturday ground. <b style="color:var(--ink)">Champion &amp; Family</b> unlock the full 7-day hybrid week.</p></div>'
+  +'<p class="muted small" style="margin:0;line-height:1.55">Mon–Fri is self-paced learning at home — short videos, home drills and quizzes — 10–30 minutes a day including one live coach class on Wednesday, no travel and no missed school. Sat–Sun converts it into real match skill at your centre with a verified coach.</p>'
+  +''
+  +weekHTML
+  +'<p class="muted small" style="margin:13px 0 0;line-height:1.55"><b style="color:var(--ink)">Starter</b> picks any 3 self-paced days + Saturday practice at your centre. <b style="color:var(--ink)">Champion &amp; Family</b> unlock the full Mon–Fri home programme plus both weekend days.</p></div>'
   +'<h3 class="sec" id="d-syllabus">12-month syllabus</h3>'
   +'<div class="card" style="margin-bottom:12px"><b class="disp">Four levels. One clear journey.</b><p class="muted small" style="margin:5px 0 0;line-height:1.55">Every athlete is assessed at entry and placed at the right level. Tap a level to see exactly what is taught.</p>'
   +'<div class="roadbar"><i></i><i></i><i></i><i></i></div><div class="roadlabels"><span>Foundation</span><span>Skill Builder</span><span>Match Ready</span><span>Elite</span></div></div>'
@@ -1121,8 +1267,10 @@ function selectSport(id){
   +'<div class="scout-grid"><div><b>Verified stats</b><span>Match performances logged by coaches</span></div><div><b>Highlight reel</b><span>Best clips from matches &amp; drills</span></div><div><b>Skill graphs</b><span>Monthly coach-assessed growth</span></div><div><b>Attendance &amp; discipline</b><span>The record academies ask for first</span></div></div>'
   +'<p class="small" style="margin:13px 0 0;line-height:1.55;color:#d4d4d8">Selections always depend on performance at trials — Hotsport’s job is preparation, exposure and visibility.</p></div>'
   +'<h3 class="sec">Parents ask</h3>'
+  +'<details class="faq"><summary>Where is the offline training held?</summary><p>At Hotsport centres in Kochi, Bengaluru and Thiruvananthapuram — 3 centres per city for '+s.name+', listed at the top of this page with distance, batch timing and spots left. Your selected home centre is saved to your plan and you can change it anytime before the weekend.</p></details>'
+  +'<details class="faq"><summary>How does Mon–Fri self-paced learning work?</summary><p>10–30 minutes a day at home: a video lesson on Monday, guided home drills on Tuesday, one live coach class on Wednesday, a challenge and quiz on Thursday, and match prep on Friday. Watch anytime after school — completion and Champion Plan points show in the app for parents.</p></details>'
   +'<details class="faq"><summary>What if my child is a complete beginner?</summary><p>Perfect — Level 1 Foundation assumes zero experience. A free assessment in week one places every athlete at the right level and age group.</p></details>'
-  +'<details class="faq"><summary>How much time does it take each week?</summary><p>Online lessons are 12–18 minutes on weekdays. Ground practice is one 90-minute weekend session on Starter, two on Champion and Family.</p></details>'
+  +''
   +'<details class="faq"><summary>What do we need to bring?</summary><p>'+x.kit+'. Everything else — session plans, match kits for tournaments and progress tracking — is handled in the app.</p></details>'
   +'<details class="faq"><summary>Can we pause or cancel?</summary><p>Yes — pause during exams or travel, cancel anytime in the app. The 7-day free trial needs no payment upfront in this demo flow.</p></details>';
   $('#planFor').textContent='For '+s.name+' · cancel anytime';
@@ -1148,6 +1296,8 @@ function renderPlans(){
   $('#coSport').textContent=sport().name+' subscription';
   $('#coCycle').textContent=state.billing==='monthly'?'Monthly':'Quarterly';
   $('#coTotal').textContent=inr(price(p));
+  $('#planCentre').innerHTML='⌖ Weekend practice at <span class="volt">'+centreLabel()+'</span> · Sat '+centre().batch;
+  $('#coCentre').textContent=centreLabel();
 }
 $$('#billingSeg button').forEach(function(b){b.addEventListener('click',function(){
   $$('#billingSeg button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
@@ -1160,6 +1310,8 @@ $('#payBtn').addEventListener('click',function(){
   $('#successBody').textContent='Your '+sport().name+' '+plan().name+' plan is active with a 7-day free trial via '+method+'. Your first online lesson and weekend ground session are ready.';
   $('#suSport').textContent=sport().name;
   $('#suPlan').textContent=plan().name+' · '+(state.billing==='monthly'?'Monthly':'Quarterly')+' · '+inr(price(plan()));
+  $('#suCentre').textContent=centreLabel();
+  $('#suFirst').textContent='Saturday · '+centre().batch;
   syncApp(); show('success');
 });
 
@@ -1178,10 +1330,10 @@ function lbHTML(rows){
 function syncApp(){
   var s=sport(),p=plan();
   $('#nextTitle').textContent=s.name+' ground practice';
-  $('#nextSub').textContent=(s.id==='football'?'City Turf Arena':s.id==='cricket'?'City Cricket Nets':'Hotsport Centre')+' · '+s.coach.split('·')[0].trim()+' · Bring water & kit';
+  $('#nextSub').textContent=centreLabel()+' · '+s.coach.split('·')[0].trim()+' · Bring water & kit';
   $('#trainTag').textContent=s.name;
   $('#lbSport').textContent=s.name+' U-14';
-  $('#bookTitle').textContent='Saturday · '+(s.id==='football'?'City Turf Arena':s.id==='cricket'?'City Cricket Nets':'Hotsport Centre');
+  $('#bookTitle').textContent='Saturday · '+centreLabel()+' · '+centre().batch+' batch';
   var ls=LESSONS[s.id];
   $('#homeLessons').innerHTML=ls.slice(0,2).map(lessonHTML).join('');
   $('#trainLessons').innerHTML=ls.map(lessonHTML).join('');
@@ -1274,6 +1426,7 @@ function openProfile(){
   $('#sheetDetailEmail').textContent=state.email;
   $('#sheetDetailRole').textContent=state.role;
   $('#sheetDetailSport').textContent=sport().name;
+  $('#sheetDetailCentre').textContent=centreLabel()+' · Sat '+centre().batch;
   $('#sheetDetailPlan').innerHTML=state.subscribed
     ? plan().name+' · '+inr(price(plan()))+'/'+(state.billing==='monthly'?'month':'quarter')+' <span class="tag">Active</span>'
     : 'Not subscribed yet';
@@ -1340,7 +1493,7 @@ function parentHomeHTML(){
   +'<div class="card" style="margin-bottom:14px"><div style="display:flex;gap:13px;align-items:center"><div class="avatar">A</div><div><b class="disp" style="font-size:17px">Aarav Menon · U-14</b><div class="muted small">'+s.name+' · Level 2 Skill Builder · '+s.coach+'</div></div><span class="tag" style="margin-left:auto">On track</span></div>'
   +skillBars(x)+'</div>'
   +'<div class="kpi-grid"><div class="kpi"><b>92<i>%</i></b><span>Attendance</span></div><div class="kpi"><b>'+state.points.toLocaleString('en-IN')+'</b><span>Champion pts</span></div><div class="kpi"><b>9 days</b><span>Streak</span></div></div>'
-  +'<div class="card next" style="margin-bottom:14px"><div class="when"><span class="small">SAT</span><b>7 AM</b></div><div><b>Next ground session</b><div class="muted small">'+x.venue+' · '+s.coach.split('·')[0].trim()+' · Bring '+x.kit.toLowerCase()+'</div></div></div>'
+  +'<div class="card next" style="margin-bottom:14px"><div class="when"><span class="small">SAT</span><b>7 AM</b></div><div><b>Next ground session</b><div class="muted small">'+centreLabel()+' · '+s.coach.split('·')[0].trim()+' · Bring '+x.kit.toLowerCase()+'</div></div></div>'
   +'<div class="note-card" style="margin-bottom:14px"><span class="tag">Coach note</span><p class="small" style="margin:10px 0 0;line-height:1.6">“Aarav’s first touch has improved a lot this month. Next focus: decision-making under pressure before the City League knockouts.” — '+s.coach.split('·')[0].trim()+'</p></div>'
   +'<div style="display:flex;gap:10px;margin-bottom:6px"><button class="btn small" data-role-action="Monthly progress report sent to your email (demo)" style="flex:1">Download report</button><button class="btn small ghost" data-go="plans" style="flex:1">Manage plan</button></div>'
   +'<h3 class="sec">Pathway status</h3><div class="card"><b class="disp">Level 2 of 4 · Skill Builder</b><div class="roadbar"><i></i><i></i><i style="background:#e4e4e7"></i><i style="background:#e4e4e7"></i></div><div class="roadlabels"><span>Foundation ✓</span><span>Skill Builder</span><span>Match Ready</span><span>Elite</span></div><p class="muted small" style="margin:11px 0 0;line-height:1.55">Next milestone: Skill Builder certificate + first tournament entry at month 6. Scout-ready profile unlocks at Level 3.</p></div>';
@@ -1351,7 +1504,7 @@ function coachHomeHTML(){
   +'<div class="kpi-grid"><div class="kpi"><b>48</b><span>Athletes</span></div><div class="kpi"><b>6</b><span>Sessions / wk</span></div><div class="kpi"><b>4.9<i>★</i></b><span>Parent rating</span></div></div>'
   +'<h3 class="sec" style="margin-top:4px">Today’s sessions</h3>'
   +'<div class="session dark"><div class="when"><span>ONLINE</span><b>6 PM</b></div><div><b>U-14 · '+x.modules[1][0]+'</b><div class="muted small">Live class · 18 athletes enrolled</div></div><button class="btn small" data-role-action="Live class studio opens in the live app (demo)" style="margin-left:auto">Start</button></div>'
-  +'<div class="session"><div class="when"><span>SAT</span><b>7 AM</b></div><div><b>U-14 ground practice</b><div class="muted small">'+x.venue+' · session plan ready</div></div><button class="btn small ghost" data-go="train" style="margin-left:auto">Plan</button></div>'
+  +'<div class="session"><div class="when"><span>SAT</span><b>7 AM</b></div><div><b>U-14 ground practice</b><div class="muted small">'+centreLabel()+' · session plan ready</div></div><button class="btn small ghost" data-go="train" style="margin-left:auto">Plan</button></div>'
   +'<div class="session"><div class="when"><span>SUN</span><b>9 AM</b></div><div><b>City League match day</b><div class="muted small">Hotsport Strikers vs Northside · squad of 14</div></div></div>'
   +'<h3 class="sec">Needs your attention</h3><div class="roster">'
   +'<div class="rrow"><span class="mini">A</span><span><b>Aarav Menon · U-14</b><small>Ready for Level 3 assessment</small></span><button class="att-btn" data-role-action="Assessment scheduled for Aarav (demo)">Assess</button></div>'
@@ -1368,13 +1521,13 @@ function parentTrainHTML(){
   +'<div class="dayrow"><span class="d">MON</span><span><b>Online lesson ✓</b><span class="muted">Completed · +40 pts</span></span><span class="mode">Done</span></div>'
   +'<div class="dayrow"><span class="d">WED</span><span><b>Live coach class ✓</b><span class="muted">Attended · coach feedback added</span></span><span class="mode">Done</span></div>'
   +'<div class="dayrow"><span class="d">FRI</span><span><b>Match prep lesson</b><span class="muted">12 min · due before Saturday</span></span><span class="mode">Pending</span></div>'
-  +'<div class="dayrow ground"><span class="d">SAT</span><span><b>Ground practice · 7 AM</b><span class="muted">'+x.venue+' · attendance alert will be sent to you</span></span><span class="mode">Booked</span></div></div>'
+  +'<div class="dayrow ground"><span class="d">SAT</span><span><b>Ground practice · 7 AM</b><span class="muted">'+centreLabel()+' · attendance alert will be sent to you</span></span><span class="mode">Booked</span></div></div>'
   +'<div style="height:14px"></div><button class="btn ghost" data-role-action="Leave request sent to coach (demo)">Request leave / reschedule</button>';
 }
 function coachTrainHTML(){
   var s=sport(),x=EXTRA[s.id];
   var roster=[['Aarav Menon','U-14 · Level 2'],['Vihaan Raj','U-14 · Level 3'],['Kabir Shah','U-12 · Level 1'],['Sana Farooq','U-14 · Level 2'],['Ananya Pillai','U-12 · Level 2']];
-  return roleBanner('⚑','Session planner','Saturday '+s.name+' ground session · '+x.venue)
+  return roleBanner('⚑','Session planner','Saturday '+s.name+' ground session · '+centreLabel())
   +'<div class="card" style="margin-bottom:14px"><span class="tag">Session plan · 90 min</span><ul class="tick"><li>Warm-up &amp; movement prep · 10 min</li><li>'+x.modules[1][0]+' — main drill block · 35 min</li><li>Small-sided games · 30 min</li><li>Cool-down, feedback &amp; points · 15 min</li></ul></div>'
   +'<h3 class="sec" style="margin-top:4px">Mark attendance</h3><div class="roster">'
   +roster.map(function(r){return '<div class="rrow"><span class="mini">'+r[0].charAt(0)+'</span><span><b>'+r[0]+'</b><small>'+r[1]+'</small></span><button type="button" class="att-btn" data-att>Present</button></div>'}).join('')
