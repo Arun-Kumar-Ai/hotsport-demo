@@ -61,7 +61,7 @@ footer{color:#64748b;border-top:1px solid #1e293b;padding:28px 0;margin-top:40px
 <div class="grid">
 <div class="card"><div class="icon">📚</div><h3>Hybrid training</h3><p class="muted">Mon–Fri online: rules, technique breakdowns, tactics, fitness and injury prevention. Sat–Sun offline: drills, matches, coach feedback.</p></div>
 <div class="card"><div class="icon">🏆</div><h3>Gamification that teaches</h3><p class="muted">Points for attendance, modules, quizzes, practice wins and helping peers. Badges, avatar levels and leaderboards reward consistency — not just talent.</p></div>
-<div class="card"><div class="icon">🧠</div><h3>SoulSync mental fitness</h3><p class="muted">Pre-game focus, post-game recovery, confidence and performance-anxiety tools, woven into the training week.</p></div>
+<div class="card"><div class="icon">🧠</div><h3>SoulSync — Coming Soon</h3><p class="muted">The SoulDesk family’s B2C mental-fitness line. In Hotsport it arrives as a coming-soon companion — focus before, recover after. Full launch follows SoulDesk B2B establishment.</p></div>
 <div class="card"><div class="icon">⚔️</div><h3>Tournaments &amp; rankings</h3><p class="muted">School, academy and local leagues with digital brackets, live scoring and quarterly rankings. Talent gets seen.</p></div>
 <div class="card"><div class="icon">📊</div><h3>Coach / school SaaS</h3><p class="muted">Attendance, skill progress, at-risk alerts and parent reports — one dashboard instead of registers and WhatsApp chaos.</p></div>
 <div class="card"><div class="icon">📱</div><h3>AI form-check <span class="pill">Roadmap</span></h3><p class="muted">Phone-camera drill analysis for home practice: count reps, flag posture, send the clip to your coach. Teaser concept, not live yet.</p></div>
@@ -127,7 +127,7 @@ footer{color:#64748b;border-top:1px solid #1e293b;padding:28px 0;margin-top:40px
 </section>
 
 <section class="view" id="soulsync">
-<h2>SoulSync 🧠</h2><p class="muted">Mental fitness companion inside Hotsport — focus before, recover after, confidence always.</p>
+<h2>SoulSync 🧠 <span style='background:#c8f31d;color:#111;padding:2px 8px;border-radius:999px;font-size:12px;vertical-align:middle'>COMING SOON</span></h2><p class="muted">SoulDesk’s B2C line, previewed inside Hotsport. Mental fitness for athletes — focus before, recover after, confidence always. Full SoulSync launches after SoulDesk B2B is established; this is a taste of what’s coming.</p>
 <div class="grid">
 <div class="card"><h3>Breathing reset</h3><div class="breath" id="breath"><div><strong id="breathTxt">Ready?</strong><br><small id="breathSub">4-4-4 box breathing</small></div></div><button class="btn" onclick="startBreath()">Start 1-minute reset</button></div>
 <div class="card"><h3>Mood check-in</h3><p class="muted">How are you arriving today?</p><div id="moods"><button class="slot" onclick="mood(this)">😄 Energised</button><button class="slot" onclick="mood(this)">😐 Okay</button><button class="slot" onclick="mood(this)">😰 Nervous</button><button class="slot" onclick="mood(this)">😴 Tired</button></div><p id="moodMsg" class="muted"></p></div>
@@ -139,8 +139,8 @@ footer{color:#64748b;border-top:1px solid #1e293b;padding:28px 0;margin-top:40px
 <section class="view" id="pricing">
 <h2>Pricing — India-first, honest</h2><p class="muted">Sample / hypothesis pricing for validation, refined from the original USD tiers to Indian family and school budgets. To be tested in pilot conversations — not live prices.</p>
 <div class="grid">
-<div class="card price"><h3>Starter</h3><strong>₹499</strong><span class="muted">/month</span><p class="muted">Online curriculum, quizzes, SoulSync basics, points &amp; badges</p></div>
-<div class="card price hot"><h3>Champion ⭐</h3><strong>₹1,499</strong><span class="muted">/month</span><p class="muted">Hybrid training, weekend practice, tournaments, coach feedback, advanced SoulSync</p></div>
+<div class="card price"><h3>Starter</h3><strong>₹499</strong><span class="muted">/month</span><p class="muted">Online curriculum, quizzes, points &amp; badges · SoulSync coming soon</p></div>
+<div class="card price hot"><h3>Champion ⭐</h3><strong>₹1,499</strong><span class="muted">/month</span><p class="muted">Hybrid training, weekend practice, tournaments, coach feedback · SoulSync coming soon</p></div>
 <div class="card price"><h3>Family</h3><strong>₹2,499</strong><span class="muted">/month</span><p class="muted">Up to 3 athletes, parent dashboard, sibling challenges</p></div>
 <div class="card price"><h3>School / Academy</h3><strong>₹149</strong><span class="muted">/student/month</span><p class="muted">SaaS dashboard, attendance, reports, leagues, safeguarding tools</p></div>
 <div class="card price"><h3>Corporate</h3><strong>₹299</strong><span class="muted">/employee/month</span><p class="muted">Fitness, leagues and mental-fitness programs for teams</p></div>
@@ -154,10 +154,10 @@ footer{color:#64748b;border-top:1px solid #1e293b;padding:28px 0;margin-top:40px
 <button class="btn" onclick="pilot()">Submit pilot interest</button><p id="pilotMsg" class="muted"></p></div>
 </section>
 
-<footer><b>HOTSPORT</b> · Learn. Play. Compete. Thrive.<br>An ABBF initiative by Arun &amp; Bharath. Product demo with sample data — no customers, partners or traction are claimed on this page. Curriculum, Champion Plan gamification, tournaments and SoulSync are from the founders' original Hotsport documents, refined for this demo.</footer>
+<footer><b>HOTSPORT</b> · Learn. Play. Compete. Thrive.<br>An ABBF initiative by Arun &amp; Bharath. Product demo with sample data — no customers, partners or traction are claimed on this page. Curriculum, Champion Plan gamification and tournaments are from the founders' 2024–25 Hotsport documents, modernised for 2026. SoulSync is SoulDesk’s B2C line — coming soon, launching after SoulDesk B2B is established.</footer>
 </main><div class="toast" id="toast"></div>
 <script>
-const views=[['overview','Overview'],['athlete','Athlete'],['coach','Coach / School'],['tournaments','Tournaments'],['soulsync','SoulSync'],['pricing','Pricing & Pilot']];
+const views=[['overview','Overview'],['athlete','Athlete'],['coach','Coach / School'],['tournaments','Tournaments'],['soulsync','SoulSync · Soon'],['pricing','Pricing & Pilot']];
 const tabs=document.getElementById('tabs');
 views.forEach(([id,label],i)=>{let b=document.createElement('button');b.textContent=label;b.dataset.id=id;if(i==0)b.className='on';b.onclick=()=>go(id);tabs.appendChild(b)});
 function go(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==id));document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.id==id));window.scrollTo({top:0,behavior:'smooth'})}
