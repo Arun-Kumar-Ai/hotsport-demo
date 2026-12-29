@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HOTSPORT — Learn. Play. Compete. Thrive.</title><meta name="description" content="Hybrid sports training + mental fitness platform for schools, academies and athletes. Demo with sample data.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0f1a'/><text x='50' y='68' font-size='58' font-family='Arial' font-weight='900' fill='%23c8f31d' text-anchor='middle'>H</text></svg>">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#070b14;color:#eef2ff}
+a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 18px 90px}
+header{position:sticky;top:0;z-index:20;background:rgba(7,11,20,.92);backdrop-filter:blur(12px);border-bottom:1px solid #1e293b}
+.nav{display:flex;align-items:center;gap:14px;padding:14px 18px;max-width:1180px;margin:auto}
+.logo{font-weight:950;letter-spacing:.5px;font-size:24px}.logo span{color:#c8f31d}.logo i{color:#ff6b1a;font-style:normal}
+.badge{margin-left:auto;background:#162033;border:1px solid #2b3a55;color:#b9c6e2;padding:6px 10px;border-radius:999px;font-size:12px}
+.tabs{display:flex;gap:8px;overflow:auto;padding:0 18px 14px;max-width:1180px;margin:auto;scrollbar-width:none}
+.tabs button{white-space:nowrap;border:1px solid #26344d;background:#0d1526;color:#cbd5e1;padding:10px 14px;border-radius:999px;font-weight:700;cursor:pointer}
+.tabs button.on{background:#c8f31d;color:#0a0f1a;border-color:#c8f31d}
+.view{display:none}.view.on{display:block;animation:fade .35s}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.hero{padding:52px 0 28px;display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:34px}}
+.eyebrow{color:#c8f31d;font-weight:900;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,76px);line-height:.95;margin:14px 0}h1 em{color:#c8f31d;font-style:normal}h1 b{color:#ff6b1a}
+.lead{color:#aebbd6;font-size:18px;line-height:1.6;max-width:650px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{background:#c8f31d;color:#0a0f1a;border:0;padding:14px 20px;border-radius:14px;font-weight:900;cursor:pointer}.btn2{background:transparent;color:#fff;border:1px solid #334155;padding:14px 20px;border-radius:14px;font-weight:800;cursor:pointer}
+.phone{background:linear-gradient(160deg,#101a2e,#0b1220);border:1px solid #26344d;border-radius:28px;padding:20px;box-shadow:0 30px 80px #0008}
+.ring{width:150px;height:150px;border-radius:50%;margin:10px auto;display:grid;place-items:center;background:conic-gradient(#c8f31d 0 72%,#1e293b 72%);position:relative}
+.ring:after{content:"";position:absolute;inset:14px;background:#0d1526;border-radius:50%}.ring div{z-index:1;text-align:center}.ring strong{font-size:34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:#0d1526;border:1px solid #1e293b;border-radius:20px;padding:20px}.card h3{margin:8px 0}.muted{color:#94a3b8;line-height:1.55}.icon{font-size:28px}
+h2{font-size:34px;margin:36px 0 8px}.pill{display:inline-block;background:#162033;border:1px solid #2b3a55;padding:7px 11px;border-radius:999px;margin:4px;font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}@media(max-width:820px){.kpis{grid-template-columns:1fr 1fr}}
+.kpi{background:#0d1526;border:1px solid #1e293b;border-radius:18px;padding:18px}.kpi strong{font-size:30px;color:#c8f31d;display:block}
+.bar{height:10px;background:#1e293b;border-radius:99px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,#c8f31d,#ff6b1a)}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid #1e293b}
+select,input,textarea{width:100%;background:#0a1120;color:#fff;border:1px solid #334155;border-radius:12px;padding:12px;margin:6px 0 14px}
+label{font-size:13px;color:#94a3b8;font-weight:700}
+.slot{border:1px solid #334155;background:#0a1120;color:#fff;padding:11px;border-radius:12px;cursor:pointer;width:100%;text-align:left;margin:6px 0}.slot.sel{border-color:#c8f31d;background:#18240f}
+.bracket{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:center}@media(max-width:820px){.bracket{grid-template-columns:1fr}}
+.match{background:#0a1120;border:1px solid #26344d;border-radius:16px;padding:14px;margin:10px 0}.win{color:#c8f31d;font-weight:900}
+.breath{width:190px;height:190px;border-radius:50%;margin:24px auto;background:radial-gradient(circle,#c8f31d33,#ff6b1a22);border:2px solid #c8f31d;display:grid;place-items:center;text-align:center;transition:transform 4s ease-in-out}
+.breath.big{transform:scale(1.22)}
+.price strong{font-size:36px;color:#c8f31d}.hot{border-color:#c8f31d;box-shadow:0 0 0 1px #c8f31d}
+footer{color:#64748b;border-top:1px solid #1e293b;padding:28px 0;margin-top:40px;line-height:1.6}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:#c8f31d;color:#0a0f1a;font-weight:900;padding:14px 18px;border-radius:14px;transition:.3s;z-index:50;max-width:92vw;text-align:center}.toast.show{transform:translateX(-50%)}
+.note{background:#141021;border:1px solid #3b2f5e;border-radius:16px;padding:16px;color:#c4b5fd}
+</style></head><body>
+<header><div class="nav"><div class="logo">HOT<span>SPORT</span><i>.</i></div><div class="badge">Demo · Sample data</div></div>
+<nav class="tabs" id="tabs"></nav></header>
+<main class="wrap">
+
+<section class="view on" id="overview">
+<div class="hero"><div>
+<div class="eyebrow">Learn · Play · Compete · Thrive</div>
+<h1>Where<br><em>champions</em><br>are <b>made.</b></h1>
+<p class="lead">Hybrid sports training for schools, academies and athletes — online theory on weekdays, real practice on weekends, mental fitness built in, and tournaments that make progress visible.</p>
+<div class="cta"><button class="btn" onclick="go('athlete')">Try athlete app →</button><button class="btn2" onclick="go('pricing')">Start a pilot</button></div>
+<p class="muted">An ABBF initiative by Arun &amp; Bharath. This is a product demo — all names, scores and numbers are sample data, not traction.</p>
+</div>
+<div class="phone"><div class="eyebrow" style="text-align:center">Today · Football U14</div><div class="ring"><div><strong id="heroPts">1,240</strong><br><small>Champion points</small></div></div>
+<div class="row"><span>🔥 12-day streak</span><b>Level: Rising Star</b></div>
+<div class="row"><span>Weekend practice</span><b>Sat 7:00 AM</b></div>
+<div class="row"><span>SoulSync focus</span><b>Pre-match calm</b></div></div></div>
+
+<h2>One system, not five apps</h2><p class="muted">Academies teach skills. Apps teach theory. Hotsport connects the week into one loop a child actually wants to complete.</p>
+<div class="grid">
+<div class="card"><div class="icon">📚</div><h3>Hybrid training</h3><p class="muted">Mon–Fri online: rules, technique breakdowns, tactics, fitness and injury prevention. Sat–Sun offline: drills, matches, coach feedback.</p></div>
+<div class="card"><div class="icon">🏆</div><h3>Gamification that teaches</h3><p class="muted">Points for attendance, modules, quizzes, practice wins and helping peers. Badges, avatar levels and leaderboards reward consistency — not just talent.</p></div>
+<div class="card"><div class="icon">🧠</div><h3>SoulSync mental fitness</h3><p class="muted">Pre-game focus, post-game recovery, confidence and performance-anxiety tools, woven into the training week.</p></div>
+<div class="card"><div class="icon">⚔️</div><h3>Tournaments &amp; rankings</h3><p class="muted">School, academy and local leagues with digital brackets, live scoring and quarterly rankings. Talent gets seen.</p></div>
+<div class="card"><div class="icon">📊</div><h3>Coach / school SaaS</h3><p class="muted">Attendance, skill progress, at-risk alerts and parent reports — one dashboard instead of registers and WhatsApp chaos.</p></div>
+<div class="card"><div class="icon">📱</div><h3>AI form-check <span class="pill">Roadmap</span></h3><p class="muted">Phone-camera drill analysis for home practice: count reps, flag posture, send the clip to your coach. Teaser concept, not live yet.</p></div>
+</div>
+
+<h2>8 sports, 3 age pathways</h2>
+<div><span class="pill">⚽ Football</span><span class="pill">🏀 Basketball</span><span class="pill">🎾 Tennis</span><span class="pill">🏸 Badminton</span><span class="pill">🏏 Cricket</span><span class="pill">🏃 Athletics</span><span class="pill">🏊 Swimming</span><span class="pill">🥋 Martial Arts</span></div>
+<div class="grid">
+<div class="card"><h3>Kids 6–12</h3><p class="muted">Fun-first fundamentals, coordination, confidence. Parent view included.</p></div>
+<div class="card"><h3>Teens 13–18</h3><p class="muted">Technique, tactics, fitness benchmarks, tournament pathway and talent ID.</p></div>
+<div class="card"><h3>Adults 18+</h3><p class="muted">Skill, fitness and corporate leagues — serious training without academy hours.</p></div>
+</div>
+<div class="note"><b>Talent ID pathway:</b> consistent points + tournament performance + coach assessment build a verified athlete profile scouts and academies can actually trust. <b>Safeguarding:</b> verified coaches, parent visibility, no open DMs for minors, attendance check-in/out.</div>
+</section>
+
+<section class="view" id="athlete">
+<h2>Athlete app</h2><p class="muted">Sample athlete: Aarav, 13 · Football · Rising Star</p>
+<div class="kpis"><div class="kpi"><strong id="pts">1,240</strong>Champion points</div><div class="kpi"><strong>12 🔥</strong>Day streak</div><div class="kpi"><strong>#4</strong>Academy rank</div><div class="kpi"><strong>86%</strong>Attendance</div></div>
+<div class="grid">
+<div class="card"><h3>Today's training</h3><p class="muted">Module 3 · First touch under pressure (18 min) + tactical quiz</p><div class="bar"><i style="width:65%"></i></div><p class="muted">65% of this week's plan done</p>
+<h3>Quick quiz · +20 pts</h3><p>Your team loses the ball high up the pitch. First job?</p>
+<button class="slot" onclick="quiz(this,false)">Walk back slowly</button>
+<button class="slot" onclick="quiz(this,true)">Press immediately, nearest player first</button>
+<button class="slot" onclick="quiz(this,false)">Blame the referee 😄</button><p id="quizMsg" class="muted"></p></div>
+
+<div class="card"><h3>Weekly hybrid schedule</h3>
+<div class="row"><span>Mon</span><b>Rules &amp; roles · online</b></div><div class="row"><span>Tue</span><b>Technique lab · online</b></div><div class="row"><span>Wed</span><b>Tactics film room</b></div><div class="row"><span>Thu</span><b>Advanced skills</b></div><div class="row"><span>Fri</span><b>Fitness + SoulSync</b></div><div class="row"><span>Sat–Sun</span><b style="color:#c8f31d">Ground practice + match</b></div>
+<h3>Book offline session</h3><div id="slots">
+<button class="slot" onclick="pick(this)">Sat 7:00 AM · Turf A · Coach sample</button>
+<button class="slot" onclick="pick(this)">Sat 9:00 AM · Turf B</button>
+<button class="slot" onclick="pick(this)">Sun 7:00 AM · Turf A</button></div>
+<button class="btn" onclick="book()">Confirm booking</button><p id="bookMsg" class="muted"></p></div>
+
+<div class="card"><h3>Badges</h3><p><span class="pill">👣 First Step</span><span class="pill">🎯 Skill Master</span><span class="pill">🤝 Team Player</span><span class="pill">🔥 Consistency</span><span class="pill">🧠 Mental Warrior</span><span class="pill">🏆 Champion · locked</span></p>
+<h3>How points work</h3><p class="muted">Attendance 10 · Module 50 · Quiz 20 · Practice win 30 · Tournament 100 · Helping peers 15</p>
+<h3>Levels</h3><p class="muted">Beginner → Explorer → Rising Star → Pro → Elite → Champion</p>
+<div class="bar"><i style="width:72%"></i></div><p class="muted">260 pts to Pro</p></div>
+</div>
+
+<div class="card"><h3>Leaderboard</h3><label>Filter</label><select id="lbFilter" onchange="renderLB()"><option value="academy">My academy</option><option value="city">City</option><option value="school">School</option></select><div id="lb"></div><p class="muted">Sample rankings. Parent view snippet: weekly progress, attendance and coach note — no chat access for minors.</p></div>
+</section>
+
+<section class="view" id="coach">
+<h2>Coach / school dashboard</h2><p class="muted">Sample academy · 128 athletes · 6 coaches</p>
+<div class="kpis"><div class="kpi"><strong>128</strong>Athletes</div><div class="kpi"><strong>87%</strong>Attendance</div><div class="kpi"><strong>+14%</strong>Skill index / term</div><div class="kpi"><strong>6</strong>Need attention</div></div>
+<div class="grid">
+<div class="card"><h3>Skill progress</h3><p class="muted">Technique</p><div class="bar"><i style="width:78%"></i></div><p class="muted">Fitness</p><div class="bar"><i style="width:71%"></i></div><p class="muted">Tactics</p><div class="bar"><i style="width:64%"></i></div><p class="muted">Mental fitness</p><div class="bar"><i style="width:69%"></i></div></div>
+<div class="card"><h3>⚠️ At-risk / follow up</h3><div class="row"><span>Sample athlete A</span><b>Missed 3 sessions</b></div><div class="row"><span>Sample athlete B</span><b>Streak broken</b></div><div class="row"><span>Sample athlete C</span><b>Low SoulSync mood</b></div><p class="muted">Coach nudge + parent note suggested. Aggregate wellbeing only — private journals stay private.</p></div>
+<div class="card"><h3>This week</h3><div class="row"><span>Online completion</span><b>82%</b></div><div class="row"><span>Weekend turnout</span><b>91%</b></div><div class="row"><span>Quizzes passed</span><b>76%</b></div><div class="row"><span>Parent reports sent</span><b>128</b></div></div>
+</div></section>
+
+<section class="view" id="tournaments">
+<h2>Tournaments</h2><p class="muted">Sample U14 inter-academy cup · digital bracket, live scoring mock</p>
+<div class="card"><h3>🔴 Live now</h3><div class="row"><span>Sample Academy A vs Sample School B</span><strong id="liveScore">2 – 1</strong></div><p class="muted" id="liveMin">63' · second half</p><button class="btn2" onclick="goal()">Simulate goal</button></div>
+<div class="bracket">
+<div><h3>Quarter-finals</h3><div class="match">A <span class="win">3–0</span> D</div><div class="match">B <span class="win">2–1</span> C</div><div class="match">E <span class="win">1–0</span> H</div><div class="match">F <span class="win">4–2</span> G</div></div>
+<div><h3>Semi-finals</h3><div class="match">A vs B · Sat</div><div class="match">E vs F · Sat</div></div>
+<div><h3>Final</h3><div class="match">🏆 Winner takes Champion points + trophy<br><span class="muted">Quarterly regional → annual championship pathway</span></div></div>
+</div>
+<div class="grid"><div class="card"><h3>Calendar</h3><p class="muted">Monthly academy league · Quarterly regional cup · Annual Hotsport Championship (vision)</p></div>
+<div class="card"><h3>Categories</h3><p class="muted">U12 · U14 · U16 · U21 · Open, by sport and city</p></div>
+<div class="card"><h3>Rankings</h3><p class="muted">Points from performance, consistency and sportsmanship — published quarterly.</p></div></div>
+</section>
+
+<section class="view" id="soulsync">
+<h2>SoulSync 🧠</h2><p class="muted">Mental fitness companion inside Hotsport — focus before, recover after, confidence always.</p>
+<div class="grid">
+<div class="card"><h3>Breathing reset</h3><div class="breath" id="breath"><div><strong id="breathTxt">Ready?</strong><br><small id="breathSub">4-4-4 box breathing</small></div></div><button class="btn" onclick="startBreath()">Start 1-minute reset</button></div>
+<div class="card"><h3>Mood check-in</h3><p class="muted">How are you arriving today?</p><div id="moods"><button class="slot" onclick="mood(this)">😄 Energised</button><button class="slot" onclick="mood(this)">😐 Okay</button><button class="slot" onclick="mood(this)">😰 Nervous</button><button class="slot" onclick="mood(this)">😴 Tired</button></div><p id="moodMsg" class="muted"></p></div>
+<div class="card"><h3>Pre-match routine</h3><div class="row"><span>1. Breathe</span><b>2 min</b></div><div class="row"><span>2. Visualise first action</span><b>1 min</b></div><div class="row"><span>3. One cue word</span><b>“Sharp”</b></div><div class="row"><span>4. Trust training</span><b>Play free</b></div><p class="muted">Plus guided meditations, mental-strength quizzes, expert webinars and weekly Mind–Muscle Sync tasks.</p></div>
+</div>
+<div class="note">SoulSync supports performance and wellbeing. It is not a substitute for professional mental-health care; safeguarding and referral pathways are part of the real product design.</div>
+</section>
+
+<section class="view" id="pricing">
+<h2>Pricing — India-first, honest</h2><p class="muted">Sample / hypothesis pricing for validation, refined from the original USD tiers to Indian family and school budgets. To be tested in pilot conversations — not live prices.</p>
+<div class="grid">
+<div class="card price"><h3>Starter</h3><strong>₹499</strong><span class="muted">/month</span><p class="muted">Online curriculum, quizzes, SoulSync basics, points &amp; badges</p></div>
+<div class="card price hot"><h3>Champion ⭐</h3><strong>₹1,499</strong><span class="muted">/month</span><p class="muted">Hybrid training, weekend practice, tournaments, coach feedback, advanced SoulSync</p></div>
+<div class="card price"><h3>Family</h3><strong>₹2,499</strong><span class="muted">/month</span><p class="muted">Up to 3 athletes, parent dashboard, sibling challenges</p></div>
+<div class="card price"><h3>School / Academy</h3><strong>₹149</strong><span class="muted">/student/month</span><p class="muted">SaaS dashboard, attendance, reports, leagues, safeguarding tools</p></div>
+<div class="card price"><h3>Corporate</h3><strong>₹299</strong><span class="muted">/employee/month</span><p class="muted">Fitness, leagues and mental-fitness programs for teams</p></div>
+<div class="card"><h3>Why this shape?</h3><p class="muted">Families already pay academy fees; Hotsport must add value without doubling cost. Schools need per-student pricing they can put in a budget line. Pilot first, price proof second.</p></div>
+</div>
+<div class="card"><h3>Request a pilot (demo form)</h3>
+<label>Your name</label><input id="pName" placeholder="e.g. Priya Nair">
+<label>I am a</label><select id="pType"><option>School</option><option>Sports academy</option><option>Parent / athlete</option><option>Corporate</option></select>
+<label>City</label><input id="pCity" placeholder="e.g. Kochi">
+<label>Message</label><textarea id="pMsg" rows="3" placeholder="Sports, age groups, number of athletes…"></textarea>
+<button class="btn" onclick="pilot()">Submit pilot interest</button><p id="pilotMsg" class="muted"></p></div>
+</section>
+
+<footer><b>HOTSPORT</b> · Learn. Play. Compete. Thrive.<br>An ABBF initiative by Arun &amp; Bharath. Product demo with sample data — no customers, partners or traction are claimed on this page. Curriculum, Champion Plan gamification, tournaments and SoulSync are from the founders' original Hotsport documents, refined for this demo.</footer>
+</main><div class="toast" id="toast"></div>
+<script>
+const views=[['overview','Overview'],['athlete','Athlete'],['coach','Coach / School'],['tournaments','Tournaments'],['soulsync','SoulSync'],['pricing','Pricing & Pilot']];
+const tabs=document.getElementById('tabs');
+views.forEach(([id,label],i)=>{let b=document.createElement('button');b.textContent=label;b.dataset.id=id;if(i==0)b.className='on';b.onclick=()=>go(id);tabs.appendChild(b)});
+function go(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==id));document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.id==id));window.scrollTo({top:0,behavior:'smooth'})}
+function toast(t){let e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),3200)}
+let points=1240,quizDone=false;
+function quiz(el,ok){if(quizDone)return;quizDone=true;el.classList.add('sel');if(ok){points+=20;document.getElementById('pts').textContent=points.toLocaleString('en-IN');document.getElementById('heroPts').textContent=points.toLocaleString('en-IN');document.getElementById('quizMsg').textContent='Correct — counter-press wins balls and points. +20 Champion points.';toast('+20 Champion points 🏆')}else{document.getElementById('quizMsg').textContent='Not quite — nearest player presses immediately. Coach note added to your plan.'}}
+let slot='';function pick(el){document.querySelectorAll('#slots .slot').forEach(s=>s.classList.remove('sel'));el.classList.add('sel');slot=el.textContent}
+function book(){if(!slot){toast('Pick a session first');return}document.getElementById('bookMsg').textContent='Booked (demo): '+slot+'. Check-in QR and parent note would be sent in the real app.';toast('Session booked ✅')}
+const LB={academy:[['Sample A',1680],['Sample B',1545],['Sample C',1390],['Aarav (you)',1240],['Sample D',1180]],city:[['City sample A',2210],['City sample B',2055],['Aarav (you)',1240]],school:[['School sample A',1420],['Aarav (you)',1240],['School sample B',990]]};
+function renderLB(){let k=document.getElementById('lbFilter').value;document.getElementById('lb').innerHTML=LB[k].map((r,i)=>`<div class="row"><span>#${i+1} ${r[0]}</span><b>${r[1].toLocaleString('en-IN')} pts</b></div>`).join('')}renderLB();
+let score=[2,1],min=63;function goal(){score[Math.random()<.6?0:1]++;min+=4;document.getElementById('liveScore').textContent=score[0]+' – '+score[1];document.getElementById('liveMin').textContent=min+"' · live scoring mock";toast('Goal! Live score updated ⚽')}
+function mood(el){document.querySelectorAll('#moods .slot').forEach(s=>s.classList.remove('sel'));el.classList.add('sel');document.getElementById('moodMsg').textContent='Logged. SoulSync suggests a 2-minute breathing reset before training. Your journal stays private.'}
+let breathing=false;function startBreath(){if(breathing)return;breathing=true;let c=document.getElementById('breath'),t=document.getElementById('breathTxt'),s=document.getElementById('breathSub'),n=0;
+function phase(){if(n>=4){t.textContent='Done 🌿';s.textContent='Sharp. Calm. Ready.';c.classList.remove('big');breathing=false;toast('SoulSync reset complete 🧠');return}
+t.textContent='Breathe in';s.textContent='4 seconds';c.classList.add('big');
+setTimeout(()=>{t.textContent='Hold';setTimeout(()=>{t.textContent='Breathe out';c.classList.remove('big');setTimeout(()=>{n++;phase()},4000)},4000)},4000)}phase()}
+function pilot(){let n=document.getElementById('pName').value.trim();if(!n){toast('Add your name first');return}document.getElementById('pilotMsg').textContent='Thanks, '+n+' — demo only, nothing was sent. In the real pilot flow, Bharath would call you to scope sports, age groups and ground access.';toast('Pilot interest noted (demo) ✅')}
+</script></body></html>
