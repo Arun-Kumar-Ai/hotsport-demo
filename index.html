@@ -307,18 +307,25 @@ h3.sec span{margin-left:auto}
 .social button:nth-child(1){border-color:#0a0a0a}
 .toast{border-bottom:4px solid var(--volt)}
 /* tappable avatar + profile sheet (like other apps) */
-button.avatar{border:0;padding:0;position:relative;cursor:pointer;transition:transform .15s,box-shadow .15s}
+button.avatar{border:0;padding:0;position:relative;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .15s,box-shadow .15s}
 button.avatar::after{content:"";position:absolute;right:-2px;bottom:-2px;width:13px;height:13px;border-radius:50%;background:var(--volt);border:2.5px solid #fff}
 button.avatar:hover{box-shadow:0 0 0 3px var(--red-tint),0 8px 20px rgba(232,17,45,.28)}
 button.avatar:active{transform:scale(.94)}
-.profile-backdrop{position:absolute;inset:0;z-index:75;background:rgba(10,10,10,.5);backdrop-filter:blur(3px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s linear .25s}
-.profile-backdrop.open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .25s}
-/* Closed sheets must be truly hidden, not just translated off-screen:
-   on iOS Safari a transform-only hidden sheet can stay painted over the
-   other sheet (empty, unclosable). visibility + pointer-events fix that. */
-.profile-sheet{position:absolute;left:0;right:0;bottom:0;z-index:80;background:#fff;border-radius:28px 28px 0 0;padding:10px 20px calc(20px + var(--bottom-pad));max-height:92%;overflow-y:auto;scrollbar-width:none;transform:translateY(105%);visibility:hidden;pointer-events:none;transition:transform .34s cubic-bezier(.2,.9,.25,1),visibility 0s linear .34s;box-shadow:0 -24px 60px rgba(10,10,10,.35)}
+.profile-backdrop{position:absolute;inset:0;z-index:75;background:rgba(10,10,10,.5);backdrop-filter:blur(3px);display:none}
+.profile-backdrop.open{display:block;animation:hsFadeIn .25s ease both}
+.profile-backdrop.closing{animation:hsFadeOut .22s ease both;pointer-events:none}
+@keyframes hsFadeIn{from{opacity:0}to{opacity:1}}
+@keyframes hsFadeOut{from{opacity:1}to{opacity:0}}
+/* Closed sheets are display:none — truly gone, not translated/visibility
+   hidden. On iOS Safari a transform/visibility-hidden sheet or backdrop can
+   linger as an invisible layer that swallows the next tap (profile icon
+   worked once, then never again). display:none cannot intercept taps. */
+.profile-sheet{position:absolute;left:0;right:0;bottom:0;z-index:80;background:#fff;border-radius:28px 28px 0 0;padding:10px 20px calc(20px + var(--bottom-pad));max-height:92%;overflow-y:auto;scrollbar-width:none;display:none;box-shadow:0 -24px 60px rgba(10,10,10,.35)}
 .profile-sheet::-webkit-scrollbar{display:none}
-.profile-sheet.open{transform:none;visibility:visible;pointer-events:auto;transition:transform .34s cubic-bezier(.2,.9,.25,1)}
+.profile-sheet.open{display:block;animation:hsSheetUp .34s cubic-bezier(.2,.9,.25,1) both}
+.profile-sheet.closing{animation:hsSheetDown .22s ease both;pointer-events:none}
+@keyframes hsSheetUp{from{transform:translateY(105%)}to{transform:none}}
+@keyframes hsSheetDown{from{transform:none}to{transform:translateY(105%)}}
 .profile-sheet .profile-close{position:relative;z-index:2;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .profile-sheet .handle{width:44px;height:5px;border-radius:99px;background:#d4d4d8;margin:2px auto 16px;cursor:pointer;position:relative}
 .profile-sheet .handle::after{content:"";position:absolute;left:-30px;right:-30px;top:-14px;bottom:-14px}
@@ -663,6 +670,24 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
 .switch-row.on .go{color:#ff6673}
 .switch-row.browse{background:var(--red-tint);border-color:#fecdd3}
 .profile-sports{margin-top:16px}
+/* Returning subscriber: active subscriptions on sign-in */
+.active-subs{background:linear-gradient(120deg,#0a0a0a,#26262a 78%);color:#fff;border-radius:22px;padding:17px;margin-bottom:16px;position:relative;overflow:hidden;box-shadow:0 16px 34px rgba(10,10,10,.28)}
+.active-subs::after{content:"";position:absolute;right:-52px;top:-52px;width:150px;height:150px;border-radius:50%;border:22px solid rgba(232,17,45,.32);pointer-events:none}
+.active-subs>*{position:relative;z-index:1}
+.active-subs .tag{background:var(--volt);color:#fff}
+.active-subs h3{margin:11px 0 4px;font-size:21px;font-weight:900;font-style:italic;text-transform:uppercase;line-height:1.08}
+.active-subs h3 em{color:#ff4757}
+.active-subs .as-sub{margin:0 0 14px;color:#d4d4d8;font-size:13px;line-height:1.5}
+.as-row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:12px 13px;margin-bottom:9px;color:#fff}
+.as-row .dot{width:44px;height:44px;flex:none;border-radius:13px;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center}
+.as-row .dot svg{width:26px;height:26px}
+.as-row b{display:block;font-family:Archivo;font-size:15.5px}
+.as-row small{display:block;color:#d4d4d8;font-weight:700;font-size:12px;line-height:1.45;margin-top:2px}
+.as-row .as-badge{margin-left:auto;flex:none;background:#fff;color:#0a0a0a;font-size:11px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:6px 10px;white-space:nowrap}
+.as-row.on{border-color:var(--volt);background:rgba(232,17,45,.16)}
+.as-row.on .as-badge{background:var(--volt);color:#fff}
+.active-subs .btn{margin-top:5px}
+.active-subs .as-note{margin:11px 0 0;color:#a1a1aa;font-size:11.5px;font-weight:700;text-align:center}
 /* SoulSync coming-soon teasers */
 .soul-tease-head{margin:26px 0 4px;text-align:left}
 .soul-tease-head .tag{background:#0a0a0a;color:#fff}
@@ -759,7 +784,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
           </div>
         </div>
         <h2 class="disp" id="authTitle" style="font-size:30px;margin:4px 0 6px;font-weight:900">Create your account</h2>
-        <p class="muted" style="margin:0 0 20px">One account for training, tournaments and your Champion Plan progress.</p>
+        <p class="muted" id="authSub" style="margin:0 0 20px">One account for training, tournaments and your Champion Plan progress.</p>
         <div class="seg" role="tablist">
           <button id="segSignup" class="on">Sign up</button>
           <button id="segLogin">Log in</button>
@@ -792,10 +817,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <section class="screen" data-screen="sports">
       <div class="scroll">
         <div class="appbar"><div><div class="muted small" id="sportsHello">Welcome, Aarav</div><h2>Choose your sport</h2></div><div class="spacer"></div><button type="button" class="avatar" id="sportsAvatar" data-profile-open aria-label="Open your profile and account details" title="Your profile">A</button></div>
-        <div class="sports-back" id="sportsBack" style="display:none">
-          <button type="button" data-go="home">← My training</button>
-          <div style="min-width:0"><b id="sportsBackTitle">You’re subscribed</b><span>Browse every sport &amp; package below — add another sport or tap a subscribed one to switch.</span></div>
-        </div>
+        <div class="active-subs" id="activeSubs" style="display:none"></div>
         <div class="search"><input type="search" id="sportSearch" placeholder="Search football, cricket, yoga…" aria-label="Search sports"></div>
         <div class="chiprow" id="sportFilters">
           <button class="chip on" data-filter="All">All sports</button>
@@ -1143,7 +1165,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
       <button data-tab="profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Profile</button>
     </nav>
     <!-- PROFILE SHEET (tap the avatar, like other apps) -->
-    <div class="profile-backdrop" id="profileBackdrop"></div>
+    <div class="profile-backdrop" id="profileBackdrop" data-profile-close></div>
     <section class="profile-sheet" id="profileSheet" role="dialog" aria-modal="true" aria-label="Your profile and account details" aria-hidden="true">
       <div class="handle" data-profile-close title="Tap to close"></div>
       <div class="profile-head">
@@ -1190,7 +1212,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
       </div>
     </section>
     <!-- SWITCH SPORT SHEET -->
-    <div class="profile-backdrop" id="switchBackdrop"></div>
+    <div class="profile-backdrop" id="switchBackdrop" data-switch-close></div>
     <section class="profile-sheet" id="switchSheet" role="dialog" aria-modal="true" aria-label="Switch sport or browse all sports" aria-hidden="true">
       <div class="handle" data-switch-close title="Tap to close"></div>
       <div class="profile-head">
@@ -1396,6 +1418,29 @@ function restoreActive(){
     applySub(state.activeSport); selectSport(state.activeSport);
   }
 }
+/* Bottom sheets: open/close that always resets cleanly, so a sheet can be
+   opened, closed and opened again any number of times, however fast. */
+var sheetTimers={};
+function openSheet(sheetSel,backdropSel){
+  var sh=$(sheetSel),bd=$(backdropSel); if(!sh||!bd)return;
+  clearTimeout(sheetTimers[sheetSel]);
+  sh.classList.remove('closing'); bd.classList.remove('closing');
+  sh.classList.add('open'); sh.setAttribute('aria-hidden','false');
+  bd.classList.add('open');
+  sh.scrollTop=0;
+}
+function closeSheet(sheetSel,backdropSel){
+  var sh=$(sheetSel),bd=$(backdropSel);
+  if(!sh||!bd)return;
+  /* Close instantly — no exit animation, no timer. A sheet/backdrop left
+     fading out for a few hundred ms still swallows the very next tap on
+     the avatar underneath it (open -> back -> tap again did nothing),
+     which is exactly the bug reported. Gone means gone: display:none
+     via removing .open, so the next tap always lands. */
+  clearTimeout(sheetTimers[sheetSel]);
+  sh.classList.remove('open','closing'); bd.classList.remove('open','closing');
+  sh.setAttribute('aria-hidden','true');
+}
 function show(name){
   /* Navigating anywhere dismisses any open bottom sheet, so a sheet can
      never be left floating over the next screen. */
@@ -1409,6 +1454,9 @@ function show(name){
   var sc=$('[data-screen="'+name+'"] .scroll'); if(sc) sc.scrollTop=0;
 }
 document.addEventListener('click',function(e){
+  /* Delegated (not bound per-button) so the avatar opens the profile every
+     time, on every screen, however often it is tapped. */
+  var po=e.target.closest('[data-profile-open]'); if(po){openProfile();return}
   var go=e.target.closest('[data-go]'); if(go){show(go.dataset.go)}
   var jump=e.target.closest('[data-jump]'); if(jump){show(jump.dataset.jump)}
   var store=e.target.closest('[data-store]'); if(store){toast(store.dataset.store+' listing coming at launch — try the demo in the phone →');show('splash')}
@@ -1428,11 +1476,16 @@ document.addEventListener('click',function(e){
 $$('#bottomNav button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab)})});
 
 /* auth */
+var authMode='signup';
 function setAuth(mode){
+  authMode=mode;
   $('#segSignup').classList.toggle('on',mode==='signup');
   $('#segLogin').classList.toggle('on',mode==='login');
   $('#nameField').style.display=mode==='signup'?'':'none';
   $('#authTitle').textContent=mode==='signup'?'Create your account':'Welcome back';
+  $('#authSub').textContent=mode==='signup'
+    ?'One account for training, tournaments and your Champion Plan progress.'
+    :'Your active subscriptions, training and progress are right where you left them.';
   $('#authBtn').textContent=mode==='signup'?'Create account & continue':'Log in & continue';
 }
 $('#segSignup').addEventListener('click',function(){setAuth('signup')});
@@ -1444,15 +1497,43 @@ $$('#roleRow .chip').forEach(function(c){c.addEventListener('click',function(){
   var defaults=['Aarav Menon','Priya Menon','Imran Khan'];
   if(defaults.indexOf($('#inName').value.trim())>-1)$('#inName').value=state.role==='Parent'?'Priya Menon':state.role==='Coach'?'Imran Khan':'Aarav Menon';
 })});
+function seedReturningSubs(){
+  /* Demo returning account: already subscribed to two sports before signing
+     in again, so the active-subscription UI has something real to show. */
+  state.subs={
+    cricket:{plan:'champion',billing:'monthly',city:'Kochi',centreIdx:0},
+    football:{plan:'starter',billing:'monthly',city:'Kochi',centreIdx:0}
+  };
+  state.activeSport='cricket'; state.subscribed=true;
+}
 function enterSports(){
   var n=($('#inName').value||'').trim(); if(n) state.name=n;
   var em=($('#inEmail').value||'').trim(); if(em) state.email=em;
+  var returning=authMode==='login';
+  if(authMode==='signup'){
+    /* A brand-new account starts with no subscription. */
+    state.subs={}; state.subscribed=false; state.activeSport=null;
+  }else if(returning&&!subIds().length&&state.role!=='Coach'){
+    /* Returning user whose subscriptions predate this session. If they
+       subscribed earlier in this session, those are kept as-is instead. */
+    seedReturningSubs();
+  }
+  if(subIds().length){
+    state.subscribed=true;
+    if(!state.activeSport||!isSub(state.activeSport))state.activeSport=subIds()[0];
+    applySub(state.activeSport); selectSport(state.activeSport);
+  }
   var first=state.name.split(' ')[0];
-  $('#sportsHello').textContent='Welcome, '+first+' · '+state.role;
+  $('#sportsHello').textContent=(returning&&subIds().length?'Welcome back, ':'Welcome, ')+first+' · '+state.role;
   ['sportsAvatar','homeAvatar','profAvatar'].forEach(function(id){document.getElementById(id).textContent=first.charAt(0).toUpperCase()});
   $('#homeName').textContent=state.name; $('#profName').textContent=state.name;
   syncApp();
   if(state.role==='Coach'){show('home');toast('Welcome, Coach — your squads & sessions are ready')}
+  else if(returning&&subIds().length){
+    show('sports');
+    toast('Welcome back — '+subIds().map(function(id){return subSport(id).name}).join(' + ')
+      +' subscription'+(subIds().length>1?'s':'')+' active');
+  }
   else if(state.role==='Parent'){show('sports');toast('Parent view — choose your child’s sport')}
   else{show('sports');toast('Logged in as Athlete — pick your sport')}
 }
@@ -1678,11 +1759,34 @@ function renderSwitcher(){
     +(ids.length?' <span>'+ids.length+' subscribed</span>':'')+'</h3>'+rows
     +'<button type="button" class="switch-row browse" data-go="sports"><span class="dot" style="background:#0a0a0a;color:#fff;font-family:Archivo;font-weight:900">+</span>'
     +'<span style="flex:1;min-width:0"><b>Browse all sports &amp; packages</b><small>Add another sport or compare plans</small></span><span class="go">View all →</span></button>';
-  /* Sports list back banner */
-  var back=$('#sportsBack');
-  back.style.display=state.subscribed?'':'none';
-  if(state.subscribed){
-    $('#sportsBackTitle').textContent='You’re subscribed to '+ids.map(function(id){return subSport(id).name}).join(' + ');
+  /* Sports list: active subscriptions, front and centre for a returning
+     subscriber — continue, switch, or add another sport below. */
+  var box=$('#activeSubs');
+  if(box){
+    if(ids.length){
+      var activeId=(state.activeSport&&isSub(state.activeSport))?state.activeSport:ids[0];
+      var asRows=ids.map(function(id){
+        var s=subSport(id),sub=state.subs[id],p=subPlan(id),active=id===activeId;
+        var c=centresFor(id,sub.city)[sub.centreIdx];
+        var amt=sub.billing==='monthly'?p.monthly:Math.round(p.monthly*3*0.85);
+        return '<button type="button" class="as-row'+(active?' on':'')+'" data-activate-sport="'+id+'" aria-label="'
+          +(active?s.name+', active subscription':'Switch to '+s.name)+'">'
+          +'<span class="dot" style="background:'+s.color+';color:'+s.ink+'">'+GLYPHS[id]+'</span>'
+          +'<span style="flex:1;min-width:0"><b>'+s.name+' · '+p.name+' plan</b>'
+          +'<small>'+inr(amt)+'/'+(sub.billing==='monthly'?'month':'quarter')+' · Hotsport '+c.area+', '+sub.city+' · Sat '+c.batch+' practice</small></span>'
+          +'<span class="as-badge">'+(active?'● Active':'Switch →')+'</span></button>';
+      }).join('');
+      box.innerHTML=
+        '<span class="tag">● '+(ids.length>1?ids.length+' active subscriptions':'Active subscription')+'</span>'
+        +'<h3 class="disp">'+(state.role==='Parent'?'Aarav is <em>already in.</em>':'You’re <em>already in.</em>')+'</h3>'
+        +'<p class="as-sub">Welcome back — pick up right where you left off, switch between your sports, or add another one below.</p>'
+        +asRows
+        +'<button type="button" class="btn" data-go="home">Continue '+subSport(activeId).name+' training →</button>'
+        +'<p class="as-note">Renews automatically · pause or cancel anytime</p>';
+      box.style.display='';
+    }else{
+      box.style.display='none'; box.innerHTML='';
+    }
   }
 }
 function openSwitch(){
@@ -1699,19 +1803,9 @@ function openSwitch(){
       +'<span style="flex:1;min-width:0"><b>'+s.name+'</b><small>'+detail+'</small></span>'
       +'<span class="go">'+(active?'Active ✓':ids.length?'Switch →':'View plans →')+'</span></button>';
   }).join('');
-  $('#switchSheet').classList.add('open');
-  $('#switchSheet').setAttribute('aria-hidden','false');
-  $('#switchBackdrop').classList.add('open');
-  try{$('#switchClose').focus({preventScroll:true})}catch(e){}
+  openSheet('#switchSheet','#switchBackdrop');
 }
-function closeSwitch(){
-  var sh=$('#switchSheet'); if(!sh)return;
-  sh.classList.remove('open');
-  sh.setAttribute('aria-hidden','true');
-  $('#switchBackdrop').classList.remove('open');
-}
-$('#switchClose').addEventListener('click',closeSwitch);
-$('#switchBackdrop').addEventListener('click',closeSwitch);
+function closeSwitch(){closeSheet('#switchSheet','#switchBackdrop')}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSwitch()});
 function syncApp(){
   var s=sport(),p=plan(),x=EXTRA[s.id],coachShort=s.coach.split('·')[0].trim();
@@ -1842,7 +1936,13 @@ $('#notifyBtn').addEventListener('click',function(){
 });
 /* profile */
 $$('[data-menu]').forEach(function(b){b.addEventListener('click',function(){toast(b.dataset.menu+' (demo)')})});
-$('#logoutBtn').addEventListener('click',function(){state.subscribed=false;state.subs={};state.activeSport=null;syncApp();show('splash');toast('Logged out — see you at practice')});
+function logout(){
+  /* Logging out must not cancel anything: subscriptions stay active on the
+     account and are shown again at the next sign-in. */
+  show('splash');
+  toast(subIds().length?'Logged out — your subscription'+(subIds().length>1?'s stay':' stays')+' active for when you return':'Logged out — see you at practice');
+}
+$('#logoutBtn').addEventListener('click',logout);
 
 /* profile sheet — tap the avatar anywhere, like other apps */
 function openProfile(){
@@ -1852,7 +1952,10 @@ function openProfile(){
   $('#sheetName').textContent=state.name;
   $('#sheetEmail').textContent=state.email;
   $('#sheetRoleTag').textContent=state.role+' account';
-  $('#sheetPoints').textContent=state.points.toLocaleString('en-IN');
+  /* Points are written by the role-stats block below via innerHTML, which
+     replaces the #sheetPoints span — so never address that span directly
+     here: on the second open it no longer exists, the handler threw, and
+     the profile sheet never showed again (the reported bug). */
   $('#sheetDetailName').textContent=state.name;
   $('#sheetDetailEmail').textContent=state.email;
   $('#sheetDetailRole').textContent=state.role;
@@ -1884,29 +1987,19 @@ function openProfile(){
     statB[2].textContent='9 days';statS[2].textContent='Streak';
   }
   $$('#roleSwitch button').forEach(function(b){b.classList.toggle('on',b.dataset.switchRole===state.role)});
-  $('#profileSheet').classList.add('open');
-  $('#profileSheet').setAttribute('aria-hidden','false');
-  $('#profileBackdrop').classList.add('open');
-  try{$('#profileClose').focus({preventScroll:true})}catch(e){}
+  openSheet('#profileSheet','#profileBackdrop');
 }
-function closeProfile(){
-  $('#profileSheet').classList.remove('open');
-  $('#profileSheet').setAttribute('aria-hidden','true');
-  $('#profileBackdrop').classList.remove('open');
-}
-$$('[data-profile-open]').forEach(function(b){b.addEventListener('click',openProfile)});
-$('#profileClose').addEventListener('click',closeProfile);
-$('#profileBackdrop').addEventListener('click',closeProfile);
+function closeProfile(){closeSheet('#profileSheet','#profileBackdrop')}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeProfile()});
 $$('[data-profile-action]').forEach(function(b){b.addEventListener('click',function(){
   var a=b.dataset.profileAction; closeProfile();
-  if(a==='edit'){setAuth('signup');show('auth')}
+  if(a==='edit'){setAuth('signup');authMode='edit';show('auth')}
   else if(a==='subscription'){show(state.subscribed?'profile':'plans')}
   else if(a==='report'){toast('Parent progress report — sent monthly (demo)')}
   else if(a==='certificates'){toast('Certificates & badges (demo)')}
   else if(a==='settings'){toast('Notifications, privacy & settings (demo)')}
   else if(a==='help'){toast('Help & support (demo)')}
-  else if(a==='logout'){state.subscribed=false;state.subs={};state.activeSport=null;syncApp();show('splash');toast('Logged out — see you at practice')}
+  else if(a==='logout'){logout()}
 })});
 
 /* ===== Role POV: athlete / parent / coach dashboards ===== */
