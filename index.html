@@ -2,36 +2,36 @@
 <title>HOTSPORT App — Where Champions Are Made</title>
 <meta name="description" content="Hotsport B2C mobile app demo. Hybrid sports training, gamified. SoulSync coming soon. Sample data.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#050b18;color:#eef3ff}
-a{color:#c8f31d}.wrap{display:grid;grid-template-columns:1fr 430px;gap:40px;max-width:1180px;margin:auto;padding:36px 24px;align-items:center;min-height:100vh}
-.pitch h1{font-size:64px;line-height:.95;margin:12px 0}.pitch h1 span{color:#c8f31d}.eyebrow{letter-spacing:.18em;color:#ff8a3d;font-weight:800;font-size:12px}
-.pitch p{color:#aebbd6;font-size:18px;line-height:1.6}.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}.feat div{background:#0b1730;border:1px solid #1d2d52;border-radius:16px;padding:14px}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#000000;color:#ffffff}
+a{color:#ff1e2d}.wrap{display:grid;grid-template-columns:1fr 430px;gap:40px;max-width:1180px;margin:auto;padding:36px 24px;align-items:center;min-height:100vh}
+.pitch h1{font-size:64px;line-height:.95;margin:12px 0}.pitch h1 span{color:#ff1e2d}.eyebrow{letter-spacing:.18em;color:#ff1e2d;font-weight:800;font-size:12px}
+.pitch p{color:#d9d9d9;font-size:18px;line-height:1.6}.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}.feat div{background:#0a0a0a;border:1px solid #1a1a1a;border-radius:16px;padding:14px}
 .store{display:flex;gap:10px;flex-wrap:wrap}.store span{background:#000;border:1px solid #334;border-radius:12px;padding:10px 14px;font-weight:700}
-.phone{background:#071126;border:10px solid #111827;border-radius:44px;height:min(880px,94vh);overflow:hidden;position:relative;box-shadow:0 30px 80px #0009;display:flex;flex-direction:column}
+.phone{background:#000000;border:10px solid #111827;border-radius:44px;height:min(880px,94vh);overflow:hidden;position:relative;box-shadow:0 30px 80px #0009;display:flex;flex-direction:column}
 .notch{height:26px;display:flex;justify-content:center}.notch i{width:110px;height:20px;background:#111827;border-radius:0 0 14px 14px;display:block}
 .screen{flex:1;overflow-y:auto;padding:18px 18px 96px;scrollbar-width:none}.screen::-webkit-scrollbar{display:none}
 .view{display:none;animation:fade .25s}.view.on{display:block}@keyframes fade{from{opacity:0;transform:translateY(6px)}}
-.logo{font-weight:950;letter-spacing:.08em;font-size:22px}.logo b{color:#c8f31d}
-.hero{background:radial-gradient(circle at 80% 10%,#c8f31d55,transparent 35%),linear-gradient(145deg,#12265a,#071126 60%,#3a1c07);border-radius:28px;padding:24px;margin:16px 0}
-.hero h2{font-size:40px;line-height:1;margin:8px 0}.muted{color:#aebbd6;line-height:1.5}.small{font-size:12px;color:#8fa0c2}
-.btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;font-weight:900;font-size:16px;background:#c8f31d;color:#111;cursor:pointer;margin:10px 0}
-.btn.alt{background:#16264d;color:#fff;border:1px solid #2a3f74}.btn.orange{background:#ff8a3d}
-.card{background:#0b1730;border:1px solid #1d2d52;border-radius:20px;padding:16px;margin:12px 0}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sport{background:linear-gradient(150deg,#16264d,#0b1730);border:2px solid #22365f;border-radius:22px;padding:18px;cursor:pointer;text-align:left;color:#fff}
-.sport.sel{border-color:#c8f31d}.sport .ic{font-size:38px}.sport h3{margin:8px 0 2px}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid #2a3f74;background:#0b1730;color:#dbe6ff;border-radius:999px;padding:9px 13px;cursor:pointer;font-weight:700}.chip.sel{background:#c8f31d;color:#111;border-color:#c8f31d}
-input,select{width:100%;padding:15px;border-radius:14px;border:1px solid #2a3f74;background:#08142e;color:#fff;margin:7px 0;font-size:15px}
-.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #1a2a4d}.row:last-child{border:0}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.kpi{background:#0b1730;border:1px solid #1d2d52;border-radius:16px;padding:12px;text-align:center}.kpi b{font-size:20px;color:#c8f31d;display:block}
-.bar{height:9px;background:#1a2a4d;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#c8f31d,#ff8a3d)}
-.plan{border:2px solid #22365f;cursor:pointer}.plan.sel{border-color:#c8f31d;background:#12203f}.price{font-size:34px;font-weight:950}.price span{font-size:14px;color:#aebbd6}
-.tabs{position:absolute;left:0;right:0;bottom:0;background:#050b18ee;backdrop-filter:blur(12px);border-top:1px solid #1d2d52;display:none;grid-template-columns:repeat(5,1fr);padding:10px 4px calc(10px + env(safe-area-inset-bottom))}
-.tabs.on{display:grid}.tabs button{background:none;border:0;color:#8fa0c2;font-weight:800;font-size:11px;cursor:pointer}.tabs button b{display:block;font-size:21px}.tabs button.sel{color:#c8f31d}
-.badge{display:inline-block;background:#c8f31d;color:#111;border-radius:999px;padding:3px 9px;font-size:11px;font-weight:950}
-.video{aspect-ratio:16/9;border-radius:20px;background:radial-gradient(circle,#c8f31d33,transparent),linear-gradient(140deg,#1b346e,#071126);display:grid;place-items:center;font-size:54px}
-.breath{width:150px;height:150px;border-radius:50%;margin:20px auto;background:radial-gradient(circle,#c8f31d,#ff8a3d);display:grid;place-items:center;color:#111;font-weight:950;transition:transform 4s}
+.logo{font-weight:950;letter-spacing:.08em;font-size:22px}.logo b{color:#ff1e2d}
+.hero{background:radial-gradient(circle at 80% 10%,#ff1e2d55,transparent 35%),linear-gradient(145deg,#1f1f1f,#000000 60%,#ffffff);border-radius:28px;padding:24px;margin:16px 0}
+.hero h2{font-size:40px;line-height:1;margin:8px 0}.muted{color:#d9d9d9;line-height:1.5}.small{font-size:12px;color:#bdbdbd}
+.btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;font-weight:900;font-size:16px;background:#ff1e2d;color:#111;cursor:pointer;margin:10px 0}
+.btn.alt{background:#141414;color:#fff;border:1px solid #2b2b2b}.btn.orange{background:#ff1e2d}
+.card{background:#0a0a0a;border:1px solid #1a1a1a;border-radius:20px;padding:16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sport{background:linear-gradient(150deg,#141414,#0a0a0a);border:2px solid #262626;border-radius:22px;padding:18px;cursor:pointer;text-align:left;color:#fff}
+.sport.sel{border-color:#ff1e2d}.sport .ic{font-size:38px}.sport h3{margin:8px 0 2px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid #2b2b2b;background:#0a0a0a;color:#ffffff;border-radius:999px;padding:9px 13px;cursor:pointer;font-weight:700}.chip.sel{background:#ff1e2d;color:#111;border-color:#ff1e2d}
+input,select{width:100%;padding:15px;border-radius:14px;border:1px solid #2b2b2b;background:#050505;color:#fff;margin:7px 0;font-size:15px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #161616}.row:last-child{border:0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.kpi{background:#0a0a0a;border:1px solid #1a1a1a;border-radius:16px;padding:12px;text-align:center}.kpi b{font-size:20px;color:#ff1e2d;display:block}
+.bar{height:9px;background:#161616;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#ff1e2d,#ff1e2d)}
+.plan{border:2px solid #262626;cursor:pointer}.plan.sel{border-color:#ff1e2d;background:#191919}.price{font-size:34px;font-weight:950}.price span{font-size:14px;color:#d9d9d9}
+.tabs{position:absolute;left:0;right:0;bottom:0;background:#000000ee;backdrop-filter:blur(12px);border-top:1px solid #1a1a1a;display:none;grid-template-columns:repeat(5,1fr);padding:10px 4px calc(10px + env(safe-area-inset-bottom))}
+.tabs.on{display:grid}.tabs button{background:none;border:0;color:#bdbdbd;font-weight:800;font-size:11px;cursor:pointer}.tabs button b{display:block;font-size:21px}.tabs button.sel{color:#ff1e2d}
+.badge{display:inline-block;background:#ff1e2d;color:#111;border-radius:999px;padding:3px 9px;font-size:11px;font-weight:950}
+.video{aspect-ratio:16/9;border-radius:20px;background:radial-gradient(circle,#ff1e2d33,transparent),linear-gradient(140deg,#333333,#000000);display:grid;place-items:center;font-size:54px}
+.breath{width:150px;height:150px;border-radius:50%;margin:20px auto;background:radial-gradient(circle,#ff1e2d,#ff1e2d);display:grid;place-items:center;color:#111;font-weight:950;transition:transform 4s}
 .breath.big{transform:scale(1.25)}
-#toast{position:absolute;left:18px;right:18px;bottom:92px;background:#c8f31d;color:#111;padding:14px;border-radius:16px;font-weight:900;display:none;z-index:9;text-align:center}
+#toast{position:absolute;left:18px;right:18px;bottom:92px;background:#ff1e2d;color:#111;padding:14px;border-radius:16px;font-weight:900;display:none;z-index:9;text-align:center}
 .confetti{font-size:28px;text-align:center;letter-spacing:6px}
 @media(max-width:860px){.wrap{grid-template-columns:1fr;padding:0}.pitch{display:none}.phone{border:0;border-radius:0;height:100dvh}}
 </style></head><body>
@@ -86,7 +86,7 @@ input,select{width:100%;padding:15px;border-radius:14px;border:1px solid #2a3f74
 <h3>Curriculum modules</h3>
 <div class="card"><div class="row"><span>1 · Foundations &amp; rules</span><b>Week 1–2</b></div><div class="row"><span>2 · Technique lab</span><b>Week 3–5</b></div><div class="row"><span>3 · Strategy &amp; fitness</span><b>Week 6–8</b></div><div class="row"><span>4 · Practice &amp; feedback</span><b>Week 9–11</b></div><div class="row"><span>5 · Assessment &amp; certificate</span><b>Week 12</b></div></div>
 <h3>Hybrid week</h3>
-<div class="card"><div class="row"><span>Mon–Fri</span><b>Online theory · 45–60 min</b></div><div class="row"><span>Sat–Sun</span><b style="color:#c8f31d">Ground practice · 2–3 hrs</b></div><div class="row"><span>Included</span><b>Quizzes · badges · tournaments</b></div></div>
+<div class="card"><div class="row"><span>Mon–Fri</span><b>Online theory · 45–60 min</b></div><div class="row"><span>Sat–Sun</span><b style="color:#ff1e2d">Ground practice · 2–3 hrs</b></div><div class="row"><span>Included</span><b>Quizzes · badges · tournaments</b></div></div>
 <button class="btn orange" onclick="go('plans')">See Subscribe Plans →</button>
 </section>
 <section class="view" id="plans">
@@ -139,7 +139,7 @@ input,select{width:100%;padding:15px;border-radius:14px;border:1px solid #2a3f74
 <section class="view" id="profile">
 <h2>Profile 👤</h2>
 <div class="card"><div class="row"><span>Athlete</span><b>Arjun (sample)</b></div><div class="row"><span>Sport</span><b id="profSport">Football</b></div><div class="row"><span>Level</span><b>Intermediate · Level 3</b></div></div>
-<div class="card"><h3>My subscription</h3><div class="row"><span>Plan</span><b id="profPlan">Champion</b></div><div class="row"><span>Price</span><b id="profPrice">₹1,499/mo</b></div><div class="row"><span>Status</span><b style="color:#c8f31d">Active (sample)</b></div><div class="row"><span>Renews</span><b>Sample date</b></div>
+<div class="card"><h3>My subscription</h3><div class="row"><span>Plan</span><b id="profPlan">Champion</b></div><div class="row"><span>Price</span><b id="profPrice">₹1,499/mo</b></div><div class="row"><span>Status</span><b style="color:#ff1e2d">Active (sample)</b></div><div class="row"><span>Renews</span><b>Sample date</b></div>
 <button class="btn alt" onclick="go('plans')">Change Plan</button><button class="btn alt" onclick="toast('Pause/cancel flow (demo) — no real subscription')">Manage / Cancel</button></div>
 <div class="card"><h3>Parent view 👨‍👩‍👧</h3><p class="muted">Attendance 92% · Skill progress +18% · Next match Sunday. Private journals stay private.</p></div>
 <button class="btn alt" onclick="logout()">Log Out</button>
