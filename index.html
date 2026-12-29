@@ -624,6 +624,61 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
 .lesson .lprog i{display:block;height:100%;background:linear-gradient(90deg,var(--volt),#0a0a0a);border-radius:99px}
 .lesson .lmeta{display:block}
 @media (max-width:380px){.hero-stats b{font-size:15px}.quick button{font-size:10.5px}.mission h3{font-size:18px}}
+/* ===== Back navigation + multi-sport switching ===== */
+.bottomnav button{font-size:10.5px;padding:7px 1px}
+.bottomnav button svg{width:21px;height:21px}
+.switch-bar{border:1.5px solid #0a0a0a;border-radius:20px;padding:14px;background:#fff;box-shadow:5px 5px 0 var(--red-tint);margin-bottom:14px}
+.switch-head{display:flex;align-items:center;gap:10px;margin-bottom:11px}
+.switch-head b{font-family:Archivo;font-size:15px;font-weight:900;white-space:nowrap}
+.switch-head span{color:var(--muted);font-size:11.5px;font-weight:800}
+.switch-head button{margin-left:auto;flex:none;border:0;background:var(--red-tint);color:var(--red-dark);border-radius:999px;padding:8px 12px;font-weight:900;font-size:12px;min-height:38px}
+.switch-pills{display:flex;gap:8px;flex-wrap:wrap}
+.switch-pill{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px 8px 9px;font-weight:900;font-size:13.5px;min-height:46px;text-align:left}
+.switch-pill .dot{width:28px;height:28px;flex:none;border-radius:10px;border:1px solid rgba(10,10,10,.16);display:grid;place-items:center}
+.switch-pill .dot svg{width:17px;height:17px}
+.switch-pill small{display:block;color:var(--muted);font-size:10.5px;font-weight:800}
+.switch-pill.on{background:#0a0a0a;border-color:#0a0a0a;color:#fff;box-shadow:0 10px 22px rgba(10,10,10,.28)}
+.switch-pill.on small{color:#d4d4d8}
+.switch-pill.on .tick{color:#ff4757;font-weight:900}
+.switch-pill.add{border-style:dashed;border-color:var(--volt);color:var(--red-dark);padding-left:14px}
+.sports-back{display:flex;align-items:center;gap:12px;background:#0a0a0a;color:#fff;border-radius:18px;padding:12px 14px;margin-bottom:16px}
+.sports-back button{flex:none;border:0;background:var(--volt);color:#fff;border-radius:12px;padding:11px 13px;font-weight:900;font-size:13px;min-height:44px}
+.sports-back b{display:block;font-size:13.5px;line-height:1.3}
+.sports-back span{color:#d4d4d8;font-size:12px;font-weight:700;line-height:1.4;display:block}
+.sport .sub-badge{position:absolute;top:13px;right:13px;z-index:1;background:#0a0a0a;color:#fff;font-size:10px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:5px 9px}
+.sport .sub-badge.active{background:var(--volt)}
+.switch-row{display:flex;align-items:center;gap:13px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:17px;padding:14px;margin-bottom:10px;color:var(--ink)}
+.switch-row .dot{width:46px;height:46px;flex:none;border-radius:14px;border:1px solid rgba(10,10,10,.16);display:grid;place-items:center}
+.switch-row .dot svg{width:27px;height:27px}
+.switch-row b{display:block;font-family:Archivo;font-size:16px}
+.switch-row small{color:var(--muted);font-weight:700;font-size:12px;line-height:1.45;display:block;margin-top:2px}
+.switch-row .go{margin-left:auto;flex:none;font-weight:900;font-size:12.5px;color:var(--red-dark);white-space:nowrap}
+.switch-row.on{background:#0a0a0a;border-color:#0a0a0a;color:#fff}
+.switch-row.on small{color:#d4d4d8}
+.switch-row.on .go{color:#ff6673}
+.switch-row.browse{background:var(--red-tint);border-color:#fecdd3}
+.profile-sports{margin-top:16px}
+/* SoulSync coming-soon teasers */
+.soul-tease-head{margin:26px 0 4px;text-align:left}
+.soul-tease-head .tag{background:#0a0a0a;color:#fff}
+.soul-tease-head h3{margin:11px 0 5px;font-size:21px;font-weight:900;font-style:italic;text-transform:uppercase;line-height:1.12}
+.soul-tease-head h3 em{color:var(--volt)}
+.soul-tease-head p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.soul-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;text-align:left}
+.soul-card{border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:15px;color:var(--ink);position:relative;overflow:hidden}
+.soul-card::before{content:"";position:absolute;right:-30px;top:-30px;width:84px;height:84px;border-radius:50%;background:var(--red-tint)}
+.soul-card:nth-child(even)::before{background:#ececef}
+.soul-card .sic{width:42px;height:42px;border-radius:13px;background:var(--volt);color:#fff;display:grid;place-items:center;font-size:19px;position:relative;z-index:1;margin-bottom:11px}
+.soul-card:nth-child(even) .sic{background:#0a0a0a}
+.soul-card b{display:block;font-family:Archivo;font-size:15px;line-height:1.2;position:relative;z-index:1}
+.soul-card .line{display:block;color:var(--red-dark);font-weight:900;font-size:12px;margin:4px 0 6px;position:relative;z-index:1}
+.soul-card small{display:block;color:var(--muted);font-weight:600;font-size:12px;line-height:1.5;position:relative;z-index:1}
+.soul-card .soon{display:inline-block;margin-top:10px;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:10px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;position:relative;z-index:1}
+.soul-card.wide{grid-column:1/-1;background:#0a0a0a;border-color:#0a0a0a;color:#fff}
+.soul-card.wide::before{background:rgba(232,17,45,.35)}
+.soul-card.wide small{color:#d4d4d8}
+.soul-card.wide .line{color:#ff6673}
+.soul-card.wide .soon{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff}
 </style>
 </head>
 <body>
@@ -642,13 +697,13 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
       <li><button data-jump="auth"><span class="n">02</span><span><b>Sign up / log in</b><span>Athlete, parent &amp; coach — each gets their own dashboard</span></span></button></li>
       <li><button data-jump="sports"><span class="n">03</span><span><b>Choose your sport</b><span>Syllabus, hybrid week, centres near you &amp; scouting pathway</span></span></button></li>
       <li><button data-jump="plans"><span class="n">04</span><span><b>Subscribe to a plan</b><span>Starter ₹499 · Champion ₹1,499 · Family ₹2,499</span></span></button></li>
-      <li><button data-jump="home"><span class="n">05</span><span><b>Train, compete, get scouted</b><span>Points, tournaments, trials &amp; academy pathway</span></span></button></li>
+      <li><button data-jump="home"><span class="n">05</span><span><b>Train, compete, get scouted</b><span>Points &amp; tournaments — switch between subscribed sports or browse more anytime</span></span></button></li>
     </ol>
     <div class="stores">
       <button class="store" data-store="Google Play"><svg viewBox="0 0 24 24" fill="none"><path d="M4 3.5v17l9.5-8.5L4 3.5Z" fill="#ff1626"/><path d="m13.5 12 3.4-3L5.4 2.6c.5-.4 1.3-.3 2.2.2l9.3 5.3-3.4 3.9Z" fill="#ffffff"/><path d="m13.5 12 3.4 3-9.5 6.4c-.9.5-1.7.6-2.2.2l8.3-9.6Z" fill="#8a8a8f"/><path d="m16.9 9 3 1.7c1 .6 1 1.6 0 2.2l-3 1.7-3.4-2.6L16.9 9Z" fill="#ff5a66"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></button>
       <button class="store" data-store="App Store"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.05 12.54c-.03-2.89 2.36-4.27 2.47-4.34-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.5.96 1.38 2.09 2.93 3.59 2.87 1.44-.06 1.98-.93 3.72-.93s2.23.93 3.75.9c1.55-.02 2.53-1.4 3.49-2.79 1.1-1.61 1.55-3.16 1.58-3.24-.04-.02-3.03-1.16-3.01-4.61ZM14.16 4.06c.8-.96 1.33-2.3 1.19-3.63-1.15.05-2.54.77-3.36 1.73-.74.86-1.38 2.23-1.21 3.55 1.28.1 2.59-.65 3.38-1.65Z"/></svg><span><small>Download on the</small><b>App Store</b></span></button>
     </div>
-    <p class="note">Interactive demo with sample data — no real account, payment or store listing yet. Web version comes later; this is the B2C mobile app first. SoulSync sits inside as “Coming Soon”, SoulDesk’s B2C line after the B2B launch.</p>
+    <p class="note">Interactive demo with sample data — no real account, payment or store listing yet. Web version comes later; this is the B2C mobile app first. SoulSync sits inside as “Coming Soon” — yoga, fitness, mindfulness, sleep, focus and confidence for young athletes.</p>
   </aside>
 
   <!-- Phone -->
@@ -732,6 +787,10 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <section class="screen" data-screen="sports">
       <div class="scroll">
         <div class="appbar"><div><div class="muted small" id="sportsHello">Welcome, Aarav</div><h2>Choose your sport</h2></div><div class="spacer"></div><button type="button" class="avatar" id="sportsAvatar" data-profile-open aria-label="Open your profile and account details" title="Your profile">A</button></div>
+        <div class="sports-back" id="sportsBack" style="display:none">
+          <button type="button" data-go="home">← My training</button>
+          <div style="min-width:0"><b id="sportsBackTitle">You’re subscribed</b><span>Browse every sport &amp; package below — add another sport or tap a subscribed one to switch.</span></div>
+        </div>
         <div class="search"><input type="search" id="sportSearch" placeholder="Search football, cricket, yoga…" aria-label="Search sports"></div>
         <div class="chiprow" id="sportFilters">
           <button class="chip on" data-filter="All">All sports</button>
@@ -756,15 +815,15 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <section class="screen" data-screen="detail">
       <div class="scroll" id="detailScroll"></div>
       <div class="sticky-cta">
-        <div class="row"><span>Plans from <b>₹499/month</b></span><span class="volt" style="font-weight:800">7-day free trial</span></div>
-        <button class="btn orange" data-go="plans">See subscription plans</button>
+        <div class="row"><span id="detailCtaNote">Plans from <b>₹499/month</b></span><span class="volt" style="font-weight:800" id="detailCtaTrial">7-day free trial</span></div>
+        <button class="btn orange" id="detailCta">See subscription plans</button>
       </div>
     </section>
 
     <!-- PLANS -->
     <section class="screen" data-screen="plans">
       <div class="scroll">
-        <div class="appbar"><button class="iconbtn" data-go="detail" aria-label="Back">←</button><h2>Choose your plan</h2></div>
+        <div class="appbar"><button class="iconbtn" data-go="detail" aria-label="Back">←</button><h2>Choose your plan</h2><div class="spacer"></div><button class="iconbtn" id="plansHome" data-go="home" aria-label="Back to my training" title="Back to my training" style="display:none">⌂</button></div>
         <p class="muted" style="margin:-6px 0 8px" id="planFor">For Football · cancel anytime</p>
         <p class="small" id="planCentre" style="margin:0 0 18px;font-weight:800"></p>
         <div class="seg" id="billingSeg">
@@ -791,7 +850,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <!-- CHECKOUT -->
     <section class="screen" data-screen="checkout">
       <div class="scroll">
-        <div class="appbar"><button class="iconbtn" data-go="plans" aria-label="Back">←</button><h2>Payment</h2></div>
+        <div class="appbar"><button class="iconbtn" data-go="plans" aria-label="Back">←</button><h2>Payment</h2><div class="spacer"></div><button class="iconbtn" id="checkoutHome" data-go="home" aria-label="Back to my training" title="Back to my training" style="display:none">⌂</button></div>
         <div class="card" style="margin-bottom:18px">
           <div class="sumrow"><span id="coPlan">Champion plan</span><b id="coPlanAmt">₹1,499</b></div>
           <div class="sumrow"><span id="coSport">Football subscription</span><span class="muted" id="coCycle">Monthly</span></div>
@@ -825,6 +884,9 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
           <div class="sumrow" style="border:0"><span>First ground session</span><b class="orange" id="suFirst">Saturday · 7:00 AM</b></div>
         </div>
         <button class="btn" data-go="home">Enter Hotsport</button>
+        <div style="height:10px"></div>
+        <button class="btn ghost" data-go="sports">Browse more sports &amp; packages</button>
+        <p class="muted small" style="line-height:1.55;margin:14px 0 0">Subscribed to two sports? Switch between them anytime from <b style="color:var(--ink)">My sports</b> on Home — or use the <b style="color:var(--ink)">Sports</b> tab below to come back here.</p>
       </div>
     </section>
 
@@ -837,6 +899,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
           <div class="spacer"></div>
           <button class="iconbtn bell" id="bellBtn" aria-label="Notifications, 2 unread"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg><span class="bdot" aria-hidden="true"></span></button>
         </div>
+        <div class="switch-bar" id="sportSwitcher" aria-label="My sports — switch sport or browse all sports"></div>
         <div class="points">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
             <div><span class="tag" id="heroPlanTag">Champion Plan · Level 6</span><div class="big" style="margin-top:10px"><span class="points-val">1,240</span> <span style="font-size:16px;color:#a1a1aa">pts</span></div></div>
@@ -932,7 +995,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <!-- TRAIN -->
     <section class="screen has-nav" data-screen="train">
       <div class="scroll">
-        <div class="appbar"><h2>Train</h2><div class="spacer"></div><span class="tag" id="trainTag">Football</span></div>
+        <div class="appbar"><h2>Train</h2><div class="spacer"></div><button type="button" class="chip" data-switch-open aria-label="Switch sport">⇄ Switch</button><span class="tag" id="trainTag">Football</span></div>
         <div class="card">
           <b class="disp">Your hybrid week</b>
           <p class="muted small" style="margin:5px 0 0">Mon–Fri self-paced at home (10–30 min/day) · Sat–Sun offline at your centre</p>
@@ -970,7 +1033,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <!-- COMPETE -->
     <section class="screen has-nav" data-screen="compete">
       <div class="scroll">
-        <div class="appbar"><h2>Compete</h2><div class="spacer"></div><span class="tag orange">Tournament</span></div>
+        <div class="appbar"><h2>Compete</h2><div class="spacer"></div><button type="button" class="chip" data-switch-open aria-label="Switch sport">⇄ Switch</button><span class="tag orange">Tournament</span></div>
         <div class="live">
           <span class="small" style="font-weight:900;color:#ffffff"><span class="pulse"></span>LIVE · CITY CUP SEMI-FINAL</span>
           <div class="score">
@@ -1005,9 +1068,23 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
       <div class="scroll" style="text-align:center">
         <span class="tag">Coming soon</span>
         <h2 class="disp" style="font-size:32px;font-weight:900;margin:14px 0 8px">SoulSync</h2>
-        <p class="muted" style="line-height:1.6;max-width:34ch;margin:0 auto">Mental fitness for athletes — focus, calm and confidence. SoulDesk’s B2C line, launching after SoulDesk B2B is established.</p>
+        <p class="muted" style="line-height:1.6;max-width:34ch;margin:0 auto">Your mind is about to get its own training ground — build focus, stay calm under pressure, and walk into every match confident.</p>
         <div class="breathe" id="breatheCircle">Ready?</div>
         <button class="btn small" id="breatheBtn" style="margin:0 auto">Try a 1-minute reset</button>
+        <div class="soul-tease-head">
+          <span class="tag">Warming up · Coming soon</span>
+          <h3 class="disp">Strong body.<br><em>Stronger mind.</em></h3>
+          <p>SoulSync is getting ready with a full wellbeing line-up for young athletes — here’s a sneak peek at what’s on its way.</p>
+        </div>
+        <div class="soul-grid">
+          <button type="button" class="soul-card wide" data-soul-tease="Sex education, guided right"><span class="sic">✦</span><b>Sex education, guided right</b><span class="line">The topic schools skip. We won’t.</span><small>Explicitly on the SoulSync line-up: age-appropriate sex education led by qualified experts — growing up, puberty &amp; body changes, safety, boundaries, consent and respect. Simple, honest, parent-safe, with parents kept in the loop at every step.</small><span class="soon">Coming soon · Expert-led · Parent-approved</span></button>
+          <button type="button" class="soul-card" data-soul-tease="Yoga & mobility"><span class="sic">☯</span><b>Yoga &amp; mobility</b><span class="line">Bend. Breathe. Bounce back.</span><small>Flexibility, balance and recovery flows made for growing athletes.</small><span class="soon">Coming soon</span></button>
+          <button type="button" class="soul-card" data-soul-tease="Gym & fitness"><span class="sic">⚑</span><b>Gym &amp; fitness</b><span class="line">Stronger every week.</span><small>Age-safe strength &amp; conditioning — no shortcuts, just progress.</small><span class="soon">Coming soon</span></button>
+          <button type="button" class="soul-card" data-soul-tease="Mindfulness"><span class="sic">◎</span><b>Mindfulness</b><span class="line">Calm mind. Sharp game.</span><small>Breathing, visualisation and pre-match routines to steady the nerves.</small><span class="soon">Coming soon</span></button>
+          <button type="button" class="soul-card" data-soul-tease="Sleep & recovery"><span class="sic">☾</span><b>Sleep &amp; recovery</b><span class="line">Champions are built overnight.</span><small>Wind-down routines and recovery habits that recharge body and mind.</small><span class="soon">Coming soon</span></button>
+          <button type="button" class="soul-card" data-soul-tease="Focus & confidence"><span class="sic">★</span><b>Focus &amp; confidence</b><span class="line">Pressure? Bring it on.</span><small>Goal-setting, self-belief and bouncing back stronger after a bad day.</small><span class="soon">Coming soon</span></button>
+          <button type="button" class="soul-card" data-soul-tease="Healthy habits"><span class="sic">♥</span><b>Healthy habits</b><span class="line">Fuel like a champion.</span><small>Food, hydration and daily routines that keep energy high all day.</small><span class="soon">Coming soon</span></button>
+        </div>
         <h3 class="sec" style="text-align:left">How do you feel today?</h3>
         <div class="moodrow" id="moodRow">
           <button class="mood" data-mood="Low"><span class="ic">😔</span>Low</button>
@@ -1036,6 +1113,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
             <button class="btn small ghost" data-go="sports">Add a sport</button>
           </div>
         </div>
+        <div class="profile-sports" id="profileSports"></div>
         <div class="menu">
           <button data-menu="Athlete profile &amp; verified ID">Athlete profile <span>›</span></button>
           <button data-menu="Parent report — sent monthly">Parent progress report <span>›</span></button>
@@ -1053,6 +1131,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <!-- BOTTOM NAV -->
     <nav class="bottomnav" id="bottomNav" aria-label="App">
       <button data-tab="home" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg>Home</button>
+      <button data-tab="sports"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Sports</button>
       <button data-tab="train"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg>Train</button>
       <button data-tab="compete"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a2 2 0 0 0 2 4h1M17 6h3a2 2 0 0 1-2 4h-1"/></svg>Compete</button>
       <button data-tab="soulsync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21Z"/></svg>SoulSync</button>
@@ -1105,12 +1184,31 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
         <button type="button" class="logout" data-profile-action="logout"><span class="mi">⏻</span><span class="mt"><b>Log out</b><small id="sheetLogoutSub">Signed in as aarav@example.com</small></span><span class="chev">›</span></button>
       </div>
     </section>
+    <!-- SWITCH SPORT SHEET -->
+    <div class="profile-backdrop" id="switchBackdrop"></div>
+    <section class="profile-sheet" id="switchSheet" role="dialog" aria-modal="true" aria-label="Switch sport or browse all sports" aria-hidden="true">
+      <div class="handle" aria-hidden="true"></div>
+      <div class="profile-head">
+        <div>
+          <h2 class="disp" id="switchTitle">My sports</h2>
+          <div class="email">Tap a subscribed sport to switch — lessons, coach, centre &amp; matches update instantly.</div>
+        </div>
+        <button type="button" class="iconbtn profile-close" id="switchClose" aria-label="Close sport switcher">✕</button>
+      </div>
+      <div style="height:16px"></div>
+      <div id="switchList"></div>
+      <button type="button" class="switch-row browse" data-go="sports" data-switch-close>
+        <span class="dot" style="background:#0a0a0a;color:#fff;font-family:Archivo;font-weight:900">+</span>
+        <span style="flex:1;min-width:0"><b>Browse all sports &amp; packages</b><small>Every sport, syllabus, centres &amp; plans from ₹499/month</small></span>
+        <span class="go">View all →</span>
+      </button>
+    </section>
     <div class="toast" id="toast" role="status"></div>
   </div></div>
 </div>
 
 <script>
-var state={name:'Aarav Menon',email:'aarav@example.com',role:'Athlete',sport:'football',plan:'champion',billing:'monthly',points:1240,quizDone:false,slot:'7:00 AM',scoreA:2,scoreB:1,minute:68,notify:false,subscribed:false,city:'Kochi',centreIdx:0};
+var state={name:'Aarav Menon',email:'aarav@example.com',role:'Athlete',sport:'football',plan:'champion',billing:'monthly',points:1240,quizDone:false,slot:'7:00 AM',scoreA:2,scoreB:1,minute:68,notify:false,subscribed:false,city:'Kochi',centreIdx:0,subs:{},activeSport:null};
 var SPORTS=[
  {id:'football',name:'Football',cat:'Ball',color:'#ff1626',dark:'#0a0a0a',ink:'#ffffff',ages:'Age 6–18',blurb:'Dribbling, passing, tactics & match play',desc:'Master the beautiful game — ball mastery online, real match practice on the turf every weekend.',coach:'Coach Rohan · AFC C Licence',focus:['Ball mastery & first touch','Passing, movement & team tactics','Finishing & 1v1 attacking','Match fitness & recovery']},
  {id:'cricket',name:'Cricket',cat:'Ball',color:'#0a0a0a',dark:'#ff1626',ink:'#ffffff',ages:'Age 7–18',blurb:'Batting, bowling, fielding & match sense',desc:'From grip and stance to death-over thinking — structured cricket coaching with weekend nets and matches.',coach:'Coach Imran · BCCI Level 2',focus:['Batting technique & shot selection','Bowling action & variations','Fielding, catching & throwing','Match awareness & temperament']},
@@ -1269,9 +1367,36 @@ function inr(n){return '₹'+n.toLocaleString('en-IN')}
 var toastTimer;
 function toast(msg){var t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove('show')},2600)}
 var APP_TABS=['home','train','compete','soulsync','profile'];
+/* ===== Multi-sport subscriptions: subscribe to 2+ sports, switch anytime ===== */
+function subIds(){return Object.keys(state.subs)}
+function isSub(id){return !!state.subs[id||state.sport]}
+function subSport(id){return SPORTS.filter(function(s){return s.id===id})[0]}
+function subPlan(id){var sub=state.subs[id];return PLANS.filter(function(p){return p.id===(sub?sub.plan:state.plan)})[0]}
+function applySub(id){
+  var sub=state.subs[id]; if(!sub)return;
+  state.sport=id; state.activeSport=id;
+  state.plan=sub.plan; state.billing=sub.billing;
+  state.city=sub.city; state.centreIdx=sub.centreIdx;
+}
+function activateSport(id){
+  if(!isSub(id)){selectSport(id);show('detail');return}
+  var already=state.activeSport===id&&state.sport===id;
+  applySub(id); selectSport(id); show('home');
+  toast(already?subSport(id).name+' is already your active sport':'Switched to '+subSport(id).name+' — lessons, coach & centre updated');
+}
+function restoreActive(){
+  /* Browsing another sport must not hijack the dashboard: coming back to
+     Home/Train/etc. returns to the active subscribed sport. */
+  if(state.activeSport&&isSub(state.activeSport)&&state.sport!==state.activeSport){
+    applySub(state.activeSport); selectSport(state.activeSport);
+  }
+}
 function show(name){
+  if(APP_TABS.indexOf(name)>-1)restoreActive();
   $$('.screen').forEach(function(s){s.classList.toggle('active',s.dataset.screen===name)});
-  $('#bottomNav').classList.toggle('show',APP_TABS.indexOf(name)>-1);
+  /* Bottom nav (with its Sports tab) stays visible on the sports list too
+     once subscribed, so there is always a visible way back. */
+  $('#bottomNav').classList.toggle('show',APP_TABS.indexOf(name)>-1||(name==='sports'&&state.subscribed));
   $$('#bottomNav button').forEach(function(b){b.classList.toggle('on',b.dataset.tab===name)});
   var sc=$('[data-screen="'+name+'"] .scroll'); if(sc) sc.scrollTop=0;
 }
@@ -1287,6 +1412,9 @@ document.addEventListener('click',function(e){
   var att=e.target.closest('[data-att]'); if(att){var absent=att.classList.toggle('absent');att.textContent=absent?'Absent':'Present'}
   var ra=e.target.closest('[data-role-action]'); if(ra){toast(ra.dataset.roleAction)}
   var sw=e.target.closest('[data-switch-role]'); if(sw){closeProfile();switchRole(sw.dataset.switchRole)}
+  var act=e.target.closest('[data-activate-sport]'); if(act){closeSwitch();activateSport(act.dataset.activateSport)}
+  var so=e.target.closest('[data-switch-open]'); if(so){openSwitch()}
+  var scl=e.target.closest('[data-switch-close]'); if(scl){closeSwitch()}
 });
 $$('#bottomNav button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab)})});
 
@@ -1329,7 +1457,11 @@ function renderSports(){
   var list=SPORTS.filter(function(s){return (f==='All'||s.cat===f)&&(s.name.toLowerCase().indexOf(q)>-1||s.blurb.toLowerCase().indexOf(q)>-1)});
   $('#sportGrid').innerHTML=list.map(function(s){
     var near=centresFor(s.id,state.city)[0];
-    return '<button class="sport" data-sport="'+s.id+'" style="--c:'+s.color+'"><span class="glyph" style="color:'+s.ink+'">'+GLYPHS[s.id]+'</span><h3>'+s.name+'</h3><p>'+s.blurb+'</p><span class="meta"><span class="muted">'+s.ages+'</span><span class="price">₹499+</span></span><span class="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg>'+state.city+' · 3 centres <span>nearest '+near.dist+' km</span></span><span class="view-syl">Syllabus · centres · pathway →</span></button>';
+    var sub=isSub(s.id),active=sub&&state.activeSport===s.id;
+    var badge=sub?'<span class="sub-badge'+(active?' active':'')+'">'+(active?'● Active':'✓ Subscribed')+'</span>':'';
+    var meta=sub?'<span class="price">'+subPlan(s.id).name+' plan ✓</span>':'<span class="price">₹499+</span>';
+    var foot=sub?'<span class="view-syl">'+(active?'Your active sport · view packages →':'Tap to switch or view packages →')+'</span>':'<span class="view-syl">Syllabus · centres · pathway →</span>';
+    return '<button class="sport" data-sport="'+s.id+'" style="--c:'+s.color+'">'+badge+'<span class="glyph" style="color:'+s.ink+'">'+GLYPHS[s.id]+'</span><h3>'+s.name+'</h3><p>'+s.blurb+'</p><span class="meta"><span class="muted">'+s.ages+'</span>'+meta+'</span><span class="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg>'+state.city+' · 3 centres <span>nearest '+near.dist+' km</span></span>'+foot+'</button>';
   }).join('');
   $('#noSport').style.display=list.length?'none':'';
   $$('#sportGrid .sport').forEach(function(b){b.addEventListener('click',function(){selectSport(b.dataset.sport);show('detail')})});
@@ -1382,7 +1514,7 @@ var ls=LESSONS[s.id];
     ][i]+'</p></span></div>';
   }).join('');
   $('#detailScroll').innerHTML=
-   '<div class="appbar"><button class="iconbtn" data-go="sports" aria-label="Back">←</button><h2>'+s.name+'</h2><div class="spacer"></div><span class="tag">'+s.ages+'</span></div>'
+   '<div class="appbar"><button class="iconbtn" data-go="sports" aria-label="Back to all sports">←</button><h2>'+s.name+'</h2><div class="spacer"></div>'+(state.subscribed?'<button class="iconbtn" data-go="home" aria-label="Back to my training" title="Back to my training">⌂</button>':'')+'<span class="tag">'+s.ages+'</span></div>'
   +'<div class="detail-hero"><span class="glyph" style="width:52px;height:52px;border-radius:15px;background:'+s.color+';color:'+s.ink+';border:1px solid rgba(255,255,255,.35);display:grid;place-items:center">'+GLYPHS[s.id]+'</span>'
   +'<span class="hero-tag">'+x.tag+'</span><h2>'+s.name+'</h2><p>'+s.desc+'</p>'
   +'<div class="hero-meta"><span>★ 4.8 parent rating</span><span>'+s.coach+'</span><span>⌖ 9 centres · 3 cities</span></div></div>'
@@ -1422,8 +1554,23 @@ var ls=LESSONS[s.id];
   +'<details class="faq"><summary>What do we need to bring?</summary><p>'+x.kit+'. Everything else — session plans, match kits for tournaments and progress tracking — is handled in the app.</p></details>'
   +'<details class="faq"><summary>Can we pause or cancel?</summary><p>Yes — pause during exams or travel, cancel anytime in the app. The 7-day free trial needs no payment upfront in this demo flow.</p></details>';
   $('#planFor').textContent='For '+s.name+' · cancel anytime';
+  /* Subscribed sport: CTA switches you into it instead of selling it again.
+     Packages stay visible in the tiers section above. */
+  if(isSub(s.id)){
+    $('#detailCtaNote').innerHTML='You’re subscribed · <b>'+subPlan(s.id).name+' plan</b>';
+    $('#detailCtaTrial').textContent=state.activeSport===s.id?'Active sport ✓':'Tap to switch';
+    $('#detailCta').textContent=state.activeSport===s.id?'Back to '+s.name+' training →':'Switch to '+s.name+' training →';
+  }else{
+    $('#detailCtaNote').innerHTML='Plans from <b>₹499/month</b>';
+    $('#detailCtaTrial').textContent='7-day free trial';
+    $('#detailCta').textContent=subIds().length?'Add '+s.name+' — see subscription plans':'See subscription plans';
+  }
   renderPlans(); syncApp();
 }
+$('#detailCta').addEventListener('click',function(){
+  if(isSub(state.sport))activateSport(state.sport);
+  else show('plans');
+});
 
 /* plans */
 function renderPlans(){
@@ -1446,6 +1593,9 @@ function renderPlans(){
   $('#coTotal').textContent=inr(price(p));
   $('#planCentre').innerHTML='⌖ Weekend practice at <span class="volt">'+centreLabel()+'</span> · Sat '+centre().batch;
   $('#coCentre').textContent=centreLabel();
+  $$('#billingSeg button').forEach(function(b){b.classList.toggle('on',b.dataset.billing===state.billing)});
+  $('#plansHome').style.display=state.subscribed?'':'none';
+  $('#checkoutHome').style.display=state.subscribed?'':'none';
 }
 $$('#billingSeg button').forEach(function(b){b.addEventListener('click',function(){
   $$('#billingSeg button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
@@ -1453,9 +1603,16 @@ $$('#billingSeg button').forEach(function(b){b.addEventListener('click',function
 })});
 $('#payBtn').addEventListener('click',function(){
   state.subscribed=true;
+  /* Save this sport as its own subscription so a second sport can be
+     added later and switched between without losing plan/centre. */
+  state.subs[state.sport]={plan:state.plan,billing:state.billing,city:state.city,centreIdx:state.centreIdx};
+  state.activeSport=state.sport;
   var method=$('input[name=pay]:checked').value;
   $('#successTitle').textContent='You’re in, champion!';
-  $('#successBody').textContent='Your '+sport().name+' '+plan().name+' plan is active with a 7-day free trial via '+method+'. Your first online lesson and weekend ground session are ready.';
+  $('#successBody').textContent='Your '+sport().name+' '+plan().name+' plan is active with a 7-day free trial via '+method+'. '
+    +(subIds().length>1
+      ?'You now have '+subIds().length+' sports — switch between them anytime from My sports on Home.'
+      :'Your first online lesson and weekend ground session are ready.');
   $('#suSport').textContent=sport().name;
   $('#suPlan').textContent=plan().name+' · '+(state.billing==='monthly'?'Monthly':'Quarterly')+' · '+inr(price(plan()));
   $('#suCentre').textContent=centreLabel();
@@ -1477,8 +1634,78 @@ function lbHTML(rows){
     return '<div class="row'+(me?' me':'')+'"><span class="rank">'+(i+1)+'</span><b>'+r[0]+'</b><span class="pts">'+pts.toLocaleString('en-IN')+' pts</span></div>';
   }).join('');
 }
+function switcherLabel(){
+  return state.role==='Parent'?'Aarav’s sports':state.role==='Coach'?'Sports you coach':'My sports';
+}
+function renderSwitcher(){
+  var ids=subIds();
+  var pills=(ids.length?ids:[state.sport]).map(function(id){
+    var s=subSport(id),active=ids.length>0&&state.activeSport===id;
+    var sub=ids.length?subPlan(id).name+' plan':'Browse packages';
+    return '<button type="button" class="switch-pill'+(active?' on':'')+'" data-activate-sport="'+id+'" aria-pressed="'+active+'" aria-label="'+(active?s.name+', active sport':ids.length?'Switch to '+s.name:'View '+s.name+' packages')+'">'
+      +'<span class="dot" style="background:'+s.color+';color:'+s.ink+'">'+GLYPHS[id]+'</span>'
+      +'<span>'+s.name+'<small>'+sub+'</small></span>'+(active?'<span class="tick">✓</span>':'')+'</button>';
+  }).join('');
+  var hint=ids.length>1?ids.length+' subscribed · tap to switch'
+    :ids.length===1?'1 subscribed · add another anytime'
+    :'Tap Sports below to browse';
+  $('#sportSwitcher').innerHTML=
+    '<div class="switch-head"><b>'+switcherLabel()+'</b><span>'+hint+'</span>'
+    +'<button type="button" data-go="sports">All sports →</button></div>'
+    +'<div class="switch-pills">'+pills
+    +'<button type="button" class="switch-pill add" data-go="sports">+ Add sport</button></div>';
+  /* Profile: same list with plan + centre detail */
+  var rows=(ids.length?ids:[state.sport]).map(function(id){
+    var s=subSport(id),active=ids.length>0&&state.activeSport===id;
+    var sub=state.subs[id];
+    var detail=sub?subPlan(id).name+' plan · Hotsport '+centresFor(id,sub.city)[sub.centreIdx].area+', '+sub.city+' · Sat '+centresFor(id,sub.city)[sub.centreIdx].batch
+      :'Not subscribed yet — plans from ₹499/month';
+    return '<button type="button" class="switch-row'+(active?' on':'')+'" data-activate-sport="'+id+'">'
+      +'<span class="dot" style="background:'+s.color+';color:'+s.ink+'">'+GLYPHS[id]+'</span>'
+      +'<span style="flex:1;min-width:0"><b>'+s.name+'</b><small>'+detail+'</small></span>'
+      +'<span class="go">'+(active?'Active ✓':ids.length?'Switch →':'View plans →')+'</span></button>';
+  }).join('');
+  $('#profileSports').innerHTML='<h3 class="sec" style="margin-top:0">'+switcherLabel()
+    +(ids.length?' <span>'+ids.length+' subscribed</span>':'')+'</h3>'+rows
+    +'<button type="button" class="switch-row browse" data-go="sports"><span class="dot" style="background:#0a0a0a;color:#fff;font-family:Archivo;font-weight:900">+</span>'
+    +'<span style="flex:1;min-width:0"><b>Browse all sports &amp; packages</b><small>Add another sport or compare plans</small></span><span class="go">View all →</span></button>';
+  /* Sports list back banner */
+  var back=$('#sportsBack');
+  back.style.display=state.subscribed?'':'none';
+  if(state.subscribed){
+    $('#sportsBackTitle').textContent='You’re subscribed to '+ids.map(function(id){return subSport(id).name}).join(' + ');
+  }
+}
+function openSwitch(){
+  var ids=subIds();
+  $('#switchTitle').textContent=switcherLabel();
+  $('#switchList').innerHTML=(ids.length?ids:[state.sport]).map(function(id){
+    var s=subSport(id),active=ids.length>0&&state.activeSport===id;
+    var sub=state.subs[id];
+    var detail=sub?subPlan(id).name+' plan · Hotsport '+centresFor(id,sub.city)[sub.centreIdx].area+', '+sub.city+' · Sat '+centresFor(id,sub.city)[sub.centreIdx].batch+' practice'
+      :'Not subscribed yet — plans from ₹499/month';
+    return '<button type="button" class="switch-row'+(active?' on':'')+'" data-activate-sport="'+id+'">'
+      +'<span class="dot" style="background:'+s.color+';color:'+s.ink+'">'+GLYPHS[id]+'</span>'
+      +'<span style="flex:1;min-width:0"><b>'+s.name+'</b><small>'+detail+'</small></span>'
+      +'<span class="go">'+(active?'Active ✓':ids.length?'Switch →':'View plans →')+'</span></button>';
+  }).join('');
+  $('#switchSheet').classList.add('open');
+  $('#switchSheet').setAttribute('aria-hidden','false');
+  $('#switchBackdrop').classList.add('open');
+  $('#switchClose').focus();
+}
+function closeSwitch(){
+  var sh=$('#switchSheet'); if(!sh)return;
+  sh.classList.remove('open');
+  sh.setAttribute('aria-hidden','true');
+  $('#switchBackdrop').classList.remove('open');
+}
+$('#switchClose').addEventListener('click',closeSwitch);
+$('#switchBackdrop').addEventListener('click',closeSwitch);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSwitch()});
 function syncApp(){
   var s=sport(),p=plan(),x=EXTRA[s.id],coachShort=s.coach.split('·')[0].trim();
+  renderSwitcher(); renderSports();
   $('#homeSub').innerHTML=s.name+' <i>·</i> U-14 <i>·</i> '+p.name+' Plan';
   $('#heroPlanTag').textContent=p.name+' Plan · Level 6';
   var ls0=LESSONS[s.id][0];
@@ -1595,6 +1822,9 @@ $$('#moodRow .mood').forEach(function(b){b.addEventListener('click',function(){
   $$('#moodRow .mood').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
   $('#moodMsg').textContent='Logged: '+b.dataset.mood+'. SoulSync will turn this into focus & recovery guidance.';
 })});
+$$('[data-soul-tease]').forEach(function(b){b.addEventListener('click',function(){
+  toast(b.dataset.soulTease+' is warming up in SoulSync — tap Notify me and we’ll tell you first');
+})});
 $('#notifyBtn').addEventListener('click',function(){
   state.notify=!state.notify;
   this.textContent=state.notify?'✓ You’re on the launch list':'Notify me at launch';
@@ -1602,7 +1832,7 @@ $('#notifyBtn').addEventListener('click',function(){
 });
 /* profile */
 $$('[data-menu]').forEach(function(b){b.addEventListener('click',function(){toast(b.dataset.menu+' (demo)')})});
-$('#logoutBtn').addEventListener('click',function(){state.subscribed=false;show('splash');toast('Logged out — see you at practice')});
+$('#logoutBtn').addEventListener('click',function(){state.subscribed=false;state.subs={};state.activeSport=null;syncApp();show('splash');toast('Logged out — see you at practice')});
 
 /* profile sheet — tap the avatar anywhere, like other apps */
 function openProfile(){
@@ -1615,14 +1845,17 @@ function openProfile(){
   $('#sheetDetailName').textContent=state.name;
   $('#sheetDetailEmail').textContent=state.email;
   $('#sheetDetailRole').textContent=state.role;
-  $('#sheetDetailSport').textContent=sport().name;
+  var ids=subIds();
+  $('#sheetDetailSport').textContent=ids.length
+    ? ids.map(function(id){return subSport(id).name+(state.activeSport===id?' (active)':'')}).join(' · ')
+    : sport().name;
   $('#sheetDetailCentre').textContent=centreLabel()+' · Sat '+centre().batch;
   $('#sheetDetailPlan').innerHTML=state.subscribed
-    ? plan().name+' · '+inr(price(plan()))+'/'+(state.billing==='monthly'?'month':'quarter')+' <span class="tag">Active</span>'
+    ? ids.map(function(id){return subSport(id).name+': '+subPlan(id).name}).join(' · ')+' <span class="tag">Active</span>'
     : 'Not subscribed yet';
-  $('#sheetSubTitle').textContent=state.subscribed?'My subscription':'Choose a subscription';
+  $('#sheetSubTitle').textContent=state.subscribed?'My subscriptions':'Choose a subscription';
   $('#sheetSubSub').textContent=state.subscribed
-    ? plan().name+' plan · '+sport().name+' · manage or change plan'
+    ? ids.length+(ids.length===1?' sport':' sports')+' subscribed · switch or add another from Home'
     : 'Plans from ₹499/month · 7-day free trial';
   $('#sheetLogoutSub').textContent='Signed in as '+state.email;
   var statB=$$('.profile-stats b'),statS=$$('.profile-stats span');
@@ -1662,14 +1895,14 @@ $$('[data-profile-action]').forEach(function(b){b.addEventListener('click',funct
   else if(a==='certificates'){toast('Certificates & badges (demo)')}
   else if(a==='settings'){toast('Notifications, privacy & settings (demo)')}
   else if(a==='help'){toast('Help & support (demo)')}
-  else if(a==='logout'){state.subscribed=false;show('splash');toast('Logged out — see you at practice')}
+  else if(a==='logout'){state.subscribed=false;state.subs={};state.activeSport=null;syncApp();show('splash');toast('Logged out — see you at practice')}
 })});
 
 /* ===== Role POV: athlete / parent / coach dashboards ===== */
 var NAV_LABELS={
- Athlete:['Home','Train','Compete','SoulSync','Profile'],
- Parent:['Overview','Progress','Matches','SoulSync','Account'],
- Coach:['Dashboard','Sessions','Squad','Wellbeing','Profile']
+ Athlete:['Home','Sports','Train','Compete','SoulSync','Profile'],
+ Parent:['Overview','Sports','Progress','Matches','SoulSync','Account'],
+ Coach:['Dashboard','Sports','Sessions','Squad','Wellbeing','Profile']
 };
 function roleBanner(icon,title,sub){
   return '<div class="role-banner"><span class="ric">'+icon+'</span><span><b>'+title+'</b><span>'+sub+'</span></span></div>';
@@ -1767,9 +2000,11 @@ function ensureRolePanels(){
   [['home','roleHome'],['train','roleTrain'],['compete','roleCompete'],['profile','roleProfile']].forEach(function(pair){
     var scroll=$('[data-screen="'+pair[0]+'"] .scroll');
     var kids=Array.prototype.slice.call(scroll.children);
-    kids.slice(1).forEach(function(k){k.setAttribute('data-athlete-block','1')});
+    /* The My-sports switcher stays visible for every role. */
+    kids.slice(1).forEach(function(k){if(k.id!=='sportSwitcher')k.setAttribute('data-athlete-block','1')});
     var div=document.createElement('div'); div.id=pair[1]; div.style.display='none';
-    scroll.insertBefore(div,kids[1]||null);
+    var anchor=(kids[1]&&kids[1].id==='sportSwitcher')?kids[2]:kids[1];
+    scroll.insertBefore(div,anchor||null);
   });
   /* profile: keep logout + footnote visible for every role */
   var prof=$('[data-screen="profile"] .scroll');
@@ -1796,7 +2031,7 @@ function syncRole(){
   $('[data-screen="home"] .greet .muted').textContent=athlete?'Good evening':role+' dashboard';
   $('[data-screen="train"] .appbar h2').textContent=athlete?'Train':role==='Parent'?'Progress':'Sessions';
   $('[data-screen="compete"] .appbar h2').textContent=athlete?'Compete':role==='Parent'?'Matches':'Squad';
-  $('[data-screen="sports"] .appbar h2').textContent=athlete?'Choose your sport':role==='Parent'?'Choose your child’s sport':'Sports you coach';
+  $('[data-screen="sports"] .appbar h2').textContent=state.subscribed?'Sports & packages':athlete?'Choose your sport':role==='Parent'?'Choose your child’s sport':'Sports you coach';
   var hint=$('#roleHint'); if(hint)hint.innerHTML=ROLE_HINTS[role];
   $$('#roleSwitch button').forEach(function(b){b.classList.toggle('on',b.dataset.switchRole===role)});
   $$('#roleRow .chip').forEach(function(c){c.classList.toggle('on',c.dataset.role===role)});
@@ -1806,10 +2041,10 @@ function syncRole(){
   }
   var soulP=$('[data-screen="soulsync"] .scroll > p');
   if(soulP)soulP.textContent=role==='Parent'
-    ? 'Mental fitness for your child — focus, calm and confidence, with a parent view of mood and recovery. Coming soon.'
+    ? 'Wellbeing for your child — yoga, fitness, mindfulness, sleep and focus, plus age-appropriate growing-up guidance with you kept in the loop. Coming soon.'
     : role==='Coach'
-    ? 'Mental fitness tools for your squad — spot burnout early and build calm, confident athletes. Coming soon.'
-    : 'Mental fitness for athletes — focus, calm and confidence. SoulDesk’s B2C line, launching after SoulDesk B2B is established.';
+    ? 'Wellbeing tools for your squad — mindfulness, recovery, confidence and healthy habits to build calm, resilient athletes. Coming soon.'
+    : 'Your mind is about to get its own training ground — build focus, stay calm under pressure, and walk into every match confident.';
 }
 function switchRole(role){
   state.role=role;
