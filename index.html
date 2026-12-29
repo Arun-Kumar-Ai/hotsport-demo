@@ -542,6 +542,88 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
 .dayrow2.ground .mode{background:var(--volt);border-color:var(--volt);color:#fff}
 .dayrow2.match{background:var(--red-tint)}
 .centres-foot button{flex:none;border:0;background:#0a0a0a;color:#fff;border-radius:999px;padding:10px 14px;font-weight:900;font-size:12.5px;min-height:42px}
+/* ===== Post-subscription home: champion dashboard ===== */
+.greet .who{min-width:0}
+.greet .who b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.greet .sub{color:var(--muted);font-size:12px;font-weight:800;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.greet .sub i{color:var(--red-dark);font-style:normal}
+.bell{position:relative}
+.bell svg{width:21px;height:21px}
+.bell .bdot{position:absolute;top:8px;right:9px;width:9px;height:9px;border-radius:50%;background:var(--volt);border:2px solid #fff}
+.points{position:relative;overflow:hidden;padding:20px}
+.points::before{content:"";position:absolute;right:-58px;top:-58px;width:168px;height:168px;border-radius:50%;border:26px solid rgba(232,17,45,.30)}
+.points::after{content:"";position:absolute;right:18px;top:18px;width:52px;height:52px;border-radius:50%;border:13px solid rgba(255,255,255,.13)}
+.points>*{position:relative;z-index:1}
+.points .streak{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 12px 7px 9px;font-weight:900;font-size:13px;white-space:nowrap}
+.points .streak svg{width:18px;height:18px;flex:none}
+.points .reward{display:inline-flex;align-items:center;gap:7px;margin-top:13px;background:#fff;color:#0a0a0a;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:900}
+.points .reward i{color:var(--red-dark);font-style:normal}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:11px 6px;text-align:center}
+.hero-stats b{display:block;font-family:Archivo;font-size:17px;font-weight:900}
+.hero-stats b i{color:#ff6673;font-style:normal}
+.hero-stats span{color:#d4d4d8;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.mission{border:1.5px solid #0a0a0a;border-radius:22px;padding:18px;background:#fff;box-shadow:6px 6px 0 var(--red-tint);margin-bottom:14px}
+.mission .m-top{display:flex;align-items:center;gap:10px}
+.mission .m-top .tag{background:#0a0a0a;color:#fff}
+.mission .m-pts{margin-left:auto;color:var(--red-dark);font-family:Archivo;font-weight:900;font-style:italic}
+.mission h3{margin:12px 0 4px;font-size:20px;font-weight:900;line-height:1.15}
+.mission p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.weekstrip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:15px 0}
+.weekstrip div{border-radius:11px;padding:8px 1px;text-align:center;font-size:10px;font-weight:900;letter-spacing:.03em;background:var(--panel2);color:var(--muted)}
+.weekstrip div b{display:block;font-size:13px;margin-top:3px;color:#0a0a0a}
+.weekstrip div.done{background:var(--red-tint);color:var(--red-dark)}
+.weekstrip div.done b{color:var(--red-dark)}
+.weekstrip div.today{background:var(--volt);color:#fff;box-shadow:0 8px 18px rgba(232,17,45,.35)}
+.weekstrip div.today b{color:#fff}
+.weekstrip div.ground{background:#0a0a0a;color:#d4d4d8}
+.weekstrip div.ground b{color:#fff}
+.mission .m-row{display:flex;gap:9px}
+.mission .m-row .btn{flex:1}
+.mission .m-row .btn.ghost{flex:0 0 auto;width:auto}
+.next-wrap{border:1px solid var(--line);border-radius:20px;padding:16px;background:#fff;box-shadow:0 6px 20px rgba(10,10,10,.05)}
+.next-wrap .next{padding:0}
+.kit-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:13px}
+.kit-chips span{font-size:11px;font-weight:800;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 9px}
+.kit-chips span:first-child{background:#0a0a0a;border-color:#0a0a0a;color:#fff}
+.next-actions{display:flex;gap:9px;margin-top:14px}
+.next-actions button{flex:1;border:1.5px solid #0a0a0a;background:#fff;color:#0a0a0a;border-radius:13px;padding:11px 6px;font-weight:900;font-size:13px}
+.next-actions button.on{background:var(--volt);border-color:var(--volt);color:#fff}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:14px}
+.quick button{border:1px solid var(--line);background:#fff;border-radius:17px;padding:13px 2px 11px;font-weight:900;font-size:11.5px;color:#0a0a0a;display:flex;flex-direction:column;align-items:center;gap:7px}
+.quick button .qi{width:40px;height:40px;border-radius:13px;background:var(--red-tint);color:var(--red-dark);display:grid;place-items:center}
+.quick button:nth-child(2) .qi{background:#0a0a0a;color:#fff}
+.quick button:nth-child(4) .qi{background:#0a0a0a;color:#fff}
+.quick svg{width:21px;height:21px}
+.coach-note{display:flex;gap:13px;align-items:flex-start}
+.coach-note .avatar{width:48px;height:48px;border-radius:15px;font-size:17px}
+.coach-note p{margin:5px 0 0;font-size:13.5px;line-height:1.55;color:#27272a}
+.coach-note .btn{margin-top:12px}
+.focus-chip{display:inline-block;margin-top:14px;background:var(--red-tint);color:var(--red-dark);border-radius:999px;padding:7px 12px;font-size:12px;font-weight:900}
+.match-banner{background:linear-gradient(120deg,var(--volt) 0%,#0a0a0a 68%);color:#fff;border-radius:22px;padding:19px;position:relative;overflow:hidden}
+.match-banner::after{content:"VS";position:absolute;right:8px;bottom:-22px;font-family:Archivo;font-weight:900;font-style:italic;font-size:88px;color:rgba(255,255,255,.13);line-height:1}
+.match-banner .tag{background:#fff;color:#c40012}
+.match-banner h3{margin:11px 0 5px;font-size:21px;font-weight:900;font-style:italic;text-transform:uppercase;line-height:1.1;max-width:15ch;position:relative;z-index:1}
+.match-banner p{margin:0 0 15px;color:#f4f4f5;font-size:13px;line-height:1.55;max-width:32ch;position:relative;z-index:1}
+.match-banner .btn{width:auto;background:#fff;color:#0a0a0a;box-shadow:none;position:relative;z-index:1}
+.path-mini .roadbar{margin-top:12px}
+.lb-gap{margin-top:10px;background:var(--panel2);border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.5;color:#27272a}
+.lb-gap b{color:var(--red-dark)}
+.badge{width:100%;font:inherit;font-size:10.5px;background:var(--panel2)}
+.points .tag{white-space:nowrap;font-size:10.5px}
+.points .streak{font-size:12.5px;padding:7px 11px 7px 8px}
+.hero-stats span{white-space:nowrap;font-size:9.5px}
+.mission .m-row .btn{padding:13px 10px;font-size:15px;white-space:nowrap}
+.badge small{display:block;margin-top:4px;font-size:10px;color:var(--muted);font-weight:800;line-height:1.3}
+.sub-strip{display:flex;align-items:center;gap:12px;border:1.5px dashed #0a0a0a;border-radius:18px;padding:15px;background:#fff;margin-top:22px}
+.sub-strip .si{width:42px;height:42px;flex:none;border-radius:13px;background:#0a0a0a;color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:900;font-style:italic}
+.sub-strip b{display:block;font-size:14px}
+.sub-strip span{color:var(--muted);font-size:12px;font-weight:700;line-height:1.45;display:block;margin-top:2px}
+.sub-strip button{margin-left:auto;flex:none;border:0;background:var(--red-tint);color:var(--red-dark);border-radius:999px;padding:10px 14px;font-weight:900;font-size:12.5px}
+.lesson .lprog{display:block;height:6px;background:#ececef;border-radius:99px;overflow:hidden;margin-top:8px;max-width:190px}
+.lesson .lprog i{display:block;height:100%;background:linear-gradient(90deg,var(--volt),#0a0a0a);border-radius:99px}
+.lesson .lmeta{display:block}
+@media (max-width:380px){.hero-stats b{font-size:15px}.quick button{font-size:10.5px}.mission h3{font-size:18px}}
 </style>
 </head>
 <body>
@@ -751,33 +833,99 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
       <div class="scroll">
         <div class="greet">
           <button type="button" class="avatar" id="homeAvatar" data-profile-open aria-label="Open your profile and account details" title="Your profile">A</button>
-          <div><div class="muted small">Good evening</div><b class="disp" style="font-size:19px" id="homeName">Aarav Menon</b></div>
+          <div class="who"><div class="muted small">Good evening</div><b class="disp" style="font-size:19px" id="homeName">Aarav Menon</b><div class="sub" id="homeSub">Cricket <i>·</i> U-14 <i>·</i> Champion Plan</div></div>
           <div class="spacer"></div>
-          <button class="iconbtn" id="bellBtn" aria-label="Notifications">🔔</button>
+          <button class="iconbtn bell" id="bellBtn" aria-label="Notifications, 2 unread"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg><span class="bdot" aria-hidden="true"></span></button>
         </div>
         <div class="points">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start">
-            <div><span class="tag">Champion Plan · Level 6</span><div class="big" style="margin-top:10px"><span class="points-val">1,240</span> <span style="font-size:16px;color:var(--muted)">pts</span></div></div>
-            <div style="text-align:right"><div style="font-size:24px">🔥</div><b>9-day streak</b></div>
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+            <div><span class="tag" id="heroPlanTag">Champion Plan · Level 6</span><div class="big" style="margin-top:10px"><span class="points-val">1,240</span> <span style="font-size:16px;color:#a1a1aa">pts</span></div></div>
+            <div class="streak"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff3348" d="M13.5 1.5c.8 3.2-.6 5-2.2 6.6C9.8 9.6 8.5 11 8.5 13a3.7 3.7 0 0 0 7.4 0c0-1-.4-1.9-1-2.7 2 1.2 3.6 3.4 3.6 6A6.5 6.5 0 0 1 12 22.5 6.5 6.5 0 0 1 5.5 16c0-4.5 3.4-6.8 5.2-9.6C12.2 4.2 13 2.9 13.5 1.5Z"/><path fill="#fff" d="M12 21.4a3.4 3.4 0 0 1-3.4-3.4c0-1.7 1.1-2.8 2-3.9.6-.7 1.1-1.4 1.4-2.3.3.9.8 1.6 1.4 2.3.9 1.1 2 2.2 2 3.9A3.4 3.4 0 0 1 12 21.4Z"/></svg>9-day streak</div>
           </div>
           <div class="bar"><i id="pointsBar" style="width:62%"></i></div>
           <p class="muted small" style="margin:10px 0 0" id="pointsHint">260 pts to Level 7 — finish today’s lesson to get closer.</p>
+          <span class="reward"><i>★</i><span id="heroReward">Next unlock: Champion badge at Level 7</span></span>
+          <div class="hero-stats">
+            <div><b>#2</b><span>City rank U-14</span></div>
+            <div><b>92<i>%</i></b><span>Attendance</span></div>
+            <div><b>11</b><span>Matches played</span></div>
+          </div>
         </div>
-        <div class="card next">
-          <div class="when"><span class="small">SAT</span><b>7 AM</b></div>
-          <div><b id="nextTitle">Football ground practice</b><div class="muted small" id="nextSub">City Turf Arena · Coach Rohan · Bring boots &amp; water</div></div>
+        <div class="mission">
+          <div class="m-top"><span class="tag">Today’s mission</span><span class="m-pts" id="missionPts">+40 pts</span></div>
+          <h3 class="disp" id="missionTitle">Batting: grip, stance &amp; backlift</h3>
+          <p id="missionSub">12 min at home · Coach Imran · finish before Friday match prep and your streak hits 10 days.</p>
+          <div class="weekstrip" aria-label="Your hybrid week: Monday to Wednesday done, Thursday today, Saturday ground practice, Sunday match day">
+            <div class="done">MON<b>✓</b></div><div class="done">TUE<b>✓</b></div><div class="done">WED<b>✓</b></div><div class="today">THU<b>▶</b></div><div>FRI<b>?</b></div><div class="ground">SAT<b>●</b></div><div class="ground">SUN<b>★</b></div>
+          </div>
+          <div class="m-row">
+            <button class="btn" data-go="train">Start lesson</button>
+            <button class="btn ghost" data-home-action="quiz">Daily quiz +20</button>
+          </div>
+        </div>
+        <div class="next-wrap">
+          <div class="card next" style="border:0;box-shadow:none;padding:0">
+            <div class="when"><span class="small">SAT</span><b id="nextTime">7 AM</b></div>
+            <div style="min-width:0"><b id="nextTitle">Cricket ground practice</b><div class="muted small" id="nextSub">Hotsport Kakkanad · Kochi · Coach Imran</div></div>
+                      </div>
+          <div class="kit-chips" id="kitChips"><span>Kit checklist</span><span>Bat</span><span>Pads &amp; gloves</span><span>Helmet</span><span>Water bottle</span></div>
+          <div class="next-actions">
+            <button type="button" id="comingBtn" aria-pressed="false">I’m coming</button>
+            <button type="button" data-home-action="directions">Directions</button>
+            <button type="button" data-home-action="reminder">Remind me</button>
+          </div>
+        </div>
+        <div class="quick" aria-label="Quick actions">
+          <button type="button" data-go="train"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg></span>Train</button>
+          <button type="button" data-go="compete"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a2 2 0 0 0 2 4h1M17 6h3a2 2 0 0 1-2 4h-1"/></svg></span>Compete</button>
+          <button type="button" data-home-action="coach"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></span>Coach chat</button>
+          <button type="button" data-go="soulsync"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21Z"/></svg></span>SoulSync</button>
         </div>
         <h3 class="sec">Continue training <span data-go="train" role="button" tabindex="0">See all</span></h3>
         <div id="homeLessons"></div>
+        <h3 class="sec">From your coach</h3>
+        <div class="card coach-note">
+          <div class="avatar" id="coachAvatar">I</div>
+          <div style="min-width:0">
+            <b class="disp" id="coachName">Coach Imran</b> <span class="tag" style="margin-left:4px">This week</span>
+            <p id="coachQuote">“Your basics are looking sharp. This week we turn good technique into match runs — bring that same focus to Saturday’s nets.”</p>
+            <button class="btn small ghost" data-home-action="coach">Message coach</button>
+          </div>
+        </div>
+        <h3 class="sec">Your game, levelling up</h3>
+        <div class="card">
+          <div id="homeSkills"></div>
+          <span class="focus-chip" id="homeFocus">Focus next: Match temperament</span>
+        </div>
+        <h3 class="sec">Sunday match day</h3>
+        <div class="match-banner">
+          <span class="tag">City League · Sun 9 AM</span>
+          <h3 id="matchTitle">You’re in the starting squad</h3>
+          <p id="matchSub">Hotsport Strikers vs Northside at Hotsport Kakkanad. Win and your team tops the U-14 table.</p>
+          <button class="btn small" data-go="compete">See match centre</button>
+        </div>
+        <h3 class="sec">Your pathway</h3>
+        <div class="card path-mini">
+          <b class="disp">Level 2 of 4 · Skill Builder</b>
+          <div class="roadbar"><i></i><i></i><i style="background:#e4e4e7"></i><i style="background:#e4e4e7"></i></div>
+          <div class="roadlabels"><span>Foundation ✓</span><span>Skill Builder</span><span>Match Ready</span><span>Elite</span></div>
+          <p class="muted small" style="margin:11px 0 0;line-height:1.55" id="pathwayNext">Next milestone: Skill Builder certificate + first tournament entry. Your scout-ready profile unlocks at Level 3.</p>
+        </div>
         <h3 class="sec">Your badges</h3>
         <div class="badge-row">
-          <div class="badge"><span class="ic">★</span>First Win</div>
-          <div class="badge"><span class="ic">⚡</span>Speedster</div>
-          <div class="badge"><span class="ic">◎</span>Sharpshooter</div>
-          <div class="badge locked"><span class="ic">♛</span>Champion</div>
+          <button type="button" class="badge" data-home-action="badge-first"><span class="ic">★</span>First Win<small>Earned</small></button>
+          <button type="button" class="badge" data-home-action="badge-speed"><span class="ic">⚡</span>Speedster<small>Earned</small></button>
+          <button type="button" class="badge" data-home-action="badge-sharp"><span class="ic">◎</span>Sharpshooter<small>Earned</small></button>
+          <button type="button" class="badge locked" data-home-action="badge-champion"><span class="ic">♛</span>Champion<small id="badgeAway">260 pts away</small></button>
         </div>
-        <h3 class="sec">Leaderboard · <span style="color:var(--muted)" id="lbSport">Football U-14</span></h3>
+        <h3 class="sec">Leaderboard · <span style="color:var(--muted)" id="lbSport">Cricket U-14</span></h3>
         <div class="lb" id="homeLb"></div>
+        <p class="lb-gap" id="lbGap"><b>240 pts behind Vihaan.</b> A tournament win this Sunday (+150) and today’s mission put #1 within reach.</p>
+        <div class="sub-strip">
+          <span class="si">HS</span>
+          <div style="min-width:0"><b id="subStripTitle">Champion plan · Cricket</b><span id="subStripSub">7-day free trial active · ₹1,499/month after trial · cancel anytime</span></div>
+          <button type="button" data-go="profile">Manage</button>
+        </div>
       </div>
     </section>
 
@@ -1318,7 +1466,9 @@ $('#payBtn').addEventListener('click',function(){
 /* app sync */
 function lessonHTML(l,i){
   var colors=[['#ff1626','#ffffff'],['#0a0a0a','#ffffff'],['#ffffff','#0a0a0a']];
-  return '<button class="lesson" data-lesson="'+l[0]+'"><span class="thumb" style="background:'+colors[i%3][0]+';color:'+colors[i%3][1]+'">▶</span><span><b>'+l[0]+'</b><span>'+l[1]+'</span></span><span class="pts">+'+l[2]+' pts</span></button>';
+  var prog=i===0?68:(i===1?0:0);
+  var meta=prog?l[1]+' · '+prog+'% watched':l[1]+' · Up next';
+  return '<button class="lesson" data-lesson="'+l[0]+'"><span class="thumb" style="background:'+colors[i%3][0]+';color:'+colors[i%3][1]+'">▶</span><span style="flex:1;min-width:0"><b>'+l[0]+'</b><span class="lmeta">'+meta+'</span>'+(prog?'<span class="lprog"><i style="width:'+prog+'%"></i></span>':'')+'</span><span class="pts">+'+l[2]+' pts</span></button>';
 }
 function lbHTML(rows){
   return rows.map(function(r,i){
@@ -1328,9 +1478,26 @@ function lbHTML(rows){
   }).join('');
 }
 function syncApp(){
-  var s=sport(),p=plan();
+  var s=sport(),p=plan(),x=EXTRA[s.id],coachShort=s.coach.split('·')[0].trim();
+  $('#homeSub').innerHTML=s.name+' <i>·</i> U-14 <i>·</i> '+p.name+' Plan';
+  $('#heroPlanTag').textContent=p.name+' Plan · Level 6';
+  var ls0=LESSONS[s.id][0];
+  $('#missionTitle').textContent=ls0[0];
+  $('#missionPts').textContent='+'+ls0[2]+' pts';
+  $('#missionSub').textContent=ls0[1].split('·')[0].trim()+' at home · '+coachShort+' · finish before Friday match prep and your streak hits 10 days.';
   $('#nextTitle').textContent=s.name+' ground practice';
-  $('#nextSub').textContent=centreLabel()+' · '+s.coach.split('·')[0].trim()+' · Bring water & kit';
+  $('#nextTime').textContent=centre().batch.replace(':00','');
+  $('#nextSub').textContent=centreLabel()+' · '+coachShort+' · '+centre().facility;
+  $('#kitChips').innerHTML='<span>Kit checklist</span>'+x.kit.split(/,|&/).map(function(k){return '<span>'+k.trim().replace(/^./,function(c){return c.toUpperCase()})+'</span>'}).join('');
+  $('#coachAvatar').textContent=coachShort.replace('Coach ','').charAt(0);
+  $('#coachName').textContent=coachShort;
+  $('#coachQuote').textContent='“Your '+x.metrics[0][0].toLowerCase()+' is looking sharp. This week we turn good technique into match performance — bring that same focus to Saturday at '+centre().name+'.”';
+  $('#homeSkills').innerHTML=skillBars(x);
+  var weakest=x.metrics.slice().sort(function(a,b){return a[1]-b[1]})[0];
+  $('#homeFocus').textContent='Focus next: '+weakest[0]+' · '+weakest[1]+'% — your coach has a drill for this on Saturday';
+  $('#matchSub').textContent='Hotsport Strikers vs Northside at '+centre().name+', '+state.city+'. Win and your team tops the U-14 table.';
+  $('#subStripTitle').textContent=p.name+' plan · '+s.name;
+  $('#subStripSub').textContent=(state.subscribed?'7-day free trial active':'7-day free trial included')+' · '+inr(price(p))+'/'+(state.billing==='monthly'?'month':'quarter')+' after trial · cancel anytime';
   $('#trainTag').textContent=s.name;
   $('#lbSport').textContent=s.name+' U-14';
   $('#bookTitle').textContent='Saturday · '+centreLabel()+' · '+centre().batch+' batch';
@@ -1348,9 +1515,32 @@ function updatePoints(){
   $$('.points-val').forEach(function(el){el.textContent=state.points.toLocaleString('en-IN')});
   $('#pointsBar').style.width=Math.min(100,(state.points-1000)/5)+'%';
   $('#pointsHint').textContent=(1500-state.points)+' pts to Level 7 — finish today’s lesson to get closer.';
+  var away=Math.max(0,1500-state.points);
+  $('#badgeAway').textContent=away?away+' pts away':'Unlocked';
+  $('#heroReward').textContent=away?'Next unlock: Champion badge at Level 7':'Champion badge unlocked — Level 7 reached';
+  var gap=Math.max(0,LB.city[0][1]-state.points);
+  $('#lbGap').innerHTML=gap?'<b>'+gap+' pts behind Vihaan.</b> A tournament win this Sunday (+150) and today’s mission put #1 within reach.':'<b>You’re #1 in the city.</b> Defend the top spot this Sunday.';
   $('#profSub').textContent=state.role+' · Level 6 · '+state.points.toLocaleString('en-IN')+' pts';
 }
-$('#bellBtn').addEventListener('click',function(){toast('Saturday ground session · 7 AM · Coach confirmed')});
+$('#bellBtn').addEventListener('click',function(){toast('2 updates: Saturday '+centre().batch+' at '+centre().name+' confirmed · Sunday squad announced')});
+$('#comingBtn').addEventListener('click',function(){
+  var on=this.classList.toggle('on');
+  this.textContent=on?'✓ You’re in':'I’m coming';
+  this.setAttribute('aria-pressed',on);
+  toast(on?'Confirmed for Saturday '+centre().batch+' · '+centreLabel():'Removed from Saturday’s session');
+});
+document.addEventListener('click',function(e){
+  var a=e.target.closest('[data-home-action]'); if(!a)return;
+  var act=a.dataset.homeAction;
+  if(act==='quiz'){show('train');toast('Daily quiz is in Train — +20 pts waiting')}
+  else if(act==='directions'){toast('Directions to '+centreLabel()+' open in the live app (demo)')}
+  else if(act==='reminder'){toast('Reminder set for Saturday '+centre().batch+' — pack your kit the night before')}
+  else if(act==='coach'){toast('Message '+sport().coach.split('·')[0].trim()+' — coach chat opens in the live app (demo)')}
+  else if(act.indexOf('badge-')===0){
+    var names={'badge-first':'First Win — earned in your first City League match','badge-speed':'Speedster — earned for a 9-day training streak','badge-sharp':'Sharpshooter — earned for top skill scores this month','badge-champion':'Champion badge — reach Level 7 ('+Math.max(0,1500-state.points)+' pts away) to unlock'};
+    toast(names[act]+' (demo)');
+  }
+});
 $$('#lbFilters .chip').forEach(function(c){c.addEventListener('click',function(){
   $$('#lbFilters .chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
   $('#competeLb').innerHTML=lbHTML(LB[c.dataset.lb]);
