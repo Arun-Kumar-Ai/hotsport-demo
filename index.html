@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
 <title>Hotsport App Demo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -211,6 +211,247 @@ h3.sec span{font-size:12.5px;color:var(--red-dark);font-family:Manrope;font-weig
   .notch{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* ===== Tri-colour balance: white / bright red / black in equal measure =====
+   Black is the base, white carries cards and text blocks, bright red carries
+   whole surfaces (not just accents). Tiles cycle red → white → black. */
+body{background:#0a0a0a;color:#ffffff}
+.muted{color:#c9c9cf}
+.card{color:#0a0a0a}
+.card .muted{color:#55565c}
+.volt{color:#ff3348}
+.card .volt{color:var(--red-dark)}
+.tag{background:var(--volt);color:#ffffff}
+.tag.orange{background:#0a0a0a;color:#ffffff}
+.btn.orange{background:var(--volt);color:#ffffff;box-shadow:0 10px 24px rgba(232,17,45,.35)}
+.btn.ghost{background:#ffffff;border-color:#ffffff;color:#0a0a0a}
+.chip{background:#ffffff;border-color:#ffffff;color:#0a0a0a}
+.chip.on{background:var(--volt);border-color:var(--volt);color:#ffffff}
+.iconbtn{background:#ffffff;border-color:#ffffff;color:#0a0a0a}
+.avatar{border:2px solid #ffffff}
+.seg{background:#ffffff;border-color:#ffffff}
+.seg button{color:#0a0a0a}
+.seg button.on{background:var(--volt);color:#ffffff}
+label.f{color:#e4e4e7}
+.divider{color:#d4d4d8}
+.divider::before,.divider::after{background:#3f3f46}
+h3.sec{color:#ffffff}
+h3.sec span{color:#ff3348}
+/* desktop pitch on black, red panel behind the phone */
+.pitch h1{color:#ffffff}
+.pitch h1 em{color:#ff2233}
+.pitch .kicker{color:#ff3348}
+.pitch p.lead,.pitch .note{color:#d4d4d8}
+.steps button{border-color:transparent;box-shadow:none}
+.steps button>span,.steps b{color:inherit}
+.steps button:hover{filter:brightness(1.12)}
+.steps li:nth-child(1) button,.steps li:nth-child(5) button{background:var(--volt);color:#ffffff}
+.steps li:nth-child(2) button,.steps li:nth-child(4) button{background:#ffffff;color:#0a0a0a}
+.steps li:nth-child(3) button{background:#17171a;border-color:#3f3f46;color:#ffffff}
+.steps li:nth-child(1) .n,.steps li:nth-child(5) .n{color:#ffffff}
+.steps li:nth-child(2) .n,.steps li:nth-child(4) .n{color:var(--volt)}
+.steps li:nth-child(3) .n{color:#ff3348}
+.steps li:nth-child(1) span span,.steps li:nth-child(5) span span{color:#ffe1e4}
+.steps li:nth-child(2) span span,.steps li:nth-child(4) span span{color:#55565c}
+.steps li:nth-child(3) span span{color:#c9c9cf}
+.store{border-color:transparent}
+.stores .store:first-child{background:var(--volt);color:#ffffff}
+.stores .store:first-child small{color:#ffe1e4}
+.stores .store:last-child{background:#ffffff;color:#0a0a0a}
+.stores .store:last-child small{color:#55565c}
+.phone-wrap{position:relative}
+.phone-wrap::before{content:"";position:absolute;inset:36px -28px -28px 36px;background:var(--volt);border-radius:48px}
+.phone{border-color:#26262a;box-shadow:0 40px 90px rgba(0,0,0,.65),inset 0 0 0 6px #0a0a0a}
+/* phone screens: black base */
+.screen{background:#0a0a0a;color:#ffffff}
+.sticky-cta{background:#0a0a0a;border-top:2px solid var(--volt)}
+.sticky-cta .row{color:#d4d4d8}
+.sticky-cta .row b{color:#ffffff}
+.sticky-cta .volt{color:#ff3348}
+.bottomnav{background:#0a0a0a;border-top:2px solid var(--volt)}
+.bottomnav button{color:#d4d4d8}
+.bottomnav button.on{background:var(--volt);color:#ffffff}
+.bottomnav button:focus{background:#26262a}
+.bottomnav button.on:focus{background:var(--volt)}
+.toast{background:var(--volt);color:#ffffff;border:1.5px solid #ffffff}
+/* splash */
+.splash .hero::after{background:linear-gradient(180deg,rgba(10,10,10,.35),transparent 35%,transparent 55%,#0a0a0a 98%)}
+.splash .foot{background:#0a0a0a}
+.splash h1{color:#ffffff}
+.splash h1 em{color:#ff2233}
+.splash p{color:#d4d4d8}
+/* auth */
+.social button{border-color:transparent}
+.social button:nth-child(1){background:var(--volt);color:#ffffff}
+.social button:nth-child(2){background:#ffffff;color:#0a0a0a}
+.social button:nth-child(3){background:#17171a;border-color:#3f3f46;color:#ffffff}
+/* sports: cards cycle red / white / black */
+.sport{border-color:transparent}
+.sport::before{background:#ffffff;opacity:.14}
+.sport:nth-child(3n+1){background:var(--volt);color:#ffffff}
+.sport:nth-child(3n+2){background:#ffffff;color:#0a0a0a}
+.sport:nth-child(3n+3){background:#17171a;border-color:#3f3f46;color:#ffffff}
+.sport:nth-child(3n+1) .glyph{background:#0a0a0a}
+.sport:nth-child(3n+2) .glyph{background:var(--volt)}
+.sport:nth-child(3n+3) .glyph{background:#ffffff}
+.sport:nth-child(3n+1) p,.sport:nth-child(3n+1) .meta .muted{color:#ffe1e4}
+.sport:nth-child(3n+2) p,.sport:nth-child(3n+2) .meta .muted{color:#55565c}
+.sport:nth-child(3n+3) p,.sport:nth-child(3n+3) .meta .muted{color:#c9c9cf}
+.sport:nth-child(3n+1) .meta .price{color:#ffffff}
+.sport:nth-child(3n+2) .meta .price{color:var(--red-dark)}
+.sport:nth-child(3n+3) .meta .price{color:#ff4757}
+[data-screen="sports"] .card{background:var(--volt);color:#ffffff;border-color:transparent}
+[data-screen="sports"] .card .muted{color:#ffe1e4}
+/* sport detail */
+.stat{border-color:transparent}
+.stat:nth-child(1){background:var(--volt);color:#ffffff}
+.stat:nth-child(2){background:#ffffff;color:#0a0a0a}
+.stat:nth-child(3){background:#17171a;border:1px solid #3f3f46;color:#ffffff}
+.stat:nth-child(1) span{color:#ffe1e4}
+.stat:nth-child(2) span{color:#55565c}
+.stat:nth-child(3) span{color:#c9c9cf}
+.week div{background:#e4e4e7;color:#55565c}
+.week div.on{background:var(--volt);color:#ffe1e4}
+.week div.on b{color:#ffffff}
+.week div.off{background:#0a0a0a;color:#d4d4d8}
+.week div.off b{color:#ffffff}
+#detailScroll>.card:nth-of-type(5){background:var(--volt);color:#ffffff;border-color:transparent}
+#detailScroll>.card:nth-of-type(5) .muted{color:#ffe1e4}
+#detailScroll>.card:nth-of-type(5) .week div{background:#ffffff;color:#55565c}
+#detailScroll>.card:nth-of-type(5) .week div b{color:#0a0a0a}
+#detailScroll>.card:nth-of-type(5) .week div.on{background:#0a0a0a;color:#d4d4d8}
+#detailScroll>.card:nth-of-type(5) .week div.on b{color:#ffffff}
+#detailScroll>.card:nth-of-type(5) .week div.off{background:#ffffff;color:var(--red-dark)}
+#detailScroll>.card:nth-of-type(5) .week div.off b{color:var(--red-dark)}
+#detailScroll>.card:nth-of-type(7){background:#17171a;color:#ffffff;border-color:#3f3f46}
+#detailScroll>.card:nth-of-type(7) .tag{background:var(--volt);color:#ffffff}
+/* plans: white / red / black, selection ringed in the opposite colour */
+.plan{border-color:transparent}
+.plan:nth-child(1){background:#ffffff;color:#0a0a0a}
+.plan:nth-child(2){background:var(--volt);color:#ffffff}
+.plan:nth-child(3){background:#17171a;border-color:#3f3f46;color:#ffffff}
+.plan:nth-child(1) .muted,.plan:nth-child(1) .price span{color:#55565c}
+.plan:nth-child(2) .muted,.plan:nth-child(2) .price span{color:#ffe1e4}
+.plan:nth-child(3) .muted,.plan:nth-child(3) .price span{color:#c9c9cf}
+.plan:nth-child(1) ul{color:#27272a}
+.plan:nth-child(2) ul{color:#ffffff}
+.plan:nth-child(3) ul{color:#f4f4f5}
+.plan:nth-child(1) ul li::before{color:var(--red-dark)}
+.plan:nth-child(2) ul li::before{color:#0a0a0a}
+.plan:nth-child(3) ul li::before{color:#ff4757}
+.plan:nth-child(2) .volt{color:#ffffff}
+.plan:nth-child(3) .volt{color:#ff4757}
+.plan .pop{background:#0a0a0a;color:#ffffff}
+.plan.sel{background-image:none;border-color:#ffffff;box-shadow:0 0 0 3px var(--volt)}
+.plan:nth-child(2).sel{box-shadow:0 0 0 3px #ffffff}
+.plan .radio{border-color:currentColor;opacity:.85}
+.plan.sel .radio{background:var(--volt);border-color:var(--volt);color:#ffffff;opacity:1}
+.plan:nth-child(2).sel .radio{background:#0a0a0a;border-color:#0a0a0a;color:#ffffff}
+/* checkout: payment rows cycle red / white / black / white */
+label.pay{border-color:transparent}
+label.pay:nth-of-type(1){background:var(--volt);color:#ffffff}
+label.pay:nth-of-type(2),label.pay:nth-of-type(4){background:#ffffff;color:#0a0a0a}
+label.pay:nth-of-type(3){background:#17171a;border-color:#3f3f46;color:#ffffff}
+label.pay:nth-of-type(1) small{color:#ffe1e4}
+label.pay:nth-of-type(2) small,label.pay:nth-of-type(4) small{color:#55565c}
+label.pay:nth-of-type(3) small{color:#c9c9cf}
+label.pay:has(input:checked){background-image:none;outline:3px solid #ffffff;outline-offset:-3px}
+label.pay:nth-of-type(1):has(input:checked){background:var(--volt)}
+label.pay:nth-of-type(2):has(input:checked),label.pay:nth-of-type(4):has(input:checked){background:#ffffff}
+label.pay:nth-of-type(3):has(input:checked){background:#17171a}
+label.pay:nth-of-type(2):has(input:checked),label.pay:nth-of-type(4):has(input:checked){outline-color:var(--volt)}
+label.pay input{accent-color:#0a0a0a}
+label.pay:nth-of-type(2) input,label.pay:nth-of-type(4) input{accent-color:var(--volt)}
+/* success */
+.success-ic{background:var(--volt);border-color:#ffffff;color:#ffffff}
+/* home / train / compete shared tiles */
+.points,.live,.subcard{background:var(--volt);border-color:transparent;color:#ffffff}
+.points .muted,.live .muted,.subcard .muted{color:#ffe1e4}
+.points .tag,.subcard .tag{background:#0a0a0a;color:#ffffff}
+.points .big span{color:#ffe1e4!important}
+.bar{background:rgba(10,10,10,.4)}
+.bar i{background:#0a0a0a}
+.next .when{background:#0a0a0a;color:#ffffff}
+.lesson{border-color:transparent}
+.lesson>span,.lesson b{color:inherit}
+[data-screen="compete"] .appbar .tag{background:var(--volt);color:#ffffff}
+.lesson:nth-child(3n+1){background:var(--volt);color:#ffffff}
+.lesson:nth-child(3n+2){background:#ffffff;color:#0a0a0a}
+.lesson:nth-child(3n+3){background:#17171a;border-color:#3f3f46;color:#ffffff}
+.lesson:nth-child(3n+1) .thumb{background:#0a0a0a!important;color:#ffffff!important}
+.lesson:nth-child(3n+2) .thumb{background:var(--volt)!important;color:#ffffff!important}
+.lesson:nth-child(3n+3) .thumb{background:#ffffff!important;color:#0a0a0a!important}
+.lesson:nth-child(3n+1) span span{color:#ffe1e4}
+.lesson:nth-child(3n+2) span span{color:#55565c}
+.lesson:nth-child(3n+3) span span{color:#c9c9cf}
+.lesson:nth-child(3n+1) .pts{color:#ffffff}
+.lesson:nth-child(3n+2) .pts{color:var(--red-dark)}
+.lesson:nth-child(3n+3) .pts{color:#ff4757}
+.badge{border-color:transparent}
+.badge:nth-child(1),.badge:nth-child(4){background:var(--volt);color:#ffffff}
+.badge:nth-child(2){background:#ffffff;color:#0a0a0a}
+.badge:nth-child(3){background:#17171a;border:1px solid #3f3f46;color:#ffffff}
+.badge:nth-child(1) .ic,.badge:nth-child(4) .ic{color:#ffffff}
+.badge:nth-child(2) .ic{color:var(--red-dark)}
+.badge:nth-child(3) .ic{color:#ff4757}
+.badge.locked{opacity:.6}
+.badge.locked .ic{color:#ffffff}
+.lb .row{border-color:transparent}
+.lb .row:nth-child(1){background:#17171a;border-color:#3f3f46;color:#ffffff}
+.lb .row:nth-child(2){background:#ffffff;color:#0a0a0a}
+.lb .row:nth-child(3){background:#ffffff;color:#0a0a0a}
+.lb .row:nth-child(n+4){background:#17171a;border-color:#3f3f46;color:#ffffff}
+.lb .row .rank{color:#ff4757}
+.lb .row:nth-child(2) .rank,.lb .row:nth-child(3) .rank{color:var(--red-dark)}
+.lb .row .pts{color:#ff4757}
+.lb .row:nth-child(2) .pts,.lb .row:nth-child(3) .pts{color:var(--red-dark)}
+.lb .row.me{background:var(--volt);border-color:transparent;color:#ffffff}
+.lb .row.me .rank,.lb .row.me .pts{color:#ffffff}
+/* train */
+#quizCard{background:#17171a;border-color:#3f3f46;color:#ffffff}
+.quiz-opt{background:#ffffff;border-color:#ffffff;color:#0a0a0a}
+.quiz-opt.right{background:var(--volt);border-color:var(--volt);color:#ffffff}
+.quiz-opt.wrong{background:#ffffff;border-color:var(--volt);color:var(--red-dark)}
+#quizMsg .volt{color:#ff6673}
+[data-screen="train"] .scroll>.card:last-child{background:var(--volt);color:#ffffff;border-color:transparent}
+[data-screen="train"] .scroll>.card:last-child .muted{color:#ffe1e4}
+.slot{background:#ffffff;border-color:#ffffff;color:#0a0a0a}
+.slot.on{background:#0a0a0a;border-color:#0a0a0a;color:#ffffff}
+#bookBtn{background:#0a0a0a;color:#ffffff;box-shadow:none}
+#bookMsg{color:#ffffff}
+/* compete */
+.pulse{background:#ffffff}
+.live .btn.ghost{background:#0a0a0a;border-color:#0a0a0a;color:#ffffff}
+.match{border-color:transparent}
+.match:nth-child(4){background:#ffffff;color:#0a0a0a}
+.match:nth-child(5){background:#17171a;border:1px solid #3f3f46;color:#ffffff}
+.match:nth-child(6){background:var(--volt);color:#ffffff}
+.match:nth-child(4) .vs{color:#55565c}
+.match:nth-child(5) .vs{color:#c9c9cf}
+.match:nth-child(6) .vs{color:#ffe1e4}
+.match .win{color:var(--red-dark)}
+.match:nth-child(6) .tag{background:#ffffff;color:var(--red-dark)}
+[data-screen="compete"] .card{background:#17171a;color:#ffffff;border-color:#3f3f46}
+[data-screen="compete"] .card .muted{color:#c9c9cf}
+/* soulsync */
+.breathe{background:var(--volt);border:3px solid #ffffff;box-shadow:0 18px 44px rgba(232,17,45,.45)}
+#breatheBtn{background:#ffffff;color:#0a0a0a;box-shadow:none}
+.mood{border-color:transparent}
+.mood:nth-child(1),.mood:nth-child(4){background:var(--volt);color:#ffffff}
+.mood:nth-child(2){background:#ffffff;color:#0a0a0a}
+.mood:nth-child(3){background:#17171a;border-color:#3f3f46;color:#ffffff}
+.mood.on{border-color:#ffffff;box-shadow:0 0 0 3px #ffffff}
+.mood:nth-child(2).on{box-shadow:0 0 0 3px var(--volt)}
+#moodMsg{color:#ff6673!important}
+/* profile */
+.subcard .btn.small:not(.ghost){background:#0a0a0a;color:#ffffff;box-shadow:none}
+.menu button{border-color:transparent}
+.menu button:nth-child(3n+1){background:#ffffff;color:#0a0a0a}
+.menu button:nth-child(3n+2){background:var(--volt);color:#ffffff}
+.menu button:nth-child(3n+3){background:#17171a;border-color:#3f3f46;color:#ffffff}
+.menu button span{color:inherit;opacity:.65}
+@media (max-width:920px){
+  .phone-wrap::before{display:none}
+}
 </style>
 </head>
 <body>
@@ -462,7 +703,7 @@ h3.sec span{font-size:12.5px;color:var(--red-dark);font-family:Manrope;font-weig
       <div class="scroll">
         <div class="appbar"><h2>Compete</h2><div class="spacer"></div><span class="tag orange">Tournament</span></div>
         <div class="live">
-          <span class="small" style="font-weight:900;color:#ff5a66"><span class="pulse"></span>LIVE · CITY CUP SEMI-FINAL</span>
+          <span class="small" style="font-weight:900;color:#ffffff"><span class="pulse"></span>LIVE · CITY CUP SEMI-FINAL</span>
           <div class="score">
             <div class="team">Hotsport Strikers</div>
             <b><span id="scoreA">2</span> – <span id="scoreB">1</span></b>
@@ -761,7 +1002,7 @@ function renderQuiz(){
       $('#homeLb').innerHTML=lbHTML(LB.city.slice(0,3));
     }else{
       b.classList.add('wrong');
-      $('#quizMsg').innerHTML='<span style="color:#c40012;font-weight:800">Not quite — try again.</span>';
+      $('#quizMsg').innerHTML='<span style="color:#ff6673;font-weight:800">Not quite — try again.</span>';
     }
   })});
 }
