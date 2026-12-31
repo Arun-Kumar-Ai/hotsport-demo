@@ -802,6 +802,81 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
 .phone[data-role="Parent"] .bottomnav button.on{background:var(--volt)}
 .phone[data-role="Coach"] .switch-bar{box-shadow:5px 5px 0 #0a0a0a}
 @media (max-width:380px){#roleRow .chip small{display:none}#roleRow .chip{min-height:82px}}
+/* ===== Bharath direction: athlete plays, parent/coach just check ===== */
+.bottomnav button[hidden]{display:none!important}
+.phone[data-role="Parent"] .bottomnav button,.phone[data-role="Coach"] .bottomnav button{font-size:12px}
+.check-head{border-radius:22px;padding:18px;margin-bottom:14px}
+.check-head.parent{background:#fff;border:1.5px solid #0a0a0a;box-shadow:6px 6px 0 var(--red-tint)}
+.check-head.coach{background:#0a0a0a;color:#fff}
+.check-head h3{margin:10px 0 4px;font-size:23px;font-weight:900;line-height:1.08}
+.check-head h3 em{color:var(--volt);font-style:italic}
+.check-head p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.check-head.coach p{color:#d4d4d8}
+.check-head .tag{background:#0a0a0a;color:#fff}
+.check-head.coach .tag{background:var(--volt)}
+.scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.scope-grid div{background:var(--panel2);border-radius:14px;padding:12px}
+.check-head.coach .scope-grid div{background:rgba(255,255,255,.09)}
+.scope-grid b{display:block;font-family:Archivo;font-size:16px}
+.scope-grid span{color:var(--muted);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.03em}
+.check-head.coach .scope-grid span{color:#d4d4d8}
+.check-card{border:1px solid var(--line);border-radius:20px;padding:17px;background:#fff;margin-bottom:14px}
+.check-card.dark{background:#0a0a0a;color:#fff;border-color:#0a0a0a}
+.check-card.dark .muted{color:#d4d4d8}
+.check-card h3{margin:9px 0 5px;font-size:18px;font-weight:900;line-height:1.2}
+.check-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+.check-card.dark p{color:#d4d4d8}
+.van-card{border:2px solid #0a0a0a;border-radius:22px;padding:18px;background:linear-gradient(135deg,#fff 55%,var(--red-tint));margin-bottom:14px;box-shadow:6px 6px 0 #0a0a0a}
+.van-route{display:grid;gap:0;margin:14px 0}
+.van-stop{display:flex;gap:12px;position:relative;padding-bottom:14px}
+.van-stop:last-child{padding-bottom:0}
+.van-stop::before{content:"";position:absolute;left:17px;top:38px;bottom:0;border-left:2px dashed #fda4af}
+.van-stop:last-child::before{display:none}
+.van-stop .vic{width:36px;height:36px;flex:none;border-radius:12px;background:#0a0a0a;color:#fff;display:grid;place-items:center;font-weight:900;position:relative;z-index:1}
+.van-stop:last-child .vic{background:var(--volt)}
+.van-stop b{display:block;font-size:14.5px}
+.van-stop small{color:var(--muted);font-weight:700;font-size:12px;line-height:1.45;display:block}
+.van-meta{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
+.van-meta span{font-size:11.5px;font-weight:900;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 10px}
+.trigger-card{border-radius:22px;padding:18px;background:#0a0a0a;color:#fff;margin-bottom:14px;position:relative;overflow:hidden}
+.trigger-card::after{content:"↗";position:absolute;right:12px;top:-18px;font-family:Archivo;font-weight:900;font-size:92px;color:rgba(232,17,45,.4)}
+.trigger-card>*{position:relative;z-index:1}
+.trigger-card .tag{background:var(--volt);color:#fff}
+.trigger-card h3{margin:11px 0 5px;font-size:20px;font-weight:900;line-height:1.15;max-width:16ch}
+.trigger-card p{margin:0;color:#d4d4d8;font-size:13px;line-height:1.6;max-width:34ch}
+.trigger-evidence{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0}
+.trigger-evidence span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 10px;font-size:11.5px;font-weight:900}
+.trigger-actions{display:flex;gap:9px}.trigger-actions .btn{flex:1}.trigger-actions .btn.ghost{background:transparent;border-color:#fff;color:#fff}
+.event-row{display:flex;gap:13px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:15px;margin-bottom:10px;width:100%;text-align:left;color:var(--ink)}
+.event-row .edate{flex:none;width:56px;text-align:center;background:var(--red-tint);color:var(--red-dark);border-radius:14px;padding:10px 2px;font-size:11px;font-weight:900;text-transform:uppercase}
+.event-row .edate b{display:block;font-family:Archivo;font-size:19px;line-height:1}
+.event-row b.title{display:block;font-family:Archivo;font-size:15.5px;line-height:1.25}
+.event-row small{color:var(--muted);font-weight:700;font-size:12px;line-height:1.5;display:block;margin-top:3px}
+.event-row .go{margin-left:auto;flex:none;color:var(--red-dark);font-weight:900;font-size:12.5px}
+.blog-note{background:var(--panel2);border-radius:18px;padding:16px;margin-bottom:14px}
+.blog-note p{margin:8px 0 0;font-size:14px;line-height:1.65;color:#27272a}
+.report-line{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.report-line:last-child{border-bottom:0}
+.report-line span{color:var(--muted);font-weight:700}
+.report-line b{text-align:right}
+.hero-card{border-radius:22px;padding:18px;background:linear-gradient(120deg,var(--volt),#0a0a0a 72%);color:#fff;margin-bottom:14px;position:relative;overflow:hidden}
+.hero-card::after{content:"★";position:absolute;right:8px;bottom:-30px;font-size:110px;color:rgba(255,255,255,.14);line-height:1}
+.hero-card>*{position:relative;z-index:1}
+.hero-card .tag{background:#fff;color:#c40012}
+.hero-card h3{margin:11px 0 5px;font-size:22px;font-weight:900;font-style:italic;text-transform:uppercase;line-height:1.05}
+.hero-card p{margin:0;color:#f4f4f5;font-size:13px;line-height:1.6;max-width:32ch}
+.hero-card button{margin-top:13px;border:0;background:#fff;color:#0a0a0a;border-radius:999px;padding:10px 15px;font-weight:900;font-size:13px}
+.reminder-strip{display:flex;gap:11px;align-items:center;background:#fff;border:1.5px dashed #0a0a0a;border-radius:17px;padding:13px 15px;margin-bottom:14px}
+.reminder-strip .ric{width:40px;height:40px;flex:none;border-radius:13px;background:var(--red-tint);color:var(--red-dark);display:grid;place-items:center;font-weight:900}
+.reminder-strip b{display:block;font-size:13.5px}
+.reminder-strip small{color:var(--muted);font-weight:700;font-size:12px;line-height:1.45;display:block}
+.hero-pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.hero-pick button{text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:19px;padding:15px;color:var(--ink);min-height:132px}
+.hero-pick button .hic{width:42px;height:42px;border-radius:13px;background:#0a0a0a;color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:900;font-style:italic;margin-bottom:11px}
+.hero-pick button:nth-child(even) .hic{background:var(--volt)}
+.hero-pick button b{display:block;font-family:Archivo;font-size:16px;line-height:1.2}
+.hero-pick button small{color:var(--muted);font-weight:700;font-size:12px;line-height:1.45;display:block;margin-top:4px}
+.hero-pick button.on{border-color:#0a0a0a;background:var(--red-tint);box-shadow:5px 5px 0 #0a0a0a}
 </style>
 </head>
 <body>
@@ -814,19 +889,19 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     </div>
     <div class="kicker">B2C mobile app <b>·</b> India first</div>
     <h1>Where<br>champions<br>are <em>made.</em></h1>
-    <p class="lead">This is the app journey — not a website. Download from the store, log in, pick your sport, subscribe to a plan, and your training unlocks. Try the full flow in the phone.</p>
+    <p class="lead">Hidden talent shouldn’t die because there was no time. Short weekday learning at home, real weekend play near home — the athlete gets the game, parents and coaches just check what matters.</p>
     <ol class="steps">
       <li><button data-jump="splash"><span class="n">01</span><span><b>Download &amp; open</b><span>Play Store / App Store → splash screen</span></span></button></li>
-      <li><button data-jump="auth"><span class="n">02</span><span><b>Sign up / log in</b><span>Three logins, three worlds — athlete, parent &amp; coach each land on their own dashboard</span></span></button></li>
+      <li><button data-jump="auth"><span class="n">02</span><span><b>Sign up / log in</b><span>Athlete plays · parent checks pickup, report &amp; events · coach checks today, reports &amp; payout</span></span></button></li>
       <li><button data-jump="sports"><span class="n">03</span><span><b>Choose your sport</b><span>Syllabus, hybrid week, centres near you &amp; scouting pathway</span></span></button></li>
       <li><button data-jump="plans"><span class="n">04</span><span><b>Subscribe to a plan</b><span>Starter ₹499 · Champion ₹1,499 · Family ₹2,499</span></span></button></li>
-      <li><button data-jump="home"><span class="n">05</span><span><b>Train, compete, get scouted</b><span>Athlete chases points · parent tracks progress &amp; safety · coach runs squads &amp; sessions</span></span></button></li>
+      <li><button data-jump="home"><span class="n">05</span><span><b>Train, play local, get seen</b><span>Hero-led motivation for kids · curated area tournaments · no marketing noise inside</span></span></button></li>
     </ol>
     <div class="stores">
       <button class="store" data-store="Google Play"><svg viewBox="0 0 24 24" fill="none"><path d="M4 3.5v17l9.5-8.5L4 3.5Z" fill="#ff1626"/><path d="m13.5 12 3.4-3L5.4 2.6c.5-.4 1.3-.3 2.2.2l9.3 5.3-3.4 3.9Z" fill="#ffffff"/><path d="m13.5 12 3.4 3-9.5 6.4c-.9.5-1.7.6-2.2.2l8.3-9.6Z" fill="#8a8a8f"/><path d="m16.9 9 3 1.7c1 .6 1 1.6 0 2.2l-3 1.7-3.4-2.6L16.9 9Z" fill="#ff5a66"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></button>
       <button class="store" data-store="App Store"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.05 12.54c-.03-2.89 2.36-4.27 2.47-4.34-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.5.96 1.38 2.09 2.93 3.59 2.87 1.44-.06 1.98-.93 3.72-.93s2.23.93 3.75.9c1.55-.02 2.53-1.4 3.49-2.79 1.1-1.61 1.55-3.16 1.58-3.24-.04-.02-3.03-1.16-3.01-4.61ZM14.16 4.06c.8-.96 1.33-2.3 1.19-3.63-1.15.05-2.54.77-3.36 1.73-.74.86-1.38 2.23-1.21 3.55 1.28.1 2.59-.65 3.38-1.65Z"/></svg><span><small>Download on the</small><b>App Store</b></span></button>
     </div>
-    <p class="note">Interactive demo with sample data — no real account, payment or store listing yet. Web version comes later; this is the B2C mobile app first. SoulSync sits inside as “Coming Soon” — yoga, fitness, mindfulness, sleep, focus and confidence for young athletes.</p>
+    <p class="note">Interactive demo with sample data — no real account, payment or store listing yet. Brand campaigns live outside the app; inside, the product does the talking.</p>
   </aside>
 
   <!-- Phone -->
@@ -859,7 +934,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
       <div class="foot">
         <span class="tag">Learn · Play · Compete · Thrive</span>
         <h1 style="margin-top:12px">Your sport.<br>Your coach.<br><em>Your championship.</em></h1>
-        <p>Online theory on weekdays, real ground practice on weekends — with points, badges and tournaments at every step.</p>
+        <p>Hidden talent, brought out. Lack of time shouldn’t kill it — learn at home on weekdays, play for real near home on weekends.</p>
         <div class="row">
           <button class="btn" data-go="auth" data-auth="signup">Get started</button>
           <button class="btn ghost" data-go="auth" data-auth="login">Log in</button>
@@ -885,8 +960,8 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
         <label class="f">I am joining as</label>
         <div id="roleRow" role="group" aria-label="Choose your login type">
           <button type="button" class="chip on" data-role="Athlete"><span class="ric">⚡</span><b>Athlete</b><small>Train · points · matches</small></button>
-          <button type="button" class="chip" data-role="Parent"><span class="ric">♥</span><b>Parent</b><small>Progress · safety · payments</small></button>
-          <button type="button" class="chip" data-role="Coach"><span class="ric">⚑</span><b>Coach</b><small>Squads · sessions · scouting</small></button>
+          <button type="button" class="chip" data-role="Parent"><span class="ric">♥</span><b>Parent</b><small>Check · pickup · report</small></button>
+          <button type="button" class="chip" data-role="Coach"><span class="ric">⚑</span><b>Coach</b><small>Today · reports · payout</small></button>
         </div>
         <div class="role-preview" id="rolePreview"></div>
         <div class="role-hint" id="roleHint" style="display:none"></div>
@@ -904,6 +979,21 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
           <button data-social="Phone OTP">Phone OTP</button>
         </div>
         <p class="muted small" style="text-align:center;margin-top:20px">Demo login — any details work, nothing is stored.</p>
+      </div>
+    </section>
+
+    <!-- HERO ONBOARDING (athlete only) -->
+    <section class="screen" data-screen="hero">
+      <div class="scroll">
+        <div class="appbar"><button class="iconbtn" data-go="auth" aria-label="Back">←</button><span class="tag">Your hero</span></div>
+        <h2 class="disp" style="font-size:32px;line-height:1.05;margin:4px 0 8px;font-weight:900">Which sportsperson<br>motivates <em style="color:var(--volt)">you?</em></h2>
+        <p class="muted" style="margin:0;line-height:1.6">Pick your hero. We’ll train like them — their mindset becomes your reminders, missions and match-day fire. No ads, just your game.</p>
+        <div class="hero-pick" id="heroPick"></div>
+        <label class="f" for="heroCustom">Or write your own hero</label>
+        <input id="heroCustom" type="text" placeholder="e.g. My elder sister, my school captain…">
+        <div style="height:20px"></div>
+        <button class="btn" id="heroContinue">Train like my hero →</button>
+        <p class="muted small" style="text-align:center;margin-top:14px">You can change your hero anytime from Home.</p>
       </div>
     </section>
 
@@ -1048,6 +1138,8 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
             <button class="btn ghost" data-home-action="quiz">Daily quiz +20</button>
           </div>
         </div>
+        <div class="hero-card" id="heroCard"></div>
+        <div class="reminder-strip"><span class="ric">◷</span><span><b id="reminderTitle">Reminder · Friday 6 PM</b><small id="reminderText">Finish match prep, pack your kit, sleep early. Saturday is yours.</small></span></div>
         <div class="next-wrap">
           <div class="card next" style="border:0;box-shadow:none;padding:0">
             <div class="when"><span class="small">SAT</span><b id="nextTime">7 AM</b></div>
@@ -1062,7 +1154,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
         </div>
         <div class="quick" aria-label="Quick actions">
           <button type="button" data-go="train"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg></span>Train</button>
-          <button type="button" data-go="compete"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a2 2 0 0 0 2 4h1M17 6h3a2 2 0 0 1-2 4h-1"/></svg></span>Compete</button>
+          <button type="button" data-go="compete"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a2 2 0 0 0 2 4h1M17 6h3a2 2 0 0 1-2 4h-1"/></svg></span>Events</button>
           <button type="button" data-home-action="coach"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></span>Coach chat</button>
           <button type="button" data-go="soulsync"><span class="qi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21Z"/></svg></span>SoulSync</button>
         </div>
@@ -1082,12 +1174,12 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
           <div id="homeSkills"></div>
           <span class="focus-chip" id="homeFocus">Focus next: Match temperament</span>
         </div>
-        <h3 class="sec">Sunday match day</h3>
+        <h3 class="sec">Your next local event</h3>
         <div class="match-banner">
-          <span class="tag">City League · Sun 9 AM</span>
+          <span class="tag" id="matchTag">Curated near you · Sun 9 AM</span>
           <h3 id="matchTitle">You’re in the starting squad</h3>
           <p id="matchSub">Hotsport Strikers vs Northside at Hotsport Kakkanad. Win and your team tops the U-14 table.</p>
-          <button class="btn small" data-go="compete">See match centre</button>
+          <button class="btn small" data-go="compete">See events near you</button>
         </div>
         <h3 class="sec">Your pathway</h3>
         <div class="card path-mini">
@@ -1106,11 +1198,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
         <h3 class="sec">Leaderboard · <span style="color:var(--muted)" id="lbSport">Cricket U-14</span></h3>
         <div class="lb" id="homeLb"></div>
         <p class="lb-gap" id="lbGap"><b>240 pts behind Vihaan.</b> A tournament win this Sunday (+150) and today’s mission put #1 within reach.</p>
-        <div class="sub-strip">
-          <span class="si">HS</span>
-          <div style="min-width:0"><b id="subStripTitle">Champion plan · Cricket</b><span id="subStripSub">7-day free trial active · ₹1,499/month after trial · cancel anytime</span></div>
-          <button type="button" data-go="profile">Manage</button>
-        </div>
+        <div class="reminder-strip"><span class="ric">▣</span><span><b>Saturday van · pickup from home gate</b><small>Your parent confirms the weekend van 24 hours before. You just be ready with your kit.</small></span></div>
       </div>
     </section>
 
@@ -1155,7 +1243,7 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
     <!-- COMPETE -->
     <section class="screen has-nav" data-screen="compete">
       <div class="scroll">
-        <div class="appbar"><h2>Compete</h2><div class="spacer"></div><button type="button" class="chip" data-switch-open aria-label="Switch sport">⇄ Switch</button><span class="tag orange">Tournament</span></div>
+        <div class="appbar"><h2>Events</h2><div class="spacer"></div><button type="button" class="chip" data-switch-open aria-label="Switch sport">⇄ Switch</button><span class="tag orange">Tournament</span></div>
         <div class="live">
           <span class="small" style="font-weight:900;color:#ffffff"><span class="pulse"></span>LIVE · CITY CUP SEMI-FINAL</span>
           <div class="score">
@@ -1166,6 +1254,9 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
           <p class="muted small" style="text-align:center;margin:8px 0 14px" id="liveClock">68′ · Second half</p>
           <button class="btn small ghost" id="liveBtn" style="margin:0 auto">Simulate next goal</button>
         </div>
+        <h3 class="sec">Curated near you</h3>
+        <div id="curatedEvents"></div>
+        <p class="muted small" style="line-height:1.55;margin:2px 0 6px">Local club culture, grassroots first — area teams, familiar grounds, real match minutes. That’s where hidden talent gets seen.</p>
         <h3 class="sec">Road to the final</h3>
         <div class="match"><span><b class="win">Hotsport Strikers</b> <span class="vs">vs</span> Eastside United</span><b>3–0</b></div>
         <div class="match"><span><b>Northside FC</b> <span class="vs">vs</span> Riverdale Rovers</span><b>2–1</b></div>
@@ -1330,7 +1421,9 @@ details.faq p{color:var(--muted);font-size:13.5px;line-height:1.55;margin:9px 0 
 </div>
 
 <script>
-var state={name:'Aarav Menon',email:'aarav@example.com',role:'Athlete',sport:'football',plan:'champion',billing:'monthly',points:1240,quizDone:false,slot:'7:00 AM',scoreA:2,scoreB:1,minute:68,notify:false,subscribed:false,city:'Kochi',centreIdx:0,subs:{},activeSport:null};
+var state={name:'Aarav Menon',email:'aarav@example.com',role:'Athlete',sport:'football',plan:'champion',billing:'monthly',points:1240,quizDone:false,slot:'7:00 AM',scoreA:2,scoreB:1,minute:68,notify:false,subscribed:false,city:'Kochi',centreIdx:0,subs:{},activeSport:null,hero:'Sunil Chhetri',heroTrait:'Captain’s discipline — first to training, last to leave',vanConfirmed:false,upgradeSeen:true,eventRsvp:false};
+var HEROES=[['Sunil Chhetri','Captain’s discipline — first to training, last to leave'],['PV Sindhu','Relentless rallies — one more point, always'],['MS Dhoni','Calm under pressure — finish the job'],['Mary Kom','Grit over size — heart wins rounds'],['Neeraj Chopra','Golden focus — one throw, full belief'],['My own hero','Someone close who shows me how it’s done']];
+function curatedEvent(){var id=state.sport;if(id==='football')return{tag:'Kakkanad Futsal Cup · U-14',title:'Area futsal, local club fire',sub:'8 neighbourhood teams at '+centre().name+' · Sun 9 AM · small-sided, big minutes for every player',when:'SUN',day:'9 AM'};if(id==='cricket')return{tag:'Kochi Gully-to-Ground T10 · U-14',title:'Street talent, real wickets',sub:'Area teams at '+centre().name+' · Sun 9 AM · every player bats and bowls',when:'SUN',day:'9 AM'};return{tag:centre().area+' Local Club Meet · U-14',title:'Your area. Your stage.',sub:'Grassroots teams near home at '+centre().name+' · Sun 9 AM · real match minutes',when:'SUN',day:'9 AM'}}
 var SPORTS=[
  {id:'football',name:'Football',cat:'Ball',color:'#ff1626',dark:'#0a0a0a',ink:'#ffffff',ages:'Age 6–18',blurb:'Dribbling, passing, tactics & match play',desc:'Master the beautiful game — ball mastery online, real match practice on the turf every weekend.',coach:'Coach Rohan · AFC C Licence',focus:['Ball mastery & first touch','Passing, movement & team tactics','Finishing & 1v1 attacking','Match fitness & recovery']},
  {id:'cricket',name:'Cricket',cat:'Ball',color:'#0a0a0a',dark:'#ff1626',ink:'#ffffff',ages:'Age 7–18',blurb:'Batting, bowling, fielding & match sense',desc:'From grip and stance to death-over thinking — structured cricket coaching with weekend nets and matches.',coach:'Coach Imran · BCCI Level 2',focus:['Batting technique & shot selection','Bowling action & variations','Fielding, catching & throwing','Match awareness & temperament']},
@@ -1476,14 +1569,14 @@ var TIER_DETAIL={
  family:{best:'Best for siblings — up to 3 kids, mix sports',rows:[['At-home learning','Mon–Fri self-paced + Wed live, per child'],['Ground practice','2 sessions / week, per child'],['Coach feedback','Personal weekly, per child'],['Matches','Priority tournament entry'],['Progress report','One family report, all kids'],['Pathway','Scout-ready profile for every child']]}
 };
 var ROLE_HINTS={
- Athlete:'<b>Athlete view:</b> your training, points, streak, matches and leaderboard — built to keep you hungry.',
- Parent:'<b>Parent view:</b> your child’s progress, attendance, coach notes, payments and safety — everything, without chasing anyone.',
- Coach:'<b>Coach view:</b> your squads, today’s sessions, attendance, session plans and athlete progress — your coaching command centre.'
+ Athlete:'<b>Athlete view:</b> hero, missions, points, local events — motivating and gamified, no marketing.',
+ Parent:'<b>Parent view:</b> just check — pickup, coach report, next event. Three tabs, nothing duplicated from your child’s panel.',
+ Coach:'<b>Coach view:</b> just check — today, holistic reports, payout. Three tabs, no student panel copied over.'
 };
 var ROLE_PREVIEW={
- Athlete:{t:'⚡ You land on your Champion dashboard',p:'Today’s mission, points & streak, Saturday ground practice, coach note, badges and the leaderboard — built to keep you hungry.',tags:['Today’s mission','Points & streak','Matches','Leaderboard']},
- Parent:{t:'♥ You land on your Parent overview',p:'Aarav’s progress, attendance & safety check-ins, coach notes, match invites and payments — everything about your child, without chasing anyone.',tags:['Child progress','Safety alerts','Coach notes','Payments & reports']},
- Coach:{t:'⚑ You land on your Coach command centre',p:'Today’s sessions, squads, attendance, athletes who need attention, parent messages, scouting and earnings — your whole coaching day in one place.',tags:['Today’s sessions','Squads','Attendance','Scouting & earnings']}
+ Athlete:{t:'⚡ You land on your Champion dashboard',p:'Pick the sportsperson who motivates you, then missions, points, reminders and local events keep you hungry. No marketing to kids.',tags:['Your hero','Missions','Local events','Leaderboard']},
+ Parent:{t:'♥ You land on a quick parent check-in',p:'Cab pickup, coach report, special movements, next event and Aarav’s own blog note. Check it in a minute — no student screens duplicated.',tags:['Cab pickup','Coach report','Next event','3 tabs only']},
+ Coach:{t:'⚑ You land on your coach check-in',p:'Today at a glance, holistic squad reports and your payout. Personal, calm, three tabs — not the student panel in coach colours.',tags:['Today','Reports','Payout','3 tabs only']}
 };
 var ROLE_DEFAULTS={
  Athlete:{name:'Aarav Menon',email:'aarav@example.com'},
@@ -1499,15 +1592,15 @@ function updateAuthCopy(){
     ?(r==='Parent'?'Create your parent account':r==='Coach'?'Join as a Hotsport coach':'Create your account')
     :(r==='Parent'?'Welcome back, parent':r==='Coach'?'Welcome back, Coach':'Welcome back');
   $('#authSub').textContent=authMode==='signup'
-    ?(r==='Parent'?'Follow your child’s training, safety, coach feedback and payments from one calm dashboard.'
-      :r==='Coach'?'Run your squads, sessions, attendance and scouting from your coaching command centre.'
+    ?(r==='Parent'?'Check pickup, coach report and the next event — three calm tabs, nothing extra.'
+      :r==='Coach'?'Check today, your squad reports and payout — three calm tabs.'
       :'One account for training, tournaments and your Champion Plan progress.')
-    :(r==='Parent'?'Aarav’s progress, next session and payments are right where you left them.'
-      :r==='Coach'?'Your squads, today’s sessions and parent messages are waiting.'
+    :(r==='Parent'?'Aarav’s pickup, report and next event are right where you left them.'
+      :r==='Coach'?'Today, reports and payout are waiting.'
       :'Your active subscriptions, training and progress are right where you left them.');
   $('#authBtn').textContent=authMode==='signup'
-    ?(r==='Parent'?'Create parent account →':r==='Coach'?'Enter coach dashboard →':'Create account & continue')
-    :(r==='Parent'?'Open parent overview →':r==='Coach'?'Open coach dashboard →':'Log in & continue');
+    ?(r==='Parent'?'Create parent account →':r==='Coach'?'Enter coach check-in →':'Create account & continue')
+    :(r==='Parent'?'Open parent check-in →':r==='Coach'?'Open coach check-in →':'Log in & continue');
 }
 function $(s,r){return (r||document).querySelector(s)}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
@@ -1590,6 +1683,10 @@ document.addEventListener('click',function(e){
   var cityBtn=e.target.closest('[data-city]'); if(cityBtn){state.city=cityBtn.dataset.city;state.centreIdx=0;refreshCentres();toast(sport().name+' centres in '+state.city+' — nearest pre-selected for you')}
   var centreBtn=e.target.closest('[data-centre]'); if(centreBtn){state.centreIdx=+centreBtn.dataset.centre;refreshCentres();toast('Home centre set: '+centreLabel()+' · Sat '+centre().batch)}
   var att=e.target.closest('[data-att]'); if(att){var absent=att.classList.toggle('absent');att.textContent=absent?'Absent':'Present'}
+  var vc=e.target.closest('[data-van-confirm]'); if(vc){state.vanConfirmed=!state.vanConfirmed;syncRole();toast(state.vanConfirmed?'Weekend van confirmed — pickup Sat 6:20 AM from home gate':'Van confirmation removed — confirm again before Fri 7 AM');return}
+  var up=e.target.closest('[data-upgrade]'); if(up){if(up.dataset.upgrade==='view'){show('plans');toast('Individual sessions added to plan options — Aarav’s progress triggered this')}else{state.upgradeSeen=false;syncRole();toast('Noted — we’ll only suggest again if progress keeps climbing')}return}
+  var ev=e.target.closest('[data-event-rsvp]'); if(ev){state.eventRsvp=!state.eventRsvp;syncRole();syncApp();toast(state.eventRsvp?'RSVP done — see you at the local event':'RSVP removed');return}
+  var hc=e.target.closest('[data-hero-change]'); if(hc){renderHeroPick();show('hero');return}
   var ra=e.target.closest('[data-role-action]'); if(ra){toast(ra.dataset.roleAction)}
   var sw=e.target.closest('[data-switch-role]'); if(sw){closeProfile();switchRole(sw.dataset.switchRole)}
   var act=e.target.closest('[data-activate-sport]'); if(act){closeSwitch();activateSport(act.dataset.activateSport)}
@@ -1630,6 +1727,18 @@ function seedReturningSubs(){
   };
   state.activeSport='cricket'; state.subscribed=true;
 }
+function renderHeroPick(){
+  var box=$('#heroPick'); if(!box)return;
+  box.innerHTML=HEROES.map(function(h){return '<button type="button" class="'+(state.hero===h[0]?'on':'')+'" data-hero="'+h[0]+'" data-trait="'+h[1]+'"><span class="hic">'+h[0].split(' ').map(function(w){return w[0]}).join('').slice(0,2)+'</span><b>'+h[0]+'</b><small>'+h[1]+'</small></button>'}).join('');
+  $$('#heroPick button').forEach(function(b){b.addEventListener('click',function(){state.hero=b.dataset.hero;state.heroTrait=b.dataset.trait;$('#heroCustom').value='';renderHeroPick()})});
+}
+$('#heroContinue').addEventListener('click',function(){
+  var custom=($('#heroCustom').value||'').trim();
+  if(custom){state.hero=custom;state.heroTrait='Your own hero — train the way they inspire you'}
+  syncApp();
+  if(state.subscribed&&subIds().length){show('home');toast(state.hero+' mode on — reminders will sound like your hero')}
+  else{show('sports');toast('Hero locked: '+state.hero+' — now pick your sport')}
+});
 function enterSports(){
   var n=($('#inName').value||'').trim(); if(n) state.name=n;
   var em=($('#inEmail').value||'').trim(); if(em) state.email=em;
@@ -1653,7 +1762,7 @@ function enterSports(){
   $('#homeName').textContent=state.name; $('#profName').textContent=state.name;
   if(state.role==='Coach'&&!subIds().length){state.sport='cricket';state.city='Kochi';state.centreIdx=0;selectSport('cricket')}
   syncApp();
-  if(state.role==='Coach'){show('home');toast('Welcome, Coach Imran — today’s sessions & squads are ready')}
+  if(state.role==='Coach'){show('home');toast('Welcome, Coach — today, reports & payout, ready to check')}
   else if(state.role==='Parent'){
     /* Parent login NEVER lands on the athlete sport-picker: returning
        parents go straight to Aarav's overview, new parents to their
@@ -1661,13 +1770,14 @@ function enterSports(){
     show('home');
     toast(returning&&subIds().length
       ?'Welcome back, '+first+' — Aarav’s '+subIds().map(function(id){return subSport(id).name}).join(' + ')+' overview is ready'
-      :'Welcome, '+first+' — let’s set Aarav up from your parent dashboard');
+      :'Welcome, '+first+' — set Aarav up, then just check in');
   }
   else if(returning&&subIds().length){
     show('sports');
     toast('Welcome back — '+subIds().map(function(id){return subSport(id).name}).join(' + ')
       +' subscription'+(subIds().length>1?'s':'')+' active');
   }
+  else if(authMode==='signup'){renderHeroPick();show('hero');toast('One question first, champion')}
   else{show('sports');toast('Logged in as Athlete — pick your sport')}
 }
 $('#authBtn').addEventListener('click',enterSports);
@@ -2021,9 +2131,15 @@ function syncApp(){
   $('#homeSkills').innerHTML=skillBars(x);
   var weakest=x.metrics.slice().sort(function(a,b){return a[1]-b[1]})[0];
   $('#homeFocus').textContent='Focus next: '+weakest[0]+' · '+weakest[1]+'% — your coach has a drill for this on Saturday';
-  $('#matchSub').textContent='Hotsport Strikers vs Northside at '+centre().name+', '+state.city+'. Win and your team tops the U-14 table.';
-  $('#subStripTitle').textContent=p.name+' plan · '+s.name;
-  $('#subStripSub').textContent=(state.subscribed?'7-day free trial active':'7-day free trial included')+' · '+inr(price(p))+'/'+(state.billing==='monthly'?'month':'quarter')+' after trial · cancel anytime';
+  var ev=curatedEvent();
+  $('#matchTag').textContent=ev.tag;
+  $('#matchTitle').textContent=ev.title;
+  $('#matchSub').textContent=ev.sub+'.';
+  var hb=$('#heroCard');
+  if(hb)hb.innerHTML='<span class="tag">Train like '+state.hero+'</span><h3>'+state.heroTrait.split('—')[0].trim()+'</h3><p>'+state.heroTrait+'. Finish today’s mission and Saturday’s local event gets your best version.</p><button type="button" data-hero-change>Change my hero</button>';
+  var ce=$('#curatedEvents');
+  if(ce)ce.innerHTML='<button type="button" class="event-row" data-event-rsvp><span class="edate">'+ev.when+'<b>'+ev.day+'</b></span><span><b class="title">'+ev.tag+'</b><small>'+ev.sub+'</small></span><span class="go">'+(state.eventRsvp?'Going ✓':'RSVP →')+'</span></button>'
+    +'<button type="button" class="event-row" data-role-action="Next area meet opens for RSVP next week (demo)"><span class="edate">NEXT<b>SUN</b></span><span><b class="title">'+centre().area+' Grassroots League</b><small>Local club teams, familiar faces, scouts watching quietly from the side.</small></span><span class="go">Soon</span></button>';
   $('#trainTag').textContent=s.name;
   $('#lbSport').textContent=s.name+' U-14';
   $('#bookTitle').textContent='Saturday · '+centreLabel()+' · '+centre().batch+' batch';
@@ -2050,9 +2166,9 @@ function updatePoints(){
 }
 $('#bellBtn').addEventListener('click',function(){
   toast(state.role==='Parent'
-    ?'2 parent updates: Aarav checked in safely last Saturday · Sunday match squad announced'
+    ?'Parent check: confirm Saturday van by Fri 7 AM · Sunday local event squad announced'
     :state.role==='Coach'
-    ?'3 coach updates: 2 parent messages · Kabir missed 2 lessons · scout visiting Sunday'
+    ?'Coach check: 14 van arrivals Saturday · Aarav progress trigger · payout on the 1st'
     :'2 updates: Saturday '+centre().batch+' at '+centre().name+' confirmed · Sunday squad announced');
 });
 $('#comingBtn').addEventListener('click',function(){
@@ -2197,8 +2313,8 @@ function openProfile(){
     statB[1].textContent='6 / week';statS[1].textContent='Sessions';
     statB[2].innerHTML='4.9<i>★</i>';statS[2].textContent='Parent rating';
   }else if(state.role==='Parent'){
-    statB[0].innerHTML=state.points.toLocaleString('en-IN')+'<i> pts</i>';statS[0].textContent='Child’s points';
-    statB[1].textContent='92%';statS[1].textContent='Attendance';
+    statB[0].textContent='92%';statS[0].textContent='Attendance';
+    statB[1].textContent=state.vanConfirmed?'Van ✓':'Van ?';statS[1].textContent='Sat pickup';
     statB[2].textContent='Level 2';statS[2].textContent='Pathway stage';
   }else{
     statB[0].innerHTML=state.points.toLocaleString('en-IN')+'<i> pts</i>';statS[0].textContent='Champion Plan';
@@ -2223,9 +2339,17 @@ $$('[data-profile-action]').forEach(function(b){b.addEventListener('click',funct
 
 /* ===== Role POV: athlete / parent / coach dashboards ===== */
 var NAV_LABELS={
- Athlete:['Home','Sports','Train','Compete','SoulSync','Profile'],
- Parent:['Overview','Sports','Progress','Matches','SoulSync','Account'],
- Coach:['Dashboard','Sports','Sessions','Squad','Wellbeing','Profile']
+ Athlete:['Home','Sports','Train','Events','SoulSync','Profile'],
+ Parent:['Check-in','Sports','Report','Events','SoulSync','Account'],
+ Coach:['Today','Sports','Reports','Events','SoulSync','Payout']
+};
+/* Parent/coach get FEWER screens than the student: 3 check-only tabs.
+   Sports/report detail stay reachable from inside, never as extra tabs
+   duplicating the athlete panel. */
+var NAV_VISIBLE={
+ Athlete:['home','sports','train','compete','soulsync','profile'],
+ Parent:['home','compete','profile'],
+ Coach:['home','train','profile']
 };
 function roleBanner(icon,title,sub){
   return '<div class="role-banner"><span class="ric">'+icon+'</span><span><b>'+title+'</b><span>'+sub+'</span></span></div>';
@@ -2233,171 +2357,138 @@ function roleBanner(icon,title,sub){
 function skillBars(x){
   return x.metrics.map(function(m){return '<div class="skillbar"><div class="row"><span>'+m[0]+'</span><span class="volt">'+m[1]+'%</span></div><div class="track"><i style="width:'+m[1]+'%"></i></div></div>'}).join('');
 }
+function vanCardHTML(){
+  var s=sport();
+  return '<div class="van-card"><span class="tag">Weekend van · Upcoming</span>'
+  +'<h3 class="disp" style="margin:10px 0 4px;font-size:19px;font-weight:900">Saturday cab pickup &amp; drop</h3>'
+  +'<p class="muted small" style="margin:0;line-height:1.55">Confirm <b style="color:var(--ink)">24 hours before</b> — by Friday 7:00 AM. No confirmation, no van seat held.</p>'
+  +'<div class="van-route">'
+  +'<div class="van-stop"><span class="vic">⌂</span><span><b>Pickup · Sat 6:20 AM · Home gate</b><small>Van HS-VAN-07 · Driver Rajesh · OTP shared Saturday morning</small></span></div>'
+  +'<div class="van-stop"><span class="vic">●</span><span><b>'+centre().name+' · '+s.name+' practice '+centre().batch+'</b><small>Check-in alert to you on arrival · kit: '+EXTRA[s.id].kit.toLowerCase()+'</small></span></div>'
+  +'<div class="van-stop"><span class="vic">⌂</span><span><b>Drop back · Sat 8:45 AM · Home gate</b><small>Only to Priya Menon or your approved pickup list</small></span></div></div>'
+  +'<div class="van-meta"><span>'+(state.vanConfirmed?'✓ Seat confirmed':'Seat not confirmed yet')+'</span><span>Confirm by Fri 7 AM</span><span>Upcoming feature</span></div>'
+  +'<button type="button" class="btn'+(state.vanConfirmed?' ghost':'')+'" data-van-confirm>'+(state.vanConfirmed?'✓ Van confirmed — tap to undo':'Confirm Saturday van')+'</button></div>';
+}
 function parentSetupHTML(){
-  return '<div class="role-hero parent"><span class="tag">♥ Parent dashboard</span>'
-  +'<h3>Let’s set <em>Aarav</em> up.</h3>'
-  +'<p>Welcome to your parent overview. Pick Aarav’s sport and weekend centre — then this screen becomes his progress, safety, coach notes and payments, all in one calm place.</p>'
+  return '<div class="check-head parent"><span class="tag">♥ Parent check-in</span>'
+  +'<h3>Set Aarav up.<br>Then just <em>check.</em></h3>'
+  +'<p>Pick his sport and weekend centre once. After that this panel stays to three tabs: pickup, coach report and next event.</p>'
   +'<div class="child-row"><div class="avatar">A</div><div style="min-width:0"><b>Aarav Menon · U-14</b><small>No sport yet · Kochi · free assessment in week one</small></div><span class="tag" style="margin-left:auto">New</span></div>'
-  +'<div class="setup-steps">'
-  +'<div class="setup-step"><span class="no">1</span><span><b>Choose Aarav’s sport</b><small>Syllabus, hybrid week & scouting pathway for every sport</small></span></div>'
-  +'<div class="setup-step"><span class="no">2</span><span><b>Pick a weekend centre near home</b><small>Sat practice + Sun matches · check-in alerts sent to you</small></span></div>'
-  +'<div class="setup-step"><span class="no">3</span><span><b>Start the 7-day free trial</b><small>Plans from ₹499/month · pause during exams · cancel anytime</small></span></div>'
-  +'</div><div style="height:14px"></div><button class="btn" data-go="sports">Choose Aarav’s sport →</button></div>'
-  +'<h3 class="sec">Popular first sports</h3><div class="alert-list">'
-  +'<button type="button" class="alert-row" data-pick-sport="cricket"><span class="aic">★</span><span><b>Cricket · Coach Imran</b><small>Batting, bowling & match sense · Kakkanad centre 2.7 km</small></span><span class="go">View →</span></button>'
-  +'<button type="button" class="alert-row" data-pick-sport="football"><span class="aic">⚡</span><span><b>Football · Coach Rohan</b><small>Ball mastery & match play · Kakkanad centre 2.4 km</small></span><span class="go">View →</span></button></div>'
-  +'<h3 class="sec">What you’ll see here as a parent</h3><div class="trust-grid">'
-  +'<div><span class="tic">▤</span><b>Progress, clearly</b><span>Skill graphs, level & monthly report — no chasing the coach.</span></div>'
-  +'<div><span class="tic">✓</span><b>Safety check-ins</b><span>Alert when Aarav reaches and leaves every ground session.</span></div>'
-  +'<div><span class="tic">♥</span><b>Coach notes</b><span>Weekly feedback and a direct line to his verified coach.</span></div>'
-  +'<div><span class="tic">▣</span><b>Payments in control</b><span>Plan, invoices, pause for exams — managed by you.</span></div></div>'
-  +'<div class="safety-card" style="margin-top:14px"><span class="tag">Verified & safe</span><h3 class="disp" style="margin:10px 0 5px;font-size:17px">Coaches you can trust</h3><p class="muted small" style="margin:0;line-height:1.55">Every Hotsport coach is background-checked and first-aid certified. You control pickup contacts, and attendance alerts come straight to this dashboard.</p></div>'
-  +'<div class="card subcard"><span class="tag">SoulSync · Coming soon</span><h3 class="disp" style="margin:11px 0 5px;font-size:18px">Sex education, guided right — plus yoga, gym & mindfulness</h3><p class="muted small" style="margin:0 0 14px;line-height:1.55">Age-appropriate, expert-led and parent-approved, with you kept in the loop at every step.</p><button class="btn small" data-go="soulsync">See what’s coming</button></div>';
+  +'<div style="height:14px"></div><button class="btn" data-go="sports">Choose Aarav’s sport →</button></div>'
+  +'<div class="check-card"><span class="tag">What you’ll check here</span><h3>Pickup · Report · Next event</h3><p>Clinical and personal, in one minute. Your child’s missions, points and leaderboard stay on his panel — not duplicated here.</p></div>';
 }
 function parentHomeHTML(){
-  var s=sport(),x=EXTRA[s.id],coach=s.coach.split('·')[0].trim();
+  var s=sport(),x=EXTRA[s.id],coach=s.coach.split('·')[0].trim(),ev=curatedEvent();
   if(!subIds().length)return parentSetupHTML();
-  return '<div class="role-hero parent"><span class="tag">♥ Parent overview · '+s.name+'</span>'
-  +'<h3>Aarav is <em>thriving.</em></h3>'
-  +'<p>Level 2 Skill Builder with '+coach+' at '+centreLabel()+'. Here is everything that needs you — and everything that doesn’t.</p>'
-  +'<div class="child-row"><div class="avatar">A</div><div style="min-width:0"><b>Aarav Menon · U-14</b><small>'+s.name+' · '+plan().name+' plan · '+coach+'</small></div><span class="tag" style="margin-left:auto">On track ✓</span></div>'
-  +'<div class="role-stats"><div><b>92<i>%</i></b><span>Attendance</span></div><div><b>'+state.points.toLocaleString('en-IN')+'</b><span>Champion pts</span></div><div><b>9 days</b><span>Streak</span></div></div></div>'
-  +'<h3 class="sec" style="margin-top:4px">Needs your attention</h3><div class="alert-list">'
-  +'<button type="button" class="alert-row" data-role-action="Pickup confirmed for Saturday — Priya Menon (demo)"><span class="aic">✓</span><span><b>Saturday pickup — confirm who’s collecting Aarav</b><small>After Saturday practice · '+centre().name+' · check-in alert on arrival</small></span><span class="go">Confirm →</span></button>'
-  +'<button type="button" class="alert-row" data-role-action="Gentle nudge sent to Aarav for Friday match prep (demo)"><span class="aic">▶</span><span><b>Friday match-prep lesson pending</b><small>12 min at home · due before Saturday practice</small></span><span class="go">Nudge →</span></button>'
-  +'<button type="button" class="alert-row" data-go="compete"><span class="aic">♛</span><span><b>Sunday match — Aarav is in the starting squad</b><small>City League · Sun 9 AM · '+centre().name+'</small></span><span class="go">RSVP →</span></button></div>'
-  +'<div class="quick" aria-label="Parent quick actions">'
-  +'<button type="button" data-role-action="Message '+coach+' — parent chat opens in the live app (demo)"><span class="qi">♥</span>Coach chat</button>'
-  +'<button type="button" data-go="train"><span class="qi">▤</span>Progress</button>'
-  +'<button type="button" data-go="compete"><span class="qi">♛</span>Matches</button>'
-  +'<button type="button" data-go="soulsync"><span class="qi">✦</span>SoulSync</button></div>'
-  +'<h3 class="sec">Aarav’s week at a glance</h3><div class="card">'
-  +'<div class="weekstrip" style="margin:0 0 12px"><div class="done">MON<b>✓</b></div><div class="done">TUE<b>✓</b></div><div class="done">WED<b>✓</b></div><div class="today">THU<b>▶</b></div><div>FRI<b>?</b></div><div class="ground">SAT<b>●</b></div><div class="ground">SUN<b>★</b></div></div>'
-  +'<p class="muted small" style="margin:0;line-height:1.55"><b style="color:var(--ink)">Mon–Fri at home</b> — self-paced lessons, 10–30 min/day, Wed live with '+coach+'. <b style="color:var(--ink)">Sat–Sun offline</b> — practice & match at '+centreLabel()+'.</p></div>'
-  +'<h3 class="sec">Progress snapshot</h3><div class="card" style="margin-bottom:14px"><div style="display:flex;align-items:center;gap:10px"><b class="disp">'+x.modules[1][0]+'</b><span class="tag" style="margin-left:auto">Module 64%</span></div>'
+  var upgrade=state.upgradeSeen
+    ?'<div class="trigger-card"><span class="tag">Progress trigger · Coach recommendation</span>'
+    +'<h3>Aarav is progressing well — add individual sessions?</h3>'
+    +'<p>'+coach+' flagged this from Aarav’s last three weekends, not from a sales list. Two 1-to-1 sessions a month would sharpen his '+x.metrics[3][0].toLowerCase()+' before the local event.</p>'
+    +'<div class="trigger-evidence"><span>Attendance 92%</span><span>'+x.metrics[0][0]+' '+x.metrics[0][1]+'%</span><span>3 strong weekends</span></div>'
+    +'<div class="trigger-actions"><button type="button" class="btn" data-upgrade="view">See individual sessions</button><button type="button" class="btn ghost" data-upgrade="later">Not now</button></div></div>'
+    :'';
+  return '<div class="check-head parent"><span class="tag">♥ Parent check-in · '+s.name+'</span>'
+  +'<h3>Aarav, at a <em>glance.</em></h3>'
+  +'<p>'+coach+' · '+centreLabel()+' · Level 2 Skill Builder. Scope, classes and what needs you — nothing from his student panel repeated here.</p>'
+  +'<div class="scope-grid"><div><b>92%</b><span>Attendance</span></div><div><b>Sat '+centre().batch+'</b><span>Next class</span></div><div><b>'+x.modules[1][0]+'</b><span>Current scope</span></div><div><b>Level 2 / 4</b><span>Pathway</span></div></div></div>'
+  +vanCardHTML()
+  +'<div class="check-card"><span class="tag">Coach report · '+coach+'</span><h3>“Strong month. Now sharpen the finish.”</h3>'
+  +'<p>Aarav’s '+x.metrics[0][0].toLowerCase()+' is ahead of his age group. Special movement to practise at home this week: <b style="color:var(--ink)">'+s.focus[1]+'</b> — 10 minutes, no equipment, before Friday.</p>'
   +skillBars(x)
-  +'<div class="note-card" style="margin-top:14px"><span class="tag">Coach note · '+coach+'</span><p class="small" style="margin:10px 0 0;line-height:1.6">“Aarav’s '+x.metrics[0][0].toLowerCase()+' has improved a lot this month. Next focus: '+x.metrics[3][0].toLowerCase()+' before the City League knockouts.”</p></div>'
-  +'<div style="display:flex;gap:10px;margin-top:14px"><button class="btn small" data-role-action="Monthly progress report sent to your email (demo)" style="flex:1">Download report</button><button class="btn small ghost" data-go="train" style="flex:1">Full progress</button></div></div>'
-  +'<div class="safety-card"><span class="tag">Safety & next session</span>'
-  +'<div class="next" style="margin-top:13px"><div class="when"><span class="small">SAT</span><b>'+centre().batch.replace(':00','')+'</b></div><div style="min-width:0"><b>'+s.name+' ground practice</b><div class="muted small">'+centreLabel()+' · '+coach+' · bring '+x.kit.toLowerCase()+'</div></div></div>'
-  +'<p class="muted small" style="margin:12px 0 0;line-height:1.55">You’ll get a check-in alert when Aarav arrives and when he’s picked up. Pickup contact: <b style="color:var(--ink)">Priya Menon</b>.</p>'
-  +'<div class="next-actions"><button type="button" data-role-action="Directions to '+centreLabel()+' open in the live app (demo)">Directions</button><button type="button" data-role-action="Leave request sent to '+coach+' (demo)">Request leave</button><button type="button" data-role-action="Pickup & safety contacts (demo)">Pickup list</button></div></div>'
-  +'<div class="pay-card"><span class="tag">Plan & payments</span>'
-  +'<div class="sumrow" style="margin-top:10px"><span>Aarav’s '+s.name+' · '+plan().name+' plan</span><b>'+inr(price(plan()))+'/'+(state.billing==='monthly'?'month':'quarter')+'</b></div>'
-  +'<div class="sumrow"><span>7-day free trial</span><b>Active</b></div>'
-  +'<div class="sumrow" style="border:0"><span>Next renewal</span><b>After trial · auto-renew</b></div>'
-  +'<div style="display:flex;gap:10px;margin-top:8px"><button class="btn small" data-go="plans" style="flex:1">Manage plan</button><button class="btn small ghost" data-role-action="Billing & invoices (demo)" style="flex:1">Invoices</button></div>'
-  +'<p class="muted small" style="margin:11px 0 0">Pause during exams or travel · cancel anytime · Family plan covers up to 3 kids.</p></div>'
-  +'<h3 class="sec">Pathway status</h3><div class="card"><b class="disp">Level 2 of 4 · Skill Builder</b><div class="roadbar"><i></i><i></i><i style="background:#e4e4e7"></i><i style="background:#e4e4e7"></i></div><div class="roadlabels"><span>Foundation ✓</span><span>Skill Builder</span><span>Match Ready</span><span>Elite</span></div><p class="muted small" style="margin:11px 0 0;line-height:1.55">Next milestone: Skill Builder certificate + first tournament entry. At Level 3, Aarav’s verified stats and highlight reel become a scout-ready profile for trial nominations.</p></div>'
-  +'<div class="card subcard" style="margin-top:14px"><span class="tag">SoulSync · Coming soon</span><h3 class="disp" style="margin:11px 0 5px;font-size:18px">Sex education, guided right — for Aarav’s age</h3><p class="muted small" style="margin:0 0 14px;line-height:1.55">Plus yoga, gym & fitness, mindfulness, sleep and focus. Expert-led, age-appropriate, with you kept in the loop.</p><button class="btn small" data-go="soulsync">See SoulSync</button></div>';
+  +'<div style="height:12px"></div><button type="button" class="btn small ghost" data-go="train">Full coach report</button></div>'
+  +upgrade
+  +'<h3 class="sec" style="margin-top:4px">Next event</h3>'
+  +'<button type="button" class="event-row" data-event-rsvp><span class="edate">'+ev.when+'<b>'+ev.day+'</b></span><span><b class="title">'+ev.tag+'</b><small>'+ev.sub+' · Aarav is in the squad</small></span><span class="go">'+(state.eventRsvp?'Going ✓':'RSVP →')+'</span></button>'
+  +'<div class="blog-note"><span class="tag">From Aarav’s blog</span><p>“Saturday I finally did it without looking down. Coach said that’s how matches change. Sunday, I want one goal for our area team.”</p><p class="muted small" style="margin-top:8px">— Aarav’s match diary, this week</p></div>'
+  +'<div class="check-card"><div class="report-line"><span>Plan</span><b>'+plan().name+' · '+inr(price(plan()))+'/'+(state.billing==='monthly'?'month':'quarter')+'</b></div>'
+  +'<div class="report-line"><span>Classes</span><b>Mon–Fri home · Sat–Sun centre</b></div>'
+  +'<div class="report-line"><span>Pickup contact</span><b>Priya Menon</b></div>'
+  +'<div style="height:10px"></div><button type="button" class="btn small ghost" data-go="profile">Account &amp; billing</button></div>';
 }
 function coachHomeHTML(){
-  var s=sport(),x=EXTRA[s.id];
-  return '<div class="role-hero coach"><span class="tag">⚑ Coach command centre</span>'
-  +'<h3>Your squads.<br><em>Your day.</em></h3>'
-  +'<p>'+s.name+' U-14 & Football U-12 at '+centreLabel()+' — sessions, attendance, parent messages and scouting, run from here.</p>'
-  +'<div class="role-stats"><div><b>48</b><span>Athletes</span></div><div><b>6</b><span>Sessions / wk</span></div><div><b>4.9<i>★</i></b><span>Parent rating</span></div></div>'
-  +'<div style="height:14px"></div><button class="btn" data-role-action="Live class studio opens in the live app (demo)">▶ Start today’s live class · 6 PM</button></div>'
-  +'<h3 class="sec" style="margin-top:4px">Today & this weekend</h3><div class="card" style="margin-bottom:14px"><div class="timeline">'
-  +'<div class="tl-row live-row"><span class="when">TODAY<b>6 PM</b></span><span class="tl-body"><b>U-14 live class · '+x.modules[1][0]+'</b><small>Online · 18 athletes enrolled · doubts & corrections</small></span><button class="att-btn" data-role-action="Live class studio opens in the live app (demo)">Start</button></div>'
-  +'<div class="tl-row"><span class="when">SAT<b>'+centre().batch.replace(':00','')+'</b></span><span class="tl-body"><b>U-14 ground practice · '+centre().name+'</b><small>90-min session plan ready · attendance list loaded</small></span><button class="att-btn absent" data-go="train">Plan</button></div>'
-  +'<div class="tl-row"><span class="when">SUN<b>9 AM</b></span><span class="tl-body"><b>City League · Hotsport Strikers vs Northside</b><small>Squad of 14 confirmed · 2 trial scouts attending</small></span><button class="att-btn absent" data-go="compete">Squad</button></div>'
-  +'</div></div>'
-  +'<h3 class="sec">Needs your attention</h3><div class="roster">'
-  +'<div class="rrow"><span class="mini">A</span><span><b>Aarav Menon · U-14</b><small>Ready for Level 3 assessment</small></span><button class="att-btn" data-role-action="Assessment scheduled for Aarav (demo)">Assess</button></div>'
-  +'<div class="rrow"><span class="mini">K</span><span><b>Kabir Shah · U-12</b><small>Missed 2 online lessons this week</small></span><button class="att-btn absent" data-role-action="Parent message sent (demo)">Message</button></div>'
-  +'<div class="rrow"><span class="mini">S</span><span><b>Sana Farooq · U-14</b><small>Highlight reel ready for scout profile</small></span><button class="att-btn" data-role-action="Sana nominated for district trials (demo)">Nominate</button></div></div>'
-  +'<h3 class="sec">Squad health · '+s.name+' U-14</h3><div class="card" style="margin-bottom:14px">'
-  +'<div class="kpi-grid" style="margin:0 0 4px"><div class="kpi"><b>91<i>%</i></b><span>Attendance</span></div><div class="kpi"><b>78<i>%</i></b><span>Lessons done</span></div><div class="kpi"><b>#2</b><span>City table</span></div></div>'
-  +skillBars(x)
-  +'<p class="muted small" style="margin:12px 0 0;line-height:1.55">Squad focus this week: <b style="color:var(--ink)">'+x.metrics[3][0]+'</b> — built into Saturday’s drill block.</p></div>'
-  +'<h3 class="sec">Parent inbox</h3>'
-  +'<div class="inbox-row"><span class="mini">P</span><span style="flex:1;min-width:0"><b>Priya Menon · Aarav’s parent</b><small>“Thank you for the feedback — Aarav practised at home all week.”</small></span><button class="att-btn absent" data-role-action="Reply sent to Priya Menon (demo)">Reply</button></div>'
-  +'<div class="inbox-row"><span class="mini">R</span><span style="flex:1;min-width:0"><b>Raj Shah · Kabir’s parent</b><small>“Kabir has exams next week — can we pause ground practice?”</small></span><button class="att-btn absent" data-role-action="Reply sent to Raj Shah (demo)">Reply</button></div>'
-  +'<div class="card subcard" style="margin-top:16px"><span class="tag">Coach earnings</span><h3 class="disp" style="margin:11px 0 4px;font-size:20px">₹18,400 this month</h3><p class="muted small" style="margin:0 0 14px">24 sessions completed · payout on the 1st · demo figures</p><div style="display:flex;gap:10px"><button class="btn small" data-role-action="Payouts & bank details (demo)" style="flex:1">Payouts</button><button class="btn small ghost" data-role-action="Availability calendar (demo)" style="flex:1">Availability</button></div></div>';
+  var s=sport(),x=EXTRA[s.id],ev=curatedEvent();
+  return '<div class="check-head coach"><span class="tag">⚑ Coach check-in</span>'
+  +'<h3>Today, <em>checked.</em></h3>'
+  +'<p>'+s.name+' U-14 &amp; Football U-12 · '+centreLabel()+'. Your personal screen — holistic, calm, no student panel copied over.</p>'
+  +'<div class="scope-grid"><div><b>48</b><span>Athletes</span></div><div><b>Sat '+centre().batch+'</b><span>Next session</span></div><div><b>14 van</b><span>Arriving Sat</span></div><div><b>₹18,400</b><span>Month payout</span></div></div></div>'
+  +'<div class="check-card"><span class="tag">Next up</span><h3>Saturday '+s.name+' practice · '+centre().name+'</h3>'
+  +'<p>Focus: '+x.modules[1][0]+'. 16 confirmed, 14 on the weekend van, 2 parent pickups. Attendance list loads Saturday morning.</p>'
+  +'<div class="report-line"><span>Van arrivals</span><b>14 · from 6:45 AM</b></div>'
+  +'<div class="report-line"><span>Special movement block</span><b>'+s.focus[1]+'</b></div>'
+  +'<div class="report-line"><span>Next event</span><b>'+ev.tag+'</b></div></div>'
+  +'<h3 class="sec" style="margin-top:4px">Progress triggers</h3><div class="roster">'
+  +'<div class="rrow"><span class="mini">A</span><span><b>Aarav Menon · U-14</b><small>Progressing well — recommend individual sessions to parent</small></span><button class="att-btn" data-role-action="Recommendation sent to Priya Menon (demo)">Recommend</button></div>'
+  +'<div class="rrow"><span class="mini">K</span><span><b>Kabir Shah · U-12</b><small>Missed 2 lessons — gentle parent check-in</small></span><button class="att-btn absent" data-role-action="Parent check-in sent (demo)">Check in</button></div>'
+  +'<div class="rrow"><span class="mini">S</span><span><b>Sana Farooq · U-14</b><small>Holistic report ready · highlight reel attached</small></span><button class="att-btn absent" data-go="train">Report</button></div></div>'
+  +'<h3 class="sec">Next event</h3>'
+  +'<button type="button" class="event-row" data-event-rsvp><span class="edate">'+ev.when+'<b>'+ev.day+'</b></span><span><b class="title">'+ev.tag+'</b><small>'+ev.sub+' · squad of 14</small></span><span class="go">'+(state.eventRsvp?'Squad in ✓':'Confirm squad →')+'</span></button>';
 }
 function parentTrainHTML(){
   var s=sport(),x=EXTRA[s.id],coach=s.coach.split('·')[0].trim();
   if(!subIds().length)return parentSetupHTML();
-  return roleBanner('▤','Aarav’s progress','This week’s '+s.name+' syllabus, lesson completion and ground booking — from your side of the fence.')
-  +'<div class="card" style="margin-bottom:14px"><span class="tag">Current module · Level 2</span><h3 class="disp" style="margin:11px 0 4px;font-size:17px">'+x.modules[1][0]+'</h3><p class="muted small" style="margin:0;line-height:1.55">'+x.modules[1][1]+' · Skill Builder, week 3 of 12 · coached by '+coach+'.</p>'
-  +'<div class="skillbar"><div class="row"><span>Module completion</span><span class="volt">64%</span></div><div class="track"><i style="width:64%"></i></div></div>'
-  +skillBars(x)+'</div>'
-  +'<h3 class="sec" style="margin-top:4px">This week · Mon–Fri at home</h3><div class="daylist">'
-  +'<div class="dayrow"><span class="d">MON</span><span><b>Online lesson ✓</b><span class="muted">Completed · +40 pts</span></span><span class="mode">Done</span></div>'
-  +'<div class="dayrow"><span class="d">TUE</span><span><b>Home drill ✓</b><span class="muted">Clip uploaded · coach feedback added</span></span><span class="mode">Done</span></div>'
-  +'<div class="dayrow"><span class="d">WED</span><span><b>Live coach class ✓</b><span class="muted">Attended with '+coach+'</span></span><span class="mode">Done</span></div>'
-  +'<div class="dayrow"><span class="d">THU</span><span><b>Challenge + quiz</b><span class="muted">In progress · +20 pts</span></span><span class="mode">Today</span></div>'
-  +'<div class="dayrow"><span class="d">FRI</span><span><b>Match prep lesson</b><span class="muted">12 min · due before Saturday</span></span><span class="mode">Pending</span></div></div>'
-  +'<h3 class="sec">Weekend · offline</h3><div class="daylist">'
-  +'<div class="dayrow ground"><span class="d">SAT</span><span><b>Ground practice · '+centre().batch+'</b><span class="muted">'+centreLabel()+' · check-in alert will be sent to you</span></span><span class="mode">Booked</span></div>'
-  +'<div class="dayrow match"><span class="d">SUN</span><span><b>Match day · 9 AM</b><span class="muted">City League · Aarav in starting squad</span></span><span class="mode">RSVP</span></div></div>'
-  +'<div style="height:14px"></div><div style="display:flex;gap:10px"><button class="btn ghost" data-role-action="Leave request sent to '+coach+' (demo)" style="flex:1">Request leave</button><button class="btn" data-role-action="Monthly progress report sent to your email (demo)" style="flex:1">Download report</button></div>'
-  +'<div class="note-card" style="margin-top:14px"><span class="tag">What’s next for Aarav</span><p class="small" style="margin:10px 0 0;line-height:1.6">Finish this module → Level 2 assessment → Skill Builder certificate. Then Match Ready level and his scout-ready profile unlock.</p></div>';
+  return '<div class="check-head parent"><span class="tag">▤ Coach report</span><h3>Aarav’s full <em>report.</em></h3><p>Clinical detail behind the check-in — scope, classes and special movements from '+coach+'.</p></div>'
+  +'<div class="check-card"><span class="tag">Scope · Level 2 Skill Builder</span><h3>'+x.modules[1][0]+'</h3><p>'+x.modules[1][1]+' · week 3 of 12.</p>'+skillBars(x)+'</div>'
+  +'<div class="check-card"><span class="tag">Classes this week</span>'
+  +'<div class="report-line"><span>Mon–Wed home lessons</span><b>Done ✓</b></div>'
+  +'<div class="report-line"><span>Thu challenge + quiz</span><b>Today</b></div>'
+  +'<div class="report-line"><span>Fri match prep</span><b>12 min · pending</b></div>'
+  +'<div class="report-line"><span>Sat ground practice</span><b>'+centre().batch+' · van '+(state.vanConfirmed?'confirmed ✓':'not confirmed')+'</b></div>'
+  +'<div class="report-line"><span>Sun local event</span><b>'+curatedEvent().tag+'</b></div></div>'
+  +'<div class="check-card"><span class="tag">Special movements</span><h3>At home this week</h3><p><b style="color:var(--ink)">'+s.focus[1]+'</b> and <b style="color:var(--ink)">'+s.focus[2]+'</b> — short, safe, no equipment. Stop if anything hurts; tell '+coach+' Saturday.</p>'
+  +'<div style="height:12px"></div><div style="display:flex;gap:10px"><button type="button" class="btn small" data-role-action="Monthly report sent to your email (demo)" style="flex:1">Email report</button><button type="button" class="btn small ghost" data-go="home" style="flex:1">Back to check-in</button></div></div>';
 }
 function coachTrainHTML(){
   var s=sport(),x=EXTRA[s.id];
-  var roster=[['Aarav Menon','U-14 · Level 2 · ready to assess'],['Vihaan Raj','U-14 · Level 3'],['Kabir Shah','U-12 · Level 1 · 2 lessons missed'],['Sana Farooq','U-14 · Level 2 · scout reel ready'],['Ananya Pillai','U-12 · Level 2']];
-  return roleBanner('⚑','Session planner','Saturday '+s.name+' ground session · '+centreLabel()+' · '+centre().batch)
-  +'<div class="card" style="margin-bottom:14px"><span class="tag">Session plan · 90 min</span><ul class="tick"><li>Warm-up &amp; movement prep · 10 min</li><li>'+x.modules[1][0]+' — main drill block · 35 min</li><li>Small-sided games · 30 min</li><li>Cool-down, feedback &amp; points · 15 min</li></ul>'
-  +'<div style="height:12px"></div><button class="btn small ghost" data-role-action="Session plan shared with assistant coach (demo)">Share plan with assistant</button></div>'
-  +'<h3 class="sec" style="margin-top:4px">Mark attendance</h3><div class="roster">'
-  +roster.map(function(r){return '<div class="rrow"><span class="mini">'+r[0].charAt(0)+'</span><span><b>'+r[0]+'</b><small>'+r[1]+'</small></span><button type="button" class="att-btn" data-att>Present</button></div>'}).join('')
-  +'</div><div style="height:14px"></div><button class="btn" data-role-action="Attendance saved — parents notified with check-in alerts (demo)">Save attendance · notify parents</button>'
-  +'<h3 class="sec">Feedback queue</h3><div class="roster">'
-  +'<div class="rrow"><span class="mini">A</span><span><b>Aarav’s home-drill clip</b><small>Uploaded Tue · awaiting your feedback</small></span><button class="att-btn" data-role-action="Video feedback sent to Aarav & Priya (demo)">Review</button></div>'
-  +'<div class="rrow"><span class="mini">S</span><span><b>Sana’s highlight reel</b><small>Ready to attach to scout profile</small></span><button class="att-btn absent" data-role-action="Highlight reel approved (demo)">Approve</button></div></div>'
-  +'<h3 class="sec">Assign this week’s home lessons</h3><div class="chiprow"><button class="chip" data-role-action="Lesson assigned to U-14 squad (demo)">+ '+x.modules[0][0]+'</button><button class="chip" data-role-action="Lesson assigned to U-14 squad (demo)">+ '+x.modules[2][0]+'</button><button class="chip" data-role-action="Match simulation assigned (demo)">+ Match simulation</button></div>'
-  +'<h3 class="sec">Drill library</h3><div class="chiprow"><button class="chip" data-role-action="Drill added to session plan (demo)">+ Warm-up ladder</button><button class="chip" data-role-action="Drill added to session plan (demo)">+ 1v1 duels</button><button class="chip" data-role-action="Drill added to session plan (demo)">+ Finishing circuit</button></div>';
+  return '<div class="check-head coach"><span class="tag">▤ Holistic reports</span><h3>Squad, <em>whole picture.</em></h3><p>Attendance, learning, movement and mindset for '+s.name+' U-14 — check, don’t chase spreadsheets.</p></div>'
+  +'<div class="check-card"><span class="tag">Squad health</span><h3>91% attendance · 78% lessons done</h3>'+skillBars(x)
+  +'<p style="margin-top:10px">Squad focus: <b style="color:var(--ink)">'+x.metrics[3][0]+'</b>. Special movement block is in Saturday’s plan.</p></div>'
+  +'<h3 class="sec" style="margin-top:4px">Athletes to watch</h3><div class="roster">'
+  +'<div class="rrow"><span class="mini">A</span><span><b>Aarav Menon</b><small>Level 2 · ready to assess · individual sessions recommended</small></span><span class="tag">Trigger ↗</span></div>'
+  +'<div class="rrow"><span class="mini">V</span><span><b>Vihaan Raj</b><small>Level 3 · trial profile sent</small></span><span class="tag">On track</span></div>'
+  +'<div class="rrow"><span class="mini">K</span><span><b>Kabir Shah</b><small>2 lessons missed · parent check-in sent</small></span><span class="tag">Watch</span></div>'
+  +'<div class="rrow"><span class="mini">S</span><span><b>Sana Farooq</b><small>Report ready · reel attached</small></span><span class="tag">Ready</span></div></div>'
+  +'<div class="check-card" style="margin-top:14px"><span class="tag">Saturday list</span>'
+  +'<div class="report-line"><span>Confirmed</span><b>16 athletes</b></div>'
+  +'<div class="report-line"><span>Weekend van</span><b>14 · confirmations close Fri 7 AM</b></div>'
+  +'<div class="report-line"><span>Parent pickup</span><b>2</b></div>'
+  +'<div class="report-line"><span>Next event</span><b>'+curatedEvent().tag+'</b></div></div>';
 }
 function parentCompeteHTML(){
-  var s=sport();
+  var ev=curatedEvent();
   if(!subIds().length)return parentSetupHTML();
-  return roleBanner('♛','Matches & pathway','Aarav’s fixtures, results and route to trials in '+s.name+' — your spectator seat, upgraded.')
-  +'<div class="live"><span class="small" style="font-weight:900;color:#ffffff"><span class="pulse"></span>NEXT MATCH · CITY LEAGUE</span><div class="score"><div class="team">Hotsport Strikers</div><b>VS</b><div class="team">Northside</div></div><p class="muted small" style="text-align:center;margin:8px 0 14px">Sunday · 9 AM · '+centre().name+' · Aarav in starting squad</p><div style="display:flex;gap:10px"><button class="btn small" data-role-action="RSVP confirmed — see you Sunday, Priya (demo)" style="flex:1">We’re coming ✓</button><button class="btn small ghost" data-role-action="Directions to '+centreLabel()+' (demo)" style="flex:1">Directions</button></div></div>'
-  +'<h3 class="sec">Recent results</h3>'
-  +'<div class="match"><span><b class="win">Hotsport Strikers</b> <span class="vs">vs</span> Eastside United</span><b>3–0</b></div>'
-  +'<div class="match"><span><b>Hotsport Strikers</b> <span class="vs">vs</span> Riverdale Rovers</span><b>2–2</b></div>'
-  +'<div class="kpi-grid" style="margin-top:14px"><div class="kpi"><b>#2</b><span>City rank U-14</span></div><div class="kpi"><b>11</b><span>Matches played</span></div><div class="kpi"><b>Level 2</b><span>Pathway stage</span></div></div>'
-  +'<div class="card"><span class="tag orange">Scouting pathway</span><h3 class="disp" style="margin:10px 0 5px;font-size:16px">Where this can take Aarav</h3><p class="small" style="margin:0;line-height:1.6">City League → district trials → state pathway. At Level 3, Aarav’s verified stats, highlight reel and coach rating become a scout-ready profile — you’ll see every nomination here first.</p></div>'
-  +'<h3 class="sec">Certificates & badges</h3><div class="badge-row">'
-  +'<button type="button" class="badge" data-role-action="First Win certificate (demo)"><span class="ic">★</span>First Win<small>Earned</small></button>'
-  +'<button type="button" class="badge" data-role-action="Speedster badge (demo)"><span class="ic">⚡</span>Speedster<small>Earned</small></button>'
-  +'<button type="button" class="badge" data-role-action="Sharpshooter badge (demo)"><span class="ic">◎</span>Sharpshooter<small>Earned</small></button>'
-  +'<button type="button" class="badge locked" data-role-action="Champion badge unlocks at Level 7 (demo)"><span class="ic">♛</span>Champion<small>260 pts away</small></button></div>';
+  return '<div class="check-head parent"><span class="tag">♛ Events near you</span><h3>Local first.<br><em>Grassroots always.</em></h3><p>Curated area tournaments and local club culture — familiar grounds, real minutes, talent seen close to home.</p></div>'
+  +'<button type="button" class="event-row" data-event-rsvp><span class="edate">'+ev.when+'<b>'+ev.day+'</b></span><span><b class="title">'+ev.tag+'</b><small>'+ev.sub+' · Aarav in squad · van option at RSVP</small></span><span class="go">'+(state.eventRsvp?'Going ✓':'RSVP →')+'</span></button>'
+  +'<button type="button" class="event-row" data-role-action="Next area meet opens next week (demo)"><span class="edate">NEXT<b>SUN</b></span><span><b class="title">'+centre().area+' Grassroots League</b><small>Neighbourhood teams · local club coaches · family welcome</small></span><span class="go">Soon</span></button>'
+  +'<div class="check-card"><span class="tag">Why local?</span><h3>Hidden talent gets seen here</h3><p>Europe and Latin football grew from local clubs; cricket did the same in India. Area events give every child match minutes — not just the early stars.</p></div>';
 }
 function coachCompeteHTML(){
-  var s=sport();
-  return roleBanner('♛','Squad & scouting','Fixtures, selection, form and trial nominations for your '+s.name+' squads.')
-  +'<div class="live"><span class="small" style="font-weight:900;color:#ffffff"><span class="pulse"></span>SUNDAY · CITY LEAGUE</span><div class="score"><div class="team">Hotsport Strikers</div><b>VS</b><div class="team">Northside</div></div><p class="muted small" style="text-align:center;margin:8px 0 14px">Squad of 14 confirmed · 2 trial scouts attending · '+centre().name+'</p><button class="btn small" data-role-action="Starting XI published — parents & athletes notified (demo)" style="margin:0 auto">Publish starting XI</button></div>'
-  +'<h3 class="sec">Top performers this month</h3><div class="lb">'
-  +'<div class="row"><span class="rank">1</span><b>Vihaan Raj · U-14</b><span class="pts">1,480 pts</span></div>'
-  +'<div class="row me"><span class="rank">2</span><b>Aarav Menon · U-14</b><span class="pts">'+state.points.toLocaleString('en-IN')+' pts</span></div>'
-  +'<div class="row"><span class="rank">3</span><b>Sana Farooq · U-14</b><span class="pts">1,120 pts</span></div></div>'
-  +'<h3 class="sec">Trial nominations</h3><div class="roster">'
-  +'<div class="rrow"><span class="mini">V</span><span><b>Vihaan Raj</b><small>District U-14 trials · scout profile sent</small></span><span class="tag">Sent</span></div>'
-  +'<div class="rrow"><span class="mini">A</span><span><b>Aarav Menon</b><small>Ready after Level 3 assessment</small></span><button class="att-btn" data-role-action="Aarav added to trial shortlist (demo)">Shortlist</button></div>'
-  +'<div class="rrow"><span class="mini">S</span><span><b>Sana Farooq</b><small>Highlight reel ready · parent consent received</small></span><button class="att-btn" data-role-action="Sana nominated for district trials (demo)">Nominate</button></div></div>'
-  +'<div class="card" style="margin-top:14px"><span class="tag">Scout visit · Sunday</span><p class="small" style="margin:10px 0 0;line-height:1.6">Two district scouts are watching the City League match. Verified stats, attendance and highlight reels for your shortlisted athletes are already attached to their profiles.</p></div>';
+  var ev=curatedEvent();
+  return '<div class="check-head coach"><span class="tag">♛ Events</span><h3>Your squad,<br><em>local stage.</em></h3><p>Curated area events for your squads — check the next one, confirm the squad, done.</p></div>'
+  +'<button type="button" class="event-row" data-event-rsvp><span class="edate">'+ev.when+'<b>'+ev.day+'</b></span><span><b class="title">'+ev.tag+'</b><small>'+ev.sub+' · squad of 14 · 2 scouts watching</small></span><span class="go">'+(state.eventRsvp?'Squad in ✓':'Confirm →')+'</span></button>'
+  +'<div class="check-card"><span class="tag">Trial watch</span><h3>Vihaan sent · Aarav next</h3><p>Verified stats, attendance and highlight reels travel with each nomination. Parents see it first.</p></div>';
 }
 function parentProfileHTML(){
-  return '<div class="card" style="margin-bottom:14px"><span class="tag">My children</span><div class="roster" style="margin-top:13px">'
-  +'<div class="rrow"><span class="mini">A</span><span><b>Aarav Menon · U-14</b><small>'+(subIds().length?sport().name+' · '+plan().name+' plan · '+centreLabel():'No sport yet — choose his first sport')+'</small></span><span class="tag">'+(subIds().length?'Active':'New')+'</span></div>'
-  +'<button class="rrow" data-go="sports" style="text-align:left;cursor:pointer"><span class="mini">+</span><span><b>Add another child / sport</b><small>Family plan covers up to 3 kids, mix sports</small></span></button></div></div>'
+  return '<div class="check-card"><span class="tag">My child</span><div class="roster" style="margin-top:13px">'
+  +'<div class="rrow"><span class="mini">A</span><span><b>Aarav Menon · U-14</b><small>'+(subIds().length?sport().name+' · '+plan().name+' plan · '+centreLabel():'No sport yet')+'</small></span><span class="tag">'+(subIds().length?'Active':'New')+'</span></div></div>'
+  +'<div class="report-line"><span>Weekend van</span><b>'+(state.vanConfirmed?'Confirmed Sat 6:20 AM ✓':'Not confirmed · by Fri 7 AM')+'</b></div>'
+  +'<div class="report-line"><span>Pickup contact</span><b>Priya Menon</b></div>'
+  +'<div class="report-line"><span>Billing</span><b>'+(subIds().length?inr(price(plan()))+'/'+(state.billing==='monthly'?'month':'quarter')+' · pause anytime':'No plan yet')+'</b></div></div>'
   +'<div class="menu" style="margin:0 0 14px">'
+  +'<button data-van-confirm>'+(state.vanConfirmed?'✓ Saturday van confirmed':'Confirm Saturday van')+' <span>›</span></button>'
+  +'<button data-go="sports">Add a sport for Aarav <span>›</span></button>'
   +'<button data-role-action="Billing & invoices (demo)">Billing &amp; invoices <span>›</span></button>'
   +'<button data-role-action="Pickup & safety contacts (demo)">Pickup &amp; safety contacts <span>›</span></button>'
-  +'<button data-role-action="Message coach (demo)">Message Aarav’s coach <span>›</span></button>'
-  +'<button data-role-action="Monthly progress report sent to your email (demo)">Progress reports <span>›</span></button>'
-  +'<button data-role-action="Parent notification preferences (demo)">Alerts &amp; notifications <span>›</span></button></div>';
+  +'<button data-role-action="Parent alert preferences (demo)">Alerts <span>›</span></button></div>';
 }
 function coachProfileHTML(){
   var s=sport();
-  return '<div class="card" style="margin-bottom:14px"><span class="tag">Coach credentials</span><h3 class="disp" style="margin:11px 0 4px;font-size:17px">'+s.coach+'</h3><p class="muted small" style="margin:0;line-height:1.55">Background-checked · first-aid certified · 48 athletes across Cricket U-14 &amp; Football U-12 at '+centreLabel()+'.</p></div>'
-  +'<div class="kpi-grid"><div class="kpi"><b>₹18.4k</b><span>This month</span></div><div class="kpi"><b>24</b><span>Sessions done</span></div><div class="kpi"><b>4.9<i>★</i></b><span>Parent rating</span></div></div>'
-  +'<div class="menu" style="margin:0 0 14px"><button data-role-action="Availability calendar (demo)">My availability <span>›</span></button>'
-  +'<button data-role-action="Payouts & bank details (demo)">Payouts <span>›</span></button>'
-  +'<button data-role-action="Coach training & certification (demo)">Training &amp; certification <span>›</span></button>'
+  return '<div class="check-card dark"><span class="tag">Payout</span><h3 style="font-size:26px">₹18,400 this month</h3><p>24 sessions completed · payout on the 1st · demo figures.</p>'
+  +'<div class="report-line" style="border-color:#3f3f46"><span style="color:#d4d4d8">Ground sessions</span><b>16 · ₹12,800</b></div>'
+  +'<div class="report-line" style="border-color:#3f3f46"><span style="color:#d4d4d8">Live classes</span><b>8 · ₹4,000</b></div>'
+  +'<div class="report-line"><span style="color:#d4d4d8">Reports &amp; feedback</span><b>₹1,600</b></div></div>'
+  +'<div class="check-card"><span class="tag">Coach profile</span><h3>'+s.coach+'</h3><p>Background-checked · first-aid certified · 48 athletes at '+centreLabel()+' · parent rating 4.9★.</p></div>'
+  +'<div class="menu" style="margin:0 0 14px"><button data-role-action="Payouts & bank details (demo)">Payout &amp; bank details <span>›</span></button>'
+  +'<button data-role-action="Availability calendar (demo)">My availability <span>›</span></button>'
   +'<button data-role-action="Parent feedback summary (demo)">Parent feedback <span>›</span></button></div>';
 }
 var rolePanelsReady=false;
@@ -2418,12 +2509,13 @@ function ensureRolePanels(){
 }
 function syncRole(){
   ensureRolePanels();
-  var role=state.role, s=sport();
+  var role=state.role, s=sport(), athlete=role==='Athlete';
   $$('#bottomNav button').forEach(function(b,i){
-    var label=NAV_LABELS[role][i];
-    b.childNodes[1].textContent=label;
+    b.childNodes[1].textContent=NAV_LABELS[role][i];
+    b.hidden=NAV_VISIBLE[role].indexOf(b.dataset.tab)===-1;
   });
-  var athlete=role==='Athlete';
+  var sw=$('#sportSwitcher'); if(sw)sw.style.display=athlete?'':'none';
+  $$('[data-switch-open]').forEach(function(b){b.style.display=athlete?'':'none'});
   $$('[data-athlete-block]').forEach(function(el){el.style.display=athlete?'':'none'});
   var panels={roleHome:role==='Parent'?parentHomeHTML():coachHomeHTML(),
     roleTrain:role==='Parent'?parentTrainHTML():coachTrainHTML(),
@@ -2435,7 +2527,7 @@ function syncRole(){
     el.style.display=athlete?'none':'';
   });
   $('#phone').dataset.role=role;
-  $('[data-screen="home"] .greet .muted').textContent=athlete?'Good evening':role==='Parent'?'Parent overview':'Coach command centre';
+  $('[data-screen="home"] .greet .muted').textContent=athlete?'Good evening':role==='Parent'?'Parent check-in':'Coach check-in';
   $('#homeSub').innerHTML=athlete
     ? s.name+' <i>·</i> U-14 <i>·</i> '+plan().name+' Plan'
     : role==='Parent'
@@ -2464,8 +2556,8 @@ function syncRole(){
     :role==='Coach'?'Saturday’s '+s.name+' session plan, attendance list and drill library are ready in your planner.'
     :'Answer a few questions about age, energy and goals — we match the right starting sport and level.';
   $('#finderBtn').textContent=role==='Parent'?'Find Aarav’s sport':role==='Coach'?'Open session planner':'Find my sport';
-  $('[data-screen="train"] .appbar h2').textContent=athlete?'Train':role==='Parent'?'Progress':'Sessions';
-  $('[data-screen="compete"] .appbar h2').textContent=athlete?'Compete':role==='Parent'?'Matches':'Squad';
+  $('[data-screen="train"] .appbar h2').textContent=athlete?'Train':role==='Parent'?'Coach report':'Reports';
+  $('[data-screen="compete"] .appbar h2').textContent='Events';
   $('[data-screen="sports"] .appbar h2').textContent=state.subscribed?'Sports & packages':athlete?'Choose your sport':role==='Parent'?'Choose your child’s sport':'Sports you coach';
   var hint=$('#roleHint'); if(hint)hint.innerHTML=ROLE_HINTS[role];
   $$('#roleSwitch button').forEach(function(b){b.classList.toggle('on',b.dataset.switchRole===role)});
@@ -2504,9 +2596,9 @@ function switchRole(role){
   var first=state.name.split(' ')[0];
   $('#sportsHello').textContent='Welcome, '+first+' · '+role;
   show('home');
-  toast(role==='Parent'?'Parent overview — Aarav’s progress, safety & payments'
-    :role==='Coach'?'Coach command centre — squads, sessions & scouting'
-    :'Athlete dashboard — mission, points & matches');
+  toast(role==='Parent'?'Parent check-in — pickup, report & next event (3 tabs)'
+    :role==='Coach'?'Coach check-in — today, reports & payout (3 tabs)'
+    :'Athlete dashboard — hero, missions & local events');
 }
 
 /* splash slideshow: moving sport slides + story bars + caption */
@@ -2526,7 +2618,7 @@ function switchRole(role){
   },3400);
 })();
 
-renderSports(); selectSport('football'); renderQuiz(); updateAuthCopy(); syncApp();
+renderSports(); selectSport('football'); renderQuiz(); renderHeroPick(); updateAuthCopy(); syncApp();
 </script>
 </body>
 </html>
